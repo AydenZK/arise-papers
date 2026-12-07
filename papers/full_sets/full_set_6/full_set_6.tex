@@ -1,0 +1,589 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{array,colortbl,booktabs,tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multicol}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usetikzlibrary{calc,arrows.meta,angles,quotes,intersections}
+
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{label=\textbf{\Alph*.}, leftmargin=1.5cm, itemsep=2pt}
+
+\newcommand{\sectionbanner}[1]{%
+  \begin{tcolorbox}[colback=arisegray,colframe=ariseblack,
+    width=\textwidth,arc=0mm,boxrule=0pt,top=5pt,bottom=5pt]
+    \color{white}\Large\textbf{#1}
+  \end{tcolorbox}}
+
+\newcommand{\sectioninfo}[3]{%
+  \begin{tcolorbox}[colback=lightgray,colframe=medgray,
+    width=\textwidth,boxrule=0.5pt,top=3pt,bottom=3pt]
+    \textbf{Time:} #1\quad|\quad\textbf{Questions:} #2\quad|\quad\textbf{Calculators:} #3
+  \end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\hqn}[1]{\needspace{20\baselineskip}\vspace{0.8em}\noindent\textbf{\textit{Question #1}}\par\vspace{0.25em}}
+\newcommand{\qn}[1]{\needspace{12\baselineskip}\vspace{0.55em}\noindent\textbf{Question #1}\par\vspace{0.1em}}
+
+\newcommand{\ariseendsec}[1]{%
+  \vspace{0.4cm}
+  \begin{center}
+    \colorbox{lightgray}{\makebox[0.92\textwidth]{\textbf{END OF #1}}}\\[0.15cm]
+    \small\textit{Check your work, then proceed to the next section.}
+  \end{center}\newpage}
+
+\newcommand{\planbox}{\begin{tcolorbox}[colback=white,colframe=medgray,
+    arc=1mm,boxrule=0.5pt,title=\textbf{Planning Space (not assessed)}]
+    \vspace{3.8cm}\end{tcolorbox}\vspace{0.3cm}}
+
+\newcommand{\writinglines}[1][16]{%
+  \foreach \i in {1,...,#1}{\noindent\rule{\textwidth}{0.3pt}\\[0.52cm]}}
+
+\newcommand{\mcq}[7]{\qn{#1}#2\par\begin{enumerate}\item #3\item #4\item #5\item #6\item #7\end{enumerate}}
+\newcommand{\hmcq}[7]{\hqn{#1}#2\par\begin{enumerate}\item #3\item #4\item #5\item #6\item #7\end{enumerate}}
+
+\begin{document}
+
+\thispagestyle{empty}
+\vspace*{1cm}
+\begin{center}
+  {\Large\textbf{ARISE TUTORING}}\\[0.3cm]
+  {\Huge\textbf{YEAR 8 \& 9 SHS PRACTICE EXAM}}\\[0.9cm]
+  \begin{tcolorbox}[colback=lightgray,colframe=ariseblack,width=0.70\textwidth,arc=2mm,boxrule=1.5pt]
+    \centering
+    {\Large\textbf{EXAM SET 6}}\\[0.2cm]
+    \large Complete Practice Examination
+  \end{tcolorbox}
+  \vspace{0.7cm}
+  \begin{minipage}{0.86\textwidth}\centering\normalsize
+    \begin{tabular}{r@{\quad}l}
+      \textbf{Section 1: Mathematics} & 30 min $|$ 35 questions\\[3pt]
+      \textbf{Section 2: Numerical Reasoning} & 30 min $|$ 50 questions\\[3pt]
+      \textbf{Section 3: Reading Comprehension} & 35 min $|$ 50 questions\\[3pt]
+      \textbf{Section 4: Verbal Reasoning} & 30 min $|$ 60 questions\\[3pt]
+      \textbf{Section 5: Persuasive Writing} & 20 min $|$ 1 extended task\\[3pt]
+      \textbf{Section 6: Creative Writing} & 20 min $|$ 1 extended task\\[6pt]
+    \end{tabular}\\[0.4cm]
+    \textbf{Total Time: 2 hours 45 minutes}
+  \end{minipage}
+  \vspace{0.7cm}
+  \begin{tcolorbox}[colback=white,colframe=ariseblack,width=0.86\textwidth,arc=2mm,boxrule=1pt]
+    \centering\textbf{IMPORTANT INFORMATION}\\[0.2cm]
+    \begin{itemize}[leftmargin=1.4cm,itemsep=1pt]
+      \item Complete each section under strict timed conditions.
+      \item Calculators are \textbf{NOT} permitted in any section.
+      \item Five options (A--E) are provided for every multiple-choice question.
+      \item There is no penalty for incorrect answers, so attempt every question.
+      \item You may write on this paper for working and planning.
+    \end{itemize}
+  \end{tcolorbox}
+  \vspace{0.7cm}
+  \textbf{Student Name:}\;\underline{\hspace{7cm}}\quad\textbf{Date:}\;\underline{\hspace{3cm}}
+\end{center}
+\vfill
+\begin{center}
+  \fbox{\parbox{0.86\textwidth}{\centering\small
+  \textbf{DISCLAIMER \& COPYRIGHT}\\[0.1cm]
+  This material is the copyrighted property of ARise Tutoring. For personal student use only.
+  Unauthorised reproduction or distribution is strictly prohibited.}}
+\end{center}
+\newpage
+
+\raggedright
+
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 6}}
+\fancyhead[R]{\small\textit{Section 1: Mathematics}}
+\sectionbanner{SECTION 1: MATHEMATICS}
+\sectioninfo{30 minutes}{35 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}. You may write on this paper. No calculators permitted.
+
+\mcq{1}{A school garden has 18 rectangular planter boxes. Each box holds 12 seedlings, but 25\% of all seedlings are kept aside as replacements. How many seedlings are planted immediately?}{144}{156}{162}{168}{180}
+\mcq{2}{If $3x-7=2x+11$, what is the value of $5x-4$?}{$54$}{$68$}{$76$}{$82$}{$90$}
+\mcq{3}{A recipe uses flour and oats in the ratio $5:3$. If 640 g of the mixture is made, how many grams of oats are used?}{180 g}{220 g}{240 g}{260 g}{300 g}
+\mcq{4}{A jacket marked at \$96 is discounted by 15\%. A customer then uses a \$6 voucher. What is the final price?}{\$72.60}{\$75.60}{\$78.60}{\$81.60}{\$84.60}
+\hqn{5}
+The bar chart shows the number of books borrowed from a library branch over four days.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=0.45cm,width=8.5cm,height=5.2cm,ymin=0,ymax=90,ytick={0,15,30,45,60,75,90},symbolic x coords={Mon,Tue,Wed,Thu},xtick=data,nodes near coords,axis lines=left,ylabel={Books}]
+\addplot coordinates {(Mon,45) (Tue,60) (Wed,75) (Thu,30)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+What fraction of the four-day total was borrowed on Wednesday?
+\begin{enumerate}
+\item $\dfrac{1}{4}$\item $\dfrac{2}{7}$\item $\dfrac{1}{3}$\item $\dfrac{3}{8}$\item $\dfrac{5}{12}$
+\end{enumerate}
+\mcq{6}{The mean of five numbers is 18. Four of the numbers are 12, 17, 21 and 24. What is the fifth number?}{13}{16}{18}{20}{24}
+\mcq{7}{Simplify $4(2a-3)-3(a+5)$.}{$5a-27$}{$5a-3$}{$11a-27$}{$5a+3$}{$8a-18$}
+\mcq{8}{A rectangle has perimeter 54 cm. Its length is twice its width plus 3 cm. What is its width?}{6 cm}{7 cm}{8 cm}{9 cm}{10 cm}
+\mcq{9}{A bus leaves every 18 minutes and a train leaves every 24 minutes. They leave together at 8:00 am. When will they next leave together?}{8:36 am}{8:48 am}{9:00 am}{9:12 am}{9:24 am}
+\hqn{10}
+In triangle $PQR$, the angles at $Q$ and $R$ are shown.
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+\coordinate (Q) at (0,0);
+\coordinate (R) at (5.2,0);
+\coordinate (P) at (1.6,3);
+\draw[thick] (Q)--(R)--(P)--cycle;
+\node[below] at (Q) {$Q$};
+\node[below] at (R) {$R$};
+\node[above] at (P) {$P$};
+\pic[draw,thick,"$52^\circ$" {font=\scriptsize},angle radius=0.55cm]{angle=R--Q--P};
+\pic[draw,thick,"$68^\circ$" {font=\scriptsize},angle radius=0.55cm]{angle=P--R--Q};
+\pic[draw,thick,"$x$" {font=\scriptsize},angle radius=0.55cm]{angle=Q--P--R};
+\end{tikzpicture}
+\end{center}
+What is the value of $x$?
+\begin{enumerate}
+\item $48^\circ$\item $56^\circ$\item $60^\circ$\item $64^\circ$\item $72^\circ$
+\end{enumerate}
+\mcq{11}{A number is increased by 40\%, then the result is decreased by 25\%. The final number is 126. What was the original number?}{108}{112}{120}{126}{132}
+\mcq{12}{Which expression is equivalent to $\dfrac{3}{4}-\dfrac{2}{5}\times\dfrac{5}{6}$?}{$\dfrac{1}{6}$}{$\dfrac{5}{12}$}{$\dfrac{7}{12}$}{$\dfrac{2}{3}$}{$\dfrac{3}{4}$}
+\mcq{13}{A class has 14 girls and 11 boys. Two students are chosen at random, without replacement. What is the probability both are boys?}{$\dfrac{11}{50}$}{$\dfrac{11}{60}$}{$\dfrac{22}{125}$}{$\dfrac{121}{625}$}{$\dfrac{5}{12}$}
+\mcq{14}{The first term of a pattern is 7. Each new term is found by doubling the previous term and subtracting 3. What is the fourth term?}{29}{41}{47}{53}{61}
+\mcq{15}{A cube has volume $216\text{ cm}^3$. What is its total surface area?}{$144\text{ cm}^2$}{$180\text{ cm}^2$}{$216\text{ cm}^2$}{$252\text{ cm}^2$}{$324\text{ cm}^2$}
+\hmcq{16}{The table shows the number of minutes five students practised piano in one week.\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline Student & Ari & Bella & Chen & Divya & Eli\\\hline Minutes & 95 & 120 & 80 & 135 & 110\\\hline\end{tabular}\end{center}What is the median number of minutes practised?}{95}{100}{105}{110}{120}
+\mcq{17}{A map uses the scale 1 cm represents 3.5 km. Two towns are 8 cm apart on the map. How far apart are they in real life?}{24 km}{26 km}{28 km}{30 km}{32 km}
+\mcq{18}{If $m= -2$ and $n=5$, what is the value of $m^2n-3mn$?}{10}{20}{35}{50}{70}
+\mcq{19}{A water tank is $\dfrac{3}{5}$ full. After 48 L is added, it is $\dfrac{4}{5}$ full. What is the capacity of the tank?}{160 L}{200 L}{240 L}{260 L}{300 L}
+\mcq{20}{Factorise $x^2+9x+20$.}{$(x+4)(x+5)$}{$(x-4)(x-5)$}{$(x+2)(x+10)$}{$(x+1)(x+20)$}{$(x+4)(x-5)$}
+\mcq{21}{A fair spinner has 8 equal sectors numbered 1 to 8. What is the probability of spinning a prime number?}{$\dfrac{1}{4}$}{$\dfrac{3}{8}$}{$\dfrac{1}{2}$}{$\dfrac{5}{8}$}{$\dfrac{3}{4}$}
+\mcq{22}{A cyclist travels 12 km in 36 minutes at a constant speed. How far will she travel in 1 hour 15 minutes at the same speed?}{18 km}{21 km}{24 km}{25 km}{30 km}
+\hqn{23}
+Two parallel lines are cut by a transversal as shown.
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\coordinate (E) at (0.8,-0.8);
+\coordinate (F) at (5.5,2.8);
+\draw[thick,name path=AB] (-0.2,2)--(6.2,2);
+\draw[thick,name path=CD] (-0.2,0)--(6.2,0);
+\draw[thick,name path=EF] (E)--(F);
+\path[name intersections={of=AB and EF, by=Ttop}];
+\path[name intersections={of=CD and EF, by=Tbot}];
+\coordinate (TtopA) at ($(Ttop)+(1,0)$);
+\coordinate (TtopE) at ($(Ttop)!0.65!(E)$);
+\coordinate (TbotA) at ($(Tbot)+(1,0)$);
+\coordinate (TbotF) at ($(Tbot)!0.65!(F)$);
+\pic[draw,thick,"$124^\circ$" {font=\scriptsize},angle radius=0.55cm]{angle=TtopA--Ttop--TtopE};
+\pic[draw,thick,"$y$" {font=\scriptsize},angle radius=0.55cm]{angle=TbotA--Tbot--TbotF};
+\end{tikzpicture}
+\end{center}
+What is the value of $y$?
+\begin{enumerate}
+\item $46^\circ$\item $56^\circ$\item $62^\circ$\item $124^\circ$\item $136^\circ$
+\end{enumerate}
+\mcq{24}{Solve $2(3x-4)=4x+18$.}{$9$}{$11$}{$13$}{$15$}{$17$}
+\mcq{25}{A packet contains red, blue and green beads in the ratio $4:5:3$. If there are 84 beads altogether, how many are blue?}{28}{30}{32}{35}{42}
+\mcq{26}{The area of a triangle is $48\text{ cm}^2$ and its base is 12 cm. What is its height?}{4 cm}{6 cm}{8 cm}{10 cm}{12 cm}
+\mcq{27}{Which of the following is smallest?}{$0.34$}{$\dfrac{3}{8}$}{$36\%$}{$\dfrac{7}{20}$}{$0.37$}
+\mcq{28}{A shop sells notebooks for \$3 each and pens for \$2 each. Kai buys 11 items for \$28. How many notebooks did he buy?}{4}{5}{6}{7}{8}
+\hqn{29}
+A regular pentagon has all exterior angles equal.
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\foreach \i in {1,...,5}{\coordinate (P\i) at ({90+72*(\i-1)}:2);}
+\draw[thick] (P1)--(P2)--(P3)--(P4)--(P5)--cycle;
+\foreach \i in {1,...,5}{\fill (P\i) circle (1.2pt);}
+\end{tikzpicture}
+\end{center}
+What is the size of one exterior angle?
+\begin{enumerate}
+\item $54^\circ$\item $60^\circ$\item $72^\circ$\item $90^\circ$\item $108^\circ$
+\end{enumerate}
+\mcq{30}{The sum of three consecutive odd numbers is 111. What is the largest number?}{35}{37}{39}{41}{43}
+\mcq{31}{A phone battery drops from 80\% to 56\% after 3 hours of use at a constant rate. At this rate, after how many more hours will it reach 24\%?}{3 hours}{4 hours}{5 hours}{6 hours}{7 hours}
+\mcq{32}{A rectangular prism measures 5 cm by 6 cm by 9 cm. What is the length of all its edges combined?}{60 cm}{72 cm}{80 cm}{96 cm}{108 cm}
+\mcq{33}{If $p:q=7:2$ and $q:r=3:5$, what is $p:r$?}{$7:5$}{$14:15$}{$21:10$}{$21:15$}{$35:6$}
+\mcq{34}{A bag contains 5 yellow counters, 7 purple counters and 8 black counters. What is the probability of not choosing a purple counter?}{$\dfrac{7}{20}$}{$\dfrac{13}{20}$}{$\dfrac{3}{5}$}{$\dfrac{2}{3}$}{$\dfrac{7}{13}$}
+\mcq{35}{A square and an equilateral triangle have the same perimeter. If each side of the square is 9 cm, what is each side of the triangle?}{9 cm}{10 cm}{11 cm}{12 cm}{13 cm}
+
+\ariseendsec{MATHEMATICS SECTION}
+
+\fancyhead[R]{\small\textit{Section 2: Numerical Reasoning}}
+\sectionbanner{SECTION 2: NUMERICAL REASONING}
+\sectioninfo{30 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}. Focus on patterns and efficient reasoning. No calculators permitted.
+
+\mcq{1}{A wall calendar is folded so that each date touches the date exactly one week later. If 9 touches 16 and 23 touches 30, which date touches 4?}{10}{11}{12}{13}{14}
+\mcq{2}{Find the next term: $5,\ 11,\ 23,\ 47,\ 95,\ \ldots$}{143}{187}{191}{195}{203}
+\hmcq{3}{Find the missing number in the grid.\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|}\hline 4 & 9 & 22\\\hline 6 & 13 & 32\\\hline 8 & 17 & \textbf{?}\\\hline\end{tabular}\end{center}}{38}{40}{42}{44}{46}
+\mcq{4}{If $\triangle=3$, $\square=7$ and $\circ=2$, what is $\square(\triangle+\circ)-\triangle^2$?}{22}{24}{26}{28}{30}
+\mcq{5}{A code changes a word by moving each letter two places forward in the alphabet. What does \textbf{TIDE} become?}{VKFG}{VJFG}{UJEF}{VLGH}{TKEG}
+\mcq{6}{What number completes the pattern? $81,\ 27,\ 30,\ 10,\ 13,\ \textbf{?}$}{3}{4}{5}{6}{7}
+\mcq{7}{A queue alternates two adults, then three students, then repeats. What is the 31st person in the queue?}{adult}{student}{teacher}{cannot be determined}{the pattern has ended}
+\mcq{8}{A machine labels boxes in the order A1, B2, C4, D7, E11. What is the next label?}{F14}{F15}{F16}{G15}{G17}
+\mcq{9}{In a number trio, the third number equals twice the first plus three times the second. Which trio follows the rule?}{$(4,5,22)$}{$(6,3,21)$}{$(7,2,20)$}{$(5,6,28)$}{$(8,1,17)$}
+\mcq{10}{A clock loses 4 minutes every hour. It is set correctly at noon. What time will it show when the real time is 5:00 pm?}{4:36 pm}{4:40 pm}{4:44 pm}{4:48 pm}{4:56 pm}
+\hmcq{11}{Use the table below for Questions 11 and 12.\\[0.15cm]\begin{center}\begin{tabular}{|l|c|c|c|}\hline Club & Members & New members & Fees per member\\\hline Chess & 24 & 6 & \$8\\\hline Robotics & 18 & 9 & \$12\\\hline Drama & 30 & 5 & \$6\\\hline Running & 36 & 4 & \$5\\\hline\end{tabular}\end{center}After new members join, which club has the most members?}{Chess}{Robotics}{Drama}{Running}{Chess and Robotics}
+\mcq{12}{Using the same table, which club collects the greatest total fees from its original members?}{Chess}{Robotics}{Drama}{Running}{Drama and Running}
+\mcq{13}{Find the missing term: $2,\ 6,\ 12,\ 20,\ 30,\ \ldots$}{36}{40}{42}{44}{48}
+\mcq{14}{If $A=1$, $B=2$, and so on, what is the value of the word \textbf{LAMP}?}{38}{39}{40}{41}{42}
+\mcq{15}{The sum of each row is 30. What is $x$?\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|}\hline 8 & 11 & 11\\\hline 14 & $x$ & 7\\\hline 10 & 9 & 11\\\hline\end{tabular}\end{center}}{7}{8}{9}{10}{11}
+\mcq{16}{A pattern of tiles is made from one black tile followed by two white tiles, then two black tiles followed by three white tiles, then three black tiles followed by four white tiles, and so on. How many tiles are in the fourth group?}{7}{8}{9}{10}{11}
+\mcq{17}{Which number does not belong? $14,\ 21,\ 35,\ 49,\ 64,\ 77$}{21}{35}{49}{64}{77}
+\mcq{18}{A shop writes prices in code: \$12 is written as P, \$18 as R, \$24 as T. If the pattern continues, what letter represents \$36?}{U}{V}{W}{X}{Y}
+\mcq{19}{Find the next term: $3,\ 4,\ 8,\ 17,\ 33,\ \ldots$}{50}{55}{58}{60}{66}
+\mcq{20}{The average of four numbers is 16. When a fifth number is added, the average becomes 18. What is the fifth number?}{22}{24}{26}{28}{30}
+\hmcq{21}{In each row, the right number is found from the left and middle numbers by the same rule.\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|}\hline 5 & 3 & 19\\\hline 7 & 4 & 32\\\hline 9 & 2 & \textbf{?}\\\hline\end{tabular}\end{center}}{22}{24}{27}{29}{31}
+\mcq{22}{Three bells ring every 6, 8 and 10 minutes. They ring together at 9:00 am. When do they next ring together?}{9:40 am}{10:00 am}{10:20 am}{10:40 am}{11:00 am}
+\mcq{23}{A number is divided by 3, then 5 is added, giving 17. What was the original number?}{24}{30}{33}{36}{39}
+\mcq{24}{Find the missing term: $1,\ 4,\ 9,\ 16,\ 25,\ \textbf{?}$}{30}{32}{34}{36}{49}
+\mcq{25}{Which pair has the same relationship as $6:42$?}{$5:30$}{$7:49$}{$8:72$}{$9:81$}{$10:90$}
+\mcq{26}{If NORTH is coded as OPSUI, how is SOUTH coded?}{TPVUI}{TPVTH}{TQWVI}{RNTUG}{UPVUI}
+\mcq{27}{A lift visits floors in the pattern 2, 5, 9, 14, 20. What floor comes next?}{25}{26}{27}{28}{29}
+\mcq{28}{A jar has red and blue counters. The ratio red to blue is $3:5$. If 16 counters are added and the ratio stays the same, how many of the added counters are red?}{4}{5}{6}{8}{10}
+\hmcq{29}{Use the following timetable for Questions 29 and 30.\\[0.15cm]\begin{center}\begin{tabular}{|l|c|c|}\hline Route & Leaves & Arrives\\\hline 1 & 7:18 & 7:53\\\hline 2 & 7:25 & 8:05\\\hline 3 & 7:40 & 8:12\\\hline 4 & 7:55 & 8:31\\\hline\end{tabular}\end{center}Which route has the shortest travel time?}{Route 1}{Route 2}{Route 3}{Route 4}{Routes 1 and 3}
+\mcq{30}{Using the same timetable, how many minutes after Route 2 leaves does Route 4 arrive?}{56}{61}{66}{71}{76}
+\mcq{31}{In a secret language, \textit{mip} means green, \textit{lano} means bird, and \textit{tuv} means small. What might \textit{tuv mip lano} mean?}{green small bird}{small green bird}{bird green small}{small bird green}{green bird small}
+\mcq{32}{A number sequence alternates $+5$, $\times 2$: $4,\ 9,\ 18,\ 23,\ 46,\ \ldots$ What is the next term?}{51}{52}{56}{92}{97}
+\mcq{33}{A rectangle pattern uses 4 dots in the first row and adds 3 more rows with one extra dot each time: 4, 5, 6, 7. How many dots altogether?}{18}{20}{22}{24}{26}
+\mcq{34}{The letters in positions 1, 4, 9, 16, 25 of the alphabet are A, D, I, P, Y. Which position would come next if the alphabet continued?}{30}{32}{34}{36}{38}
+\mcq{35}{What number should replace the question mark? $7,\ 10,\ 16,\ 25,\ 37,\ ?$}{46}{49}{51}{52}{55}
+\mcq{36}{A fruit stall sells 3 apples for the same price as 2 pears. If 12 apples cost \$8, how much do 6 pears cost?}{\$8}{\$9}{\$10}{\$12}{\$16}
+\mcq{37}{In a row of children, Mia is 6th from the left and 11th from the right. How many children are in the row?}{15}{16}{17}{18}{19}
+\mcq{38}{A pattern uses the rule ``multiply by 2, then subtract 1''. Starting with 5, what is the third number after 5?}{17}{19}{27}{35}{37}
+\mcq{39}{Which fraction is closest to $\dfrac{1}{2}$?}{$\dfrac{5}{12}$}{$\dfrac{7}{15}$}{$\dfrac{9}{20}$}{$\dfrac{11}{24}$}{$\dfrac{13}{30}$}
+\mcq{40}{Four runners finish so that Noor is ahead of Leo, Kai is behind Mina, Mina is behind Noor, and Leo is ahead of Kai. Who finishes first?}{Kai}{Leo}{Mina}{Noor}{Cannot be determined}
+\hmcq{41}{Use this pricing rule for Questions 41 and 42: a hire company charges a fixed booking fee plus \$9 per hour. A 3-hour hire costs \$41.\\[0.1cm]What is the booking fee?}{\$12}{\$13}{\$14}{\$15}{\$16}
+\mcq{42}{Using the same pricing rule, how much would a 6-hour hire cost?}{\$65}{\$66}{\$67}{\$68}{\$69}
+\mcq{43}{Find the missing number: $2,\ 5,\ 11,\ 23,\ 47,\ ?$}{89}{93}{95}{97}{99}
+\mcq{44}{If the code for 246 is 12 and the code for 357 is 21, what is the code for 468?}{18}{22}{24}{26}{28}
+\mcq{45}{A cube is painted on all faces and cut into 27 equal smaller cubes. How many small cubes have exactly two painted faces?}{6}{8}{10}{12}{14}
+\mcq{46}{Find the next term: $100,\ 96,\ 88,\ 76,\ 60,\ \ldots$}{40}{42}{44}{46}{48}
+\mcq{47}{A number machine changes 8 to 19, 11 to 25, and 15 to 33. What does it change 20 to?}{40}{41}{42}{43}{44}
+\mcq{48}{Which option makes the statement true? $15$ is to $225$ as $12$ is to:}{24}{120}{132}{144}{156}
+\mcq{49}{In a class election, Ava has twice as many votes as Ben. Cara has 4 fewer votes than Ava. Together they have 44 votes. How many votes does Cara have?}{12}{14}{16}{18}{20}
+\mcq{50}{A sequence is made by writing the odd numbers in order: 1, 3, 5, 7, ... What is the 20th term?}{37}{39}{41}{43}{45}
+
+\ariseendsec{NUMERICAL REASONING SECTION}
+
+\fancyhead[R]{\small\textit{Section 3: Reading Comprehension}}
+\sectionbanner{SECTION 3: READING COMPREHENSION}
+\sectioninfo{35 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} Read each passage carefully before answering. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\noindent\textbf{Read the following passage to answer Questions 1--13.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+When the storm siren failed, Laila was the first person to notice the silence. It was not the ordinary silence that settles over the coast before rain, when gulls tuck themselves behind chimneys and the sea turns the colour of tin. This silence had a shape. It made the harbour feel as if someone had lifted the glass cover from a museum display and forgotten to put it back.
+
+Laila was twelve, which meant adults trusted her with small responsibilities and ignored her when she suggested large ones. Her Saturday job at the maritime museum was supposed to involve dusting model ships, replacing labels that curled at the edges, and reminding visitors not to tap the lighthouse lens. But Mr Iqbal, the curator, had also shown her the old signal lantern in the tower room. ``Only for demonstrations,'' he had said, unlocking its case. ``The electric beacon does the real work now.''
+
+At 3:17 pm, the electric beacon went dark. Rain slid sideways across the windows. Beyond the breakwater, the ferry from Kestrel Island was a pale smudge pushing toward shore. Laila waited for the siren that should warn boats away from the rocks. Nothing came.
+
+She ran downstairs. The front desk phone was dead. The museum's visitors were gathered around a display about shipwrecks, murmuring as if the past had become suddenly rude. Mr Iqbal had gone to the council office to collect archive boxes. Laila could either stand there proving she was only twelve, or climb the tower and become useful.
+
+The tower stairs were narrow, each step worn into a shallow scoop by people long gone. At the top, the old lantern waited in its case, brass dulled but glass intact. Laila remembered the demonstration: lift the catch, trim the wick, open the shutter in three-second flashes. She found the emergency matches in the drawer because Mr Iqbal labelled everything, even drawers everyone hoped never to open.
+
+The lantern took two tries to catch. For a terrifying minute the flame was a stubborn blue thread. Then it rose, gold and steady. Laila opened the shutter toward the harbour: three flashes, pause, three flashes, pause. The rain turned each burst of light into a trembling bridge.
+
+Later, people would say the ferry captain had already slowed, that the coastguard was minutes away, that no single child saved a boat on her own. Laila did not argue. She knew the truth was smaller and stranger: she had noticed a silence, remembered a lesson, and done the next necessary thing.
+
+When Mr Iqbal returned, soaked and breathless, he found her still in the tower, counting flashes under her breath. He did not scold her for opening the case. Instead, he stood beside her until the electric beacon flickered back to life, and together they watched the old lantern burn a little longer than it needed to.
+
+\hfill\small\textit{The Signal Lantern}
+\end{tcolorbox}
+
+\mcq{1}{At the beginning of the passage, the silence is unusual mainly because it:}{is caused by visitors leaving the museum}{signals that the harbour has become strangely unsafe}{shows that the storm has already passed}{means the gulls have disappeared permanently}{makes Laila feel sleepy}
+\mcq{2}{The phrase ``adults trusted her with small responsibilities and ignored her when she suggested large ones'' suggests that Laila:}{is careless with museum objects}{is often underestimated because of her age}{does not understand her Saturday job}{prefers small jobs to important work}{has refused to help adults before}
+\mcq{3}{Why is Mr Iqbal's instruction about the signal lantern important?}{It foreshadows the action Laila later takes}{It explains why the museum has no visitors}{It proves the electric beacon is unnecessary}{It shows Mr Iqbal dislikes modern technology}{It reveals that Laila is afraid of heights}
+\mcq{4}{What first makes Laila realise immediate action may be needed?}{The shipwreck display collapses}{The front desk phone rings repeatedly}{The electric beacon goes dark and the warning siren does not sound}{Mr Iqbal tells her to climb the tower}{The ferry captain sends a message}
+\mcq{5}{The visitors' murmuring near the shipwreck display creates irony because:}{they are laughing during a serious moment}{they are looking at past disasters while a present danger may be developing}{they know more than Laila about the ferry}{the display is about storms in another country}{the visitors caused the power failure}
+\mcq{6}{What does the description of the tower stairs suggest?}{The museum was built recently}{The stairs are dangerous and should be removed}{Many people have used the tower over a long period}{Laila has never climbed them before}{The tower is part of a new exhibit}
+\mcq{7}{Which quality does Laila show most clearly when she climbs the tower?}{recklessness}{vanity}{initiative}{impatience}{jealousy}
+\mcq{8}{The ``trembling bridge'' of light is best understood as:}{a literal bridge appearing in the rain}{a metaphor for the flashes reaching across danger toward the ferry}{a sign that the lantern is broken}{a reflection from the museum floor}{a symbol of Laila's confusion}
+\mcq{9}{Why does the passage say the truth was ``smaller and stranger'' than people later claimed?}{Laila secretly imagined the whole event}{The ferry was never real}{The most important action was a quiet sequence of noticing, remembering and acting}{Mr Iqbal took credit for Laila's work}{The storm did not happen}
+\mcq{10}{Which option best describes Mr Iqbal's reaction when he returns?}{angry but relieved}{silent and disapproving}{proud and calmly supportive}{amused and dismissive}{confused and frightened}
+\mcq{11}{The passage is told mainly from the perspective of:}{the ferry captain}{Mr Iqbal}{Laila}{a museum visitor}{the coastguard}
+\mcq{12}{The old lantern is significant because it:}{is valuable only as a decoration}{connects past knowledge with a present emergency}{causes the storm siren to fail}{is easier to use than the electric beacon in every situation}{belongs to Laila's family}
+\mcq{13}{Which statement best expresses the theme of the passage?}{Modern technology always fails when it is needed most}{Young people can act responsibly when they are prepared and observant}{Museums should avoid displaying dangerous objects}{Adults should never leave children unsupervised}{Storms are impossible to predict}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following poem to answer Questions 14--19.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+\setlength{\parskip}{0pt}
+\textit{After rain, the oval keeps\\
+the sky in pieces underfoot;\\
+each puddle holds a silver cloud\\
+that trembles when the magpies look.\\
+\\
+The goalposts drip like metronomes,\\
+the grass wears beads along its blades,\\
+and every bootprint slowly fills\\
+with small reflections, newly made.\\
+\\
+By lunch the sun will spend it all,\\
+will lift the mirrors, one by one;\\
+but now the field is full of doors\\
+that open only after rain.}
+
+\hfill\small\textit{After Rain at the Oval}
+\end{tcolorbox}
+
+\mcq{14}{The poem mainly presents the oval as a place that is:}{ruined and unusable}{temporarily transformed by rain}{crowded with players}{dangerous after storms}{forgotten by students}
+\mcq{15}{The phrase ``keeps the sky in pieces underfoot'' refers to:}{clouds reflected in puddles}{broken glass on the oval}{students painting the ground}{magpies carrying silver objects}{the sky becoming darker}
+\mcq{16}{The comparison of goalposts to metronomes suggests their dripping is:}{angry and sudden}{regular and rhythmic}{silent and invisible}{brightly coloured}{too fast to notice}
+\mcq{17}{What does ``the sun will spend it all'' imply?}{The sun will make the puddles disappear}{The sun will buy something from the field}{The sun will become weaker}{The day will turn into night}{The oval will flood further}
+\mcq{18}{The ``doors / that open only after rain'' are best understood as:}{literal gates to the school}{opportunities to see ordinary things differently}{holes in the oval surface}{classroom doors left open}{shadows made by goalposts}
+\mcq{19}{The tone of the poem is best described as:}{mocking}{resentful}{observant and wonder-filled}{frightened and urgent}{formal and scientific}
+
+\vspace{0.3cm}
+\noindent\textbf{Answer Questions 20--24 about language and expression.}
+
+\mcq{20}{Which sentence is punctuated correctly?}{``I forgot my lunch'' said Mei, ``so I bought a sandwich.''}{``I forgot my lunch,'' said Mei, ``so I bought a sandwich.''}{``I forgot my lunch, said Mei, so I bought a sandwich.''}{``I forgot my lunch,'' said Mei ``so I bought a sandwich.''}{``I forgot my lunch'', said Mei, ``so I bought a sandwich.''}
+\mcq{21}{Choose the word that best completes the sentence: Despite the rushed preparation, the team's presentation was surprisingly \underline{\hspace{1.2cm}}.}{coherent}{coincidental}{reluctant}{fragile}{uneven}
+\mcq{22}{Which sentence uses the apostrophe correctly?}{The students notebooks were collected.}{The student's notebooks were collected from the whole class.}{The students' notebooks were collected after the test.}{The students notebook's were collected.}{The students's notebooks were collected.}
+\mcq{23}{Which word is closest in meaning to \textbf{tentative} in the sentence ``Ravi gave a tentative answer''?}{confident}{uncertain}{lengthy}{incorrect}{playful}
+\mcq{24}{Which option is the most concise revision of ``The reason she was late was because the bus had broken down''?}{The reason she was late was due to the bus breaking down.}{She was late because the bus had broken down.}{Because of the reason that the bus had broken down, she was late.}{Her lateness was because of a broken down bus reason.}{The bus breaking down was the reason why she was late because.}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 25--38.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+On a hot day, shade can feel like a convenience: a place to wait for the tram without squinting, or a cooler patch of footpath where a dog chooses to sit. In cities, however, shade is also infrastructure. It shapes how comfortable streets are, how much energy buildings use, and how safely people can move through public spaces during heatwaves.
+
+Urban heat is not spread evenly. Dark roofs, wide roads and concrete surfaces absorb sunlight during the day and release heat slowly after sunset. This can make built-up neighbourhoods several degrees warmer than nearby parks or coastal areas. The effect is often called an urban heat island. It matters because heat does not simply feel unpleasant; it can worsen health conditions, reduce concentration and make outdoor work dangerous.
+
+Trees are one of the simplest tools for reducing this heat, but they are not magic decorations that can be placed anywhere and forgotten. A tree needs enough soil, water and space for its roots. If it is planted in a tiny square of compacted dirt beside a busy road, it may survive but never grow a broad canopy. Planning for shade therefore means planning underground as well as above ground.
+
+Good shade planning also requires patience. A newly planted sapling cannot protect a playground the way a twenty-year-old plane tree can. For this reason, some councils combine young trees with temporary shade sails, pale paving and drinking fountains. These measures work together: the sail helps now, the pale paving reflects more heat, and the tree becomes more valuable each year.
+
+There are trade-offs. Trees can drop leaves into gutters, roots can lift old footpaths, and some residents worry about blocked views or allergies. These concerns should be managed rather than ignored. Choosing suitable species, leaving enough root space and maintaining drains can prevent many problems before they become expensive.
+
+The deeper challenge is fairness. Leafy streets are often found in wealthier suburbs, while industrial or high-density areas may have fewer trees and more heat-absorbing surfaces. If shade is treated as a public health measure rather than a decorative extra, then the hottest and least shaded neighbourhoods become priorities, not afterthoughts.
+
+The work is quiet. A shaded bus stop rarely makes the news. A row of healthy street trees may be noticed only when it is missing. Yet in a warming climate, the ordinary act of walking to school, waiting outside a shop or sitting in a park depends increasingly on decisions made years earlier by planners, residents and councils who understood that cool places do not happen by accident.
+
+\hfill\small\textit{The Quiet Work of Urban Shade}
+\end{tcolorbox}
+
+\mcq{25}{The main purpose of the passage is to:}{argue that cities should remove roads and buildings}{explain why shade is an important part of urban planning}{describe the history of tree planting in Australia}{warn that trees are too expensive for councils}{compare coastal towns with inland towns}
+\mcq{26}{In the first paragraph, shade is described as ``infrastructure'' because it:}{is always made from metal and concrete}{has practical effects on comfort, safety and energy use}{belongs only near train stations}{must be built underground}{is more attractive than useful}
+\mcq{27}{What causes urban heat islands, according to the passage?}{Too many parks near coastal areas}{Dark roofs, roads and concrete absorbing and releasing heat}{People using drinking fountains during summer}{Trees dropping leaves into gutters}{Temporary shade sails blocking wind}
+\mcq{28}{The passage suggests that heat can affect people by:}{making all outdoor activity impossible}{improving concentration in classrooms}{worsening health conditions and reducing concentration}{causing trees to grow too quickly}{removing the need for public transport}
+\mcq{29}{Why does the author say trees are not ``magic decorations''?}{Trees are ugly in most streets}{Trees need careful planning and suitable conditions to provide useful shade}{Trees work only in wealthy suburbs}{Trees should never be planted near roads}{Trees cool buildings instantly}
+\mcq{30}{The phrase ``planning underground as well as above ground'' refers mainly to:}{building tunnels beneath streets}{considering roots, soil and water as well as the visible canopy}{hiding shade sails below playgrounds}{installing underground air-conditioning}{moving footpaths below street level}
+\mcq{31}{Why might councils use shade sails as well as young trees?}{Shade sails help immediately while trees take years to mature}{Shade sails make trees unnecessary}{Young trees cannot survive near playgrounds}{Shade sails stop leaves entering gutters}{Trees block views but sails do not}
+\mcq{32}{Which option best describes the structure of the passage?}{It tells a personal story, then reveals a surprise ending}{It defines a problem, explains solutions and discusses trade-offs and fairness}{It lists tree species alphabetically}{It compares two fictional cities}{It gives instructions for planting one tree}
+\mcq{33}{The concerns about leaves, roots and views are included to show that:}{tree planting has no disadvantages}{objections exist but can often be managed}{residents should decide all public health policy}{councils should stop planting trees}{allergies are the main cause of urban heat}
+\mcq{34}{What does the passage identify as the ``deeper challenge''?}{choosing the cheapest paving}{making sure shade is distributed fairly}{counting how many leaves fall}{keeping playgrounds empty in summer}{finding coastal land for new suburbs}
+\mcq{35}{The word \textbf{priorities} in the sixth paragraph is closest in meaning to:}{decorations}{first concerns}{mistakes}{records}{delays}
+\mcq{36}{The final paragraph suggests that shade planning is often:}{dramatic and instantly famous}{quiet but important over time}{useful only during storms}{simple enough to ignore}{completed in a single week}
+\mcq{37}{Which statement would the author most likely agree with?}{Cooler public spaces require long-term decisions and maintenance}{Urban trees are mainly a matter of personal taste}{Heat affects every neighbourhood in exactly the same way}{Temporary shade is always better than trees}{Councils should plant trees only where residents request them}
+\mcq{38}{The tone of the passage is best described as:}{informative and measured}{angry and insulting}{comic and exaggerated}{mysterious and suspenseful}{dismissive and sarcastic}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following two passages to answer Questions 39--45.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+\textbf{Passage A}\\
+Our school should replace one assembly each fortnight with a student-led repair cafe. Students could bring broken pencil cases, loose buttons, flat bicycle tyres or simple electronics and learn how to mend them with supervision. The aim would not be to turn everyone into an expert, but to build confidence, reduce waste and show that objects do not always need to be thrown away when they stop working perfectly.
+
+\medskip
+\textbf{Passage B}\\
+A repair cafe sounds useful, but schools already struggle to fit everything into the timetable. Assemblies are one of the few times the whole school receives the same messages about events, safety and achievement. If a repair program is introduced, it should be an optional lunchtime club rather than a replacement for assemblies that serve the entire community.
+
+\hfill\small\textit{Two Views on a School Repair Cafe}
+\end{tcolorbox}
+
+\mcq{39}{What is the main difference between the two passages?}{Passage A supports replacing some assemblies, while Passage B prefers an optional club}{Passage A dislikes practical skills, while Passage B supports them}{Passage A is about sport, while Passage B is about music}{Passage A wants more homework, while Passage B wants less}{Passage A argues against reducing waste}
+\mcq{40}{According to Passage A, one benefit of a repair cafe would be that students:}{would avoid all assemblies forever}{could learn practical skills and reduce waste}{would no longer need teachers}{could sell repaired items for profit}{would stop using bicycles}
+\mcq{41}{Passage B's strongest concern is that:}{repairing objects is impossible for students}{assemblies provide shared school communication}{students dislike lunchtime clubs}{broken objects should always be replaced}{safety messages are unnecessary}
+\mcq{42}{The phrase ``not ... to turn everyone into an expert'' in Passage A suggests the program would aim to be:}{introductory and confidence-building}{highly competitive}{only for advanced students}{unrelated to learning}{run without supervision}
+\mcq{43}{Which option best describes the tone of Passage B?}{cautious and practical}{furious and mocking}{excited and poetic}{confused and apologetic}{careless and humorous}
+\mcq{44}{Both passages assume that a repair cafe would:}{require some place in the school schedule}{replace every subject}{be too dangerous to try}{have no educational value}{happen during holidays}
+\mcq{45}{Which compromise best fits both passages?}{Cancel all assemblies immediately}{Run a supervised lunchtime repair club first, then review whether it should expand}{Ban students from bringing broken items to school}{Make repairs compulsory in every class}{Stop teaching practical skills}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 46--50.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+Jonah found the envelope wedged behind the library return chute. It was not addressed to anyone, but across the front someone had written: \textit{Open only when the clock forgets}. He nearly laughed, until the clock above the circulation desk clicked from 4:12 back to 4:11. The librarian did not look up. Around him, pages rustled, keyboards tapped, and nobody else seemed to notice that one minute had quietly repeated itself.
+
+\hfill\small\textit{When the Clock Forgets}
+\end{tcolorbox}
+
+\mcq{46}{What first makes the envelope seem mysterious?}{It is too heavy to lift}{It has unusual instructions written on it}{It is addressed to the librarian}{It contains library fines}{It falls from the ceiling}
+\mcq{47}{Why does Jonah nearly laugh?}{The message on the envelope seems strange or impossible at first}{The librarian tells a joke}{The clock makes a funny noise}{He dislikes returning books}{He already knows what is inside}
+\mcq{48}{The clock moving from 4:12 back to 4:11 suggests that:}{time may be behaving unusually}{the library is closing early}{Jonah cannot read clocks}{the clock has been removed}{the envelope is empty}
+\mcq{49}{The fact that nobody else notices the repeated minute creates a feeling of:}{public celebration}{ordinary routine mixed with suspense}{clear explanation}{anger at the librarian}{complete safety}
+\mcq{50}{Which genre does the passage most strongly suggest?}{realistic sports report}{historical biography}{mystery or speculative fiction}{formal science article}{travel advertisement}
+
+\ariseendsec{READING COMPREHENSION SECTION}
+
+\fancyhead[R]{\small\textit{Section 4: Verbal Reasoning}}
+\sectionbanner{SECTION 4: VERBAL REASONING}
+\sectioninfo{30 minutes}{60 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\mcq{1}{Choose the word that best completes the sentence: The guide gave a \underline{\hspace{1.2cm}} explanation, so even the youngest visitors understood the exhibit.}{lucid}{distant}{fragile}{reluctant}{ornate}
+\mcq{2}{\textbf{CANVAS} is to \textbf{PAINTER} as \textbf{CLAY} is to:}{sculptor}{gallery}{kiln}{portrait}{colour}
+\mcq{3}{Which word is most nearly opposite in meaning to \textbf{abundant}?}{plentiful}{scarce}{generous}{fertile}{crowded}
+\mcq{4}{Which word does \textbf{not} belong?}{whisper}{murmur}{mutter}{shout}{sigh}
+\mcq{5}{Which word would come third in a dictionary?\\\textit{signal, signature, signify, sight, silent}}{sight}{signal}{signature}{signify}{silent}
+\mcq{6}{Which option, when rearranged, does \textbf{not} make a type of weather?}{NIAR}{WONS}{LIHA}{BRIZEE}{GFO}
+\mcq{7}{A word means ``to make less severe''. Which word is it?}{intensify}{mitigate}{provoke}{assemble}{conceal}
+\mcq{8}{In the sentence ``The committee tabled the proposal until July'', \textbf{tabled} most nearly means:}{placed on furniture}{postponed for later consideration}{decorated with a cloth}{accepted immediately}{lost permanently}
+\mcq{9}{\textbf{SPHERE} is to \textbf{ROUND} as \textbf{CUBE} is to:}{square-faced}{hollow}{soft}{circular}{transparent}
+\mcq{10}{All glims are norks. No norks are pells. Which statement must be true?}{All pells are glims}{No glims are pells}{Some pells are norks}{All norks are glims}{Some glims are pells}
+\mcq{11}{Which pair of words are closest in meaning?}{candid and secretive}{brief and concise}{timid and reckless}{ancient and modern}{expand and reduce}
+\mcq{12}{Choose the best bridge word: river is to bank as road is to \underline{\hspace{1.2cm}}.}{kerb}{water}{vehicle}{bridge}{journey}
+\mcq{13}{Which sentence uses \textbf{imply} correctly?}{The teacher implied the instructions directly on the board.}{Her raised eyebrow seemed to imply doubt.}{He implied the box onto the shelf.}{The result was imply and clear.}{They implied loudly through the microphone.}
+\mcq{14}{Find the missing word: \textbf{seed} is to \textbf{plant} as \textbf{spark} is to:}{flame}{ash}{wood}{smoke}{match}
+\mcq{15}{Which word is most similar in meaning to \textbf{meticulous}?}{careless}{precise}{ordinary}{rapid}{generous}
+\mcq{16}{Lena is older than Omar. Priya is younger than Omar but older than Sam. Who is youngest?}{Lena}{Omar}{Priya}{Sam}{Cannot be determined}
+\mcq{17}{Which option best completes the analogy? \textbf{Author} is to \textbf{novel} as \textbf{composer} is to:}{orchestra}{melody}{symphony}{instrument}{stage}
+\mcq{18}{Which word does \textbf{not} share the same prefix meaning?}{preview}{preheat}{prevent}{prepay}{prearrange}
+\mcq{19}{The words \textit{fragile, brittle, delicate, breakable} are alike. Which word fits best with them?}{sturdy}{frail}{solid}{firm}{durable}
+\mcq{20}{Which phrase best matches this word picture?\\[0.1cm]\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.32\textwidth]\centering\large\textbf{READ}\\[0.15cm]\textbf{BETWEEN}\\[0.15cm]\textbf{LINES}\end{tcolorbox}}{read the fine print}{read between the lines}{line by line}{cross the line}{last line of defence}
+\mcq{21}{If \textit{dax} means blue, \textit{mori} means stone, and \textit{fel} means small, what could \textit{fel dax mori} mean?}{small blue stone}{blue small stone}{stone small blue}{small stone blue}{blue stone small}
+\mcq{22}{Which word is closest in meaning to \textbf{scrutinise}?}{ignore}{examine}{decorate}{borrow}{simplify}
+\mcq{23}{Which option best completes the sentence? The evidence was \underline{\hspace{1.2cm}}, so the judges asked for more information before deciding.}{conclusive}{insufficient}{lavish}{automatic}{transparent}
+\mcq{24}{\textbf{Thermometer} is to \textbf{temperature} as \textbf{barometer} is to:}{distance}{pressure}{speed}{weight}{brightness}
+\mcq{25}{Which word would come last in a dictionary?}{catalogue}{caterpillar}{cathedral}{category}{caution}
+\mcq{26}{Which word is most nearly opposite in meaning to \textbf{expand}?}{extend}{increase}{contract}{develop}{inflate}
+\mcq{27}{The letters in \textbf{LISTEN} can be rearranged to make:}{silent}{enlist}{tinsel}{All of A, B and C}{Only A and B}
+\mcq{28}{Which statement is a fact rather than an opinion?}{The school garden is the prettiest area on campus}{The garden contains twelve raised beds}{Gardening is more enjoyable than sport}{The new path looks excellent}{Everyone should join garden club}
+\mcq{29}{\textbf{Evaporate} is to \textbf{liquid} as \textbf{sublime} is to:}{solid}{gas}{steam}{rain}{salt}
+\mcq{30}{Which word does not belong?}{oak}{maple}{cedar}{willow}{orchid}
+\mcq{31}{A sentence that is deliberately gentler than the full truth is called:}{hyperbole}{understatement}{rhyme}{alliteration}{onomatopoeia}
+\mcq{32}{Which option best completes the analogy? \textbf{Reluctant} is to \textbf{eager} as \textbf{scarce} is to:}{rare}{limited}{abundant}{missing}{careful}
+\mcq{33}{Which word best fits both blanks? The artist used a fine \underline{\hspace{1cm}} to paint the branch, then cleaned the \underline{\hspace{1cm}} carefully.}{brush}{bark}{leaf}{frame}{shade}
+\mcq{34}{Which option contains a spelling error?}{accommodate}{necessary}{definite}{seperate}{calendar}
+\mcq{35}{If \textit{mav} = after, \textit{sol} = rain, and \textit{nek} = grass, what means ``after rain''?}{mav sol}{sol mav}{nek sol}{mav nek}{sol nek}
+\mcq{36}{Which word is closest in meaning to \textbf{resilient}?}{flexible and able to recover}{easily bored}{strictly silent}{brightly coloured}{carelessly made}
+\mcq{37}{Choose the best group label for \textit{violin, cello, viola, double bass}.}{woodwinds}{strings}{percussion}{brass}{keyboards}
+\mcq{38}{Which word is most nearly opposite in meaning to \textbf{transparent}?}{clear}{obvious}{opaque}{honest}{thin}
+\mcq{39}{\textbf{Compass} is to \textbf{direction} as \textbf{clock} is to:}{journey}{time}{north}{battery}{sound}
+\mcq{40}{A, C, F, J, O, \underline{\hspace{0.8cm}}. Which letter comes next?}{S}{T}{U}{V}{W}
+\mcq{41}{Which option best completes the sentence? The captain remained \underline{\hspace{1.2cm}} during the emergency, which helped the crew stay focused.}{composed}{careless}{boastful}{drowsy}{resentful}
+\mcq{42}{Which word does not belong with the others?}{argue}{debate}{dispute}{concur}{contest}
+\mcq{43}{What is the meaning of \textbf{current} in ``The current carried the leaves downstream''?}{present time}{flow of water}{popular trend}{electric charge}{newspaper issue}
+\mcq{44}{Which pair has the same relationship as \textbf{doctor:hospital}?}{pilot:airport}{teacher:book}{artist:paint}{chef:recipe}{runner:shoe}
+\mcq{45}{If every zindle is a frop and some frops are lerns, which conclusion is certain?}{Some zindles are lerns}{All frops are zindles}{Every zindle is a frop}{No lerns are frops}{All lerns are zindles}
+\mcq{46}{Which option is a synonym for \textbf{reprimand}?}{praise}{scold}{invite}{repair}{measure}
+\mcq{47}{Which option best completes the analogy? \textbf{Feather} is to \textbf{bird} as \textbf{scale} is to:}{fish}{nest}{wing}{river}{shell}
+\mcq{48}{Which word would come second in a dictionary?}{brisk}{bristle}{brilliant}{brief}{brigade}
+\mcq{49}{A phrase that compares using ``like'' or ``as'' is a:}{metaphor}{simile}{pun}{symbol}{clause}
+\mcq{50}{Which two words are closest in meaning?}{lavish and sparse}{hostile and friendly}{verify and confirm}{conceal and reveal}{wander and settle}
+\mcq{51}{In a code, CAT is written as DBU. How is DOG written?}{EPH}{FQI}{CNE}{EOG}{FPG}
+\mcq{52}{Which word best completes the sentence? The old rule had become \underline{\hspace{1.2cm}}, so the committee replaced it.}{obsolete}{recent}{annual}{curious}{portable}
+\mcq{53}{Which option is an antonym of \textbf{generous}?}{kind}{lavish}{selfish}{helpful}{open}
+\mcq{54}{All the words share a common property: \textit{level, civic, radar, refer}. Which word also fits?}{river}{rotor}{raven}{reward}{reader}
+\mcq{55}{Which option best describes the relationship between \textbf{borrow} and \textbf{lend}?}{They are synonyms}{They are opposites in direction of the same action}{One is a type of the other}{They are both adjectives}{They are unrelated}
+\mcq{56}{Choose the best missing word: \textbf{cautious} is to \textbf{reckless} as \textbf{humble} is to \underline{\hspace{1cm}}.}{modest}{proud}{quiet}{nervous}{patient}
+\mcq{57}{Which option uses \textbf{affect} correctly?}{The affect of the rain was flooding.}{The rain may affect the match schedule.}{Her speech had a strong affect on us.}{Affect was the final result.}{The affect decision was delayed.}
+\mcq{58}{Which word does not belong?}{triangle}{square}{circle}{rectangle}{rhombus}
+\mcq{59}{Which option best completes the analogy? \textbf{Archive} is to \textbf{records} as \textbf{reservoir} is to:}{water}{books}{roads}{tools}{paint}
+\mcq{60}{Five books are arranged so that the atlas is left of the novel, the poetry book is right of the atlas, and the dictionary is left of every other book. Which book must be first?}{atlas}{novel}{poetry book}{dictionary}{cannot be determined}
+
+\ariseendsec{VERBAL REASONING SECTION}
+
+\fancyhead[R]{\small\textit{Section 5: Persuasive Writing}}
+\sectionbanner{SECTION 5: PERSUASIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=white,colframe=ariseblack,arc=2mm,boxrule=1pt]
+  \textbf{\large BACKGROUND INFORMATION}\\[0.2cm]
+  \small
+  Some schools are experimenting with one afternoon each week devoted to practical community projects. Students might help maintain a local garden, prepare displays for a neighbourhood event, design recycling campaigns, or assist younger students with reading games.
+
+  Supporters argue that community projects build responsibility, teamwork and real-world problem solving. They say students remember learning more deeply when they use it outside the classroom.
+
+  Others argue that school time is limited and should focus on core subjects. They worry that community projects may be hard to organise fairly and could reduce time for exam preparation, sport, music or rest.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+  \centering\textbf{\large WRITING TASK}\\[0.2cm]
+  \large\textit{``All schools should set aside one afternoon each week for practical community projects.''}\\[0.2cm]
+  \normalsize Write a persuasive piece \textbf{either for or against} this statement.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+  \item State your position clearly in your opening paragraph.
+  \item Support your argument with at least \textbf{two distinct reasons}.
+  \item Acknowledge and counter at least one opposing viewpoint.
+  \item Use persuasive language suited to a school community audience.
+  \item Aim for \textbf{200--280 words}.
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\ariseendsec{PERSUASIVE WRITING SECTION}
+
+\fancyhead[R]{\small\textit{Section 6: Creative Writing}}
+\sectionbanner{SECTION 6: CREATIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+  \centering\textbf{\large WRITING TASK}\\[0.2cm]
+  \large\textit{Write a story that begins with the following sentence:}\\[0.2cm]
+  \large ``When the map in the library atlas changed overnight, only one street was missing.'' 
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+  \item Create a clear setting, character and problem.
+  \item Use descriptive language to build atmosphere.
+  \item Develop the story beyond the opening sentence.
+  \item Include a satisfying ending or meaningful moment of change.
+  \item Aim for \textbf{200--280 words}.
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\vspace{0.4cm}
+\begin{center}
+  \begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=0.88\textwidth,arc=2mm,boxrule=1.5pt]
+    \color{white}\centering\large\textbf{END OF EXAM SET 6}\\[0.15cm]
+    \normalsize\textit{You have completed all six sections. Please review your work.}\\[0.1cm]
+    \small\textit{ARise Tutoring Practice Exam Package\ \ |\ \ \textcopyright\ ARise Tutoring 2026}
+  \end{tcolorbox}
+\end{center}
+
+\end{document}

@@ -1,0 +1,2148 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{array,colortbl,booktabs,tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multicol}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usetikzlibrary{calc,arrows.meta,angles,quotes,intersections}
+
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{label=\textbf{\Alph*.}, leftmargin=1.5cm, itemsep=2pt}
+
+\newcommand{\sectionbanner}[1]{%
+	\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,
+		width=\textwidth,arc=0mm,boxrule=0pt,top=5pt,bottom=5pt]
+		\color{white}\Large\textbf{#1}
+\end{tcolorbox}}
+
+\newcommand{\sectioninfo}[3]{%
+	\begin{tcolorbox}[colback=lightgray,colframe=medgray,
+		width=\textwidth,boxrule=0.5pt,top=3pt,bottom=3pt]
+		\textbf{Time:} #1\quad|\quad\textbf{Questions:} #2\quad|\quad\textbf{Calculators:} #3
+	\end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\hqn}[1]{\needspace{20\baselineskip}\vspace{0.8em}\noindent\textbf{\textit{Question #1}}\par\vspace{0.25em}}
+\newcommand{\qn}[1]{\needspace{12\baselineskip}\vspace{0.55em}\noindent\textbf{Question #1}\par\vspace{0.1em}}
+
+\newcommand{\ariseendsec}[1]{%
+	\vspace{0.4cm}
+	\begin{center}
+		\colorbox{lightgray}{\makebox[0.92\textwidth]{\textbf{END OF #1}}}\\[0.15cm]
+		\small\textit{Check your work, then proceed to the next section.}
+	\end{center}\newpage}
+
+\newcommand{\planbox}{\begin{tcolorbox}[colback=white,colframe=medgray,
+		arc=1mm,boxrule=0.5pt,title=\textbf{Planning Space (not assessed)}]
+		\vspace{3.8cm}\end{tcolorbox}\vspace{0.3cm}}
+
+\newcommand{\writinglines}[1][16]{%
+	\foreach \i in {1,...,#1}{\noindent\rule{\textwidth}{0.3pt}\\[0.52cm]}}
+
+\begin{document}
+
+	% ============================================================
+	%  COVER PAGE
+	% ============================================================
+	\thispagestyle{empty}
+	\vspace*{1cm}
+	\begin{center}
+		{\Large\textbf{ARISE TUTORING}}\\[0.3cm]
+		{\Huge\textbf{YEAR 8 \& 9 SHS PRACTICE EXAM}}\\[0.9cm]
+		\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,width=0.70\textwidth,arc=2mm,boxrule=1.5pt]
+			\centering
+			{\Large\textbf{EXAM SET 3}}\\[0.2cm]
+			\large Complete Practice Examination
+		\end{tcolorbox}
+		\vspace{0.7cm}
+		\begin{minipage}{0.86\textwidth}\centering\normalsize
+			\begin{tabular}{r@{\quad}l}
+				\textbf{Section 1: Mathematics}           & 30 min $|$ 35 questions\\[3pt]
+				\textbf{Section 2: Numerical Reasoning}   & 30 min $|$ 50 questions\\[3pt]
+				\textbf{Section 3: Reading Comprehension} & 35 min $|$ 50 questions\\[3pt]
+				\textbf{Section 4: Verbal Reasoning}      & 30 min $|$ 60 questions\\[3pt]
+				\textbf{Section 5: Persuasive Writing}    & 20 min $|$ 1 extended task\\[3pt]
+				\textbf{Section 6: Creative Writing}      & 20 min $|$ 1 extended task\\[6pt]
+			\end{tabular}\\[0.4cm]
+			\textbf{Total Time: 2 hours 45 minutes}
+		\end{minipage}
+		\vspace{0.7cm}
+
+		\begin{tcolorbox}[colback=white,colframe=ariseblack,width=0.86\textwidth,arc=2mm,boxrule=1pt]
+			\centering\textbf{IMPORTANT INFORMATION}\\[0.2cm]
+			\begin{itemize}[leftmargin=1.4cm,itemsep=1pt]
+				\item Complete each section under strict timed conditions
+				\item Calculators are \textbf{NOT} permitted in any section
+				\item Five options (A--E) per question; no penalty for incorrect answers
+				\item Attempt every question; you may write on this paper
+			\end{itemize}
+		\end{tcolorbox}
+		\vspace{0.7cm}
+		\textbf{Student Name:}\;\underline{\hspace{7cm}}\quad\textbf{Date:}\;\underline{\hspace{3cm}}
+	\end{center}
+	\vfill
+	\begin{center}
+		\fbox{\parbox{0.86\textwidth}{\centering\small
+				\textbf{DISCLAIMER \& COPYRIGHT}\\[0.1cm]
+				This material is the copyrighted property of ARise Tutoring. For personal student use only.
+				Unauthorised reproduction or distribution is strictly prohibited.}}
+	\end{center}
+	\newpage
+
+\raggedright
+
+% ============================================================
+%  SECTION 1: MATHEMATICS
+% ============================================================
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 3}}
+\fancyhead[R]{\small\textit{Section 1: Mathematics}}
+\sectionbanner{SECTION 1: MATHEMATICS}
+\sectioninfo{30 minutes}{35 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+You may write on this paper. No calculators permitted.
+
+\vspace{0.3cm}
+
+\hqn{1}
+A warehouse stores identical cartons. Each carton holds $2^3$ folders and each shelf holds $2^2$ cartons. One aisle has $2^4$ shelves, and the warehouse has $2^2$ such aisles.
+How many folders are stored in the warehouse in total?
+Give your answer as a power of 2.
+
+\begin{enumerate}
+	\item $2^9$
+	\item $2^{10}$
+	\item $2^{11}$
+	\item $2^{12}$
+	\item $2^{13}$
+\end{enumerate}
+
+\qn{2}
+Mia ate $\dfrac{2}{5}$ of a birthday cake. She then gave $\dfrac{1}{4}$ of what remained to her brother.
+What fraction of the \textbf{original} cake is left?
+
+\begin{enumerate}
+	\item $\dfrac{3}{20}$
+	\item $\dfrac{9}{20}$
+	\item $\dfrac{7}{20}$
+	\item $\dfrac{1}{2}$
+	\item $\dfrac{3}{10}$
+\end{enumerate}
+
+\qn{3}
+A jacket originally priced at \$80 is marked up by 15\%, then sold at a further 20\% discount on the new price.
+What is the final selling price?
+
+\begin{enumerate}
+	\item \$68.00
+	\item \$73.60
+	\item \$76.00
+	\item \$79.20
+	\item \$84.00
+\end{enumerate}
+
+\qn{4}
+A regional bus leaves Melbourne at 7:45\,am and travels at a constant speed of 80\,km/h for 2.5 hours without stopping.
+At what time does the bus arrive at its destination?
+
+\begin{enumerate}
+	\item 9:45\,am
+	\item 10:00\,am
+	\item 10:15\,am
+	\item 10:30\,am
+	\item 10:45\,am
+\end{enumerate}
+
+\qn{5}
+If $a=3$ and $b=-2$, find the value of $2a^2-ab+b^2$.
+
+\begin{enumerate}
+	\item 22
+	\item 26
+	\item 28
+	\item 32
+	\item 34
+\end{enumerate}
+
+\qn{6}
+Two numbers are in the ratio $5:3$ and their sum is 96.
+What is the \textbf{larger} number?
+
+\begin{enumerate}
+	\item 36
+	\item 48
+	\item 54
+	\item 60
+	\item 72
+\end{enumerate}
+
+\hqn{7}
+The bar chart below shows the number of books borrowed from a school library in each of five months.
+
+\begin{center}
+	\begin{tikzpicture}
+		\begin{axis}[
+			ybar,
+			bar width=0.45cm,
+			width=9cm, height=6cm,
+			ylabel={Books borrowed},
+			symbolic x coords={Jan,Feb,Mar,Apr,May},
+			xtick=data,
+			x tick label style={font=\small},
+			ymin=0, ymax=70,
+			ytick={0,10,20,30,40,50,60,70},
+			axis lines=left,
+			label style={font=\small},
+			enlarge x limits=0.15,
+			nodes near coords,
+			nodes near coords style={font=\tiny},
+			]
+			\addplot[fill=black!70] coordinates {(Jan,45)(Feb,52)(Mar,48)(Apr,61)(May,54)};
+		\end{axis}
+	\end{tikzpicture}
+\end{center}
+
+Which month shows the \textbf{largest increase} in borrowings compared with the previous month?
+
+\begin{enumerate}
+	\item February
+	\item March
+	\item April
+	\item May
+	\item January
+\end{enumerate}
+
+\qn{8}
+Evaluate $\dfrac{3}{4}+\dfrac{5}{6}-\dfrac{1}{2}$.
+
+\begin{enumerate}
+	\item $\dfrac{7}{12}$
+	\item $\dfrac{11}{12}$
+	\item $\dfrac{13}{12}$
+	\item $\dfrac{5}{6}$
+	\item $\dfrac{7}{6}$
+\end{enumerate}
+
+\qn{9}
+A town's population increases from 12\,000 to 13\,800 over one year.
+What is the percentage increase?
+
+\begin{enumerate}
+	\item 12\%
+	\item 13\%
+	\item 14\%
+	\item 15\%
+	\item 18\%
+\end{enumerate}
+
+\qn{10}
+The first four terms of a linear sequence are 5,\ 9,\ 13 and 17.
+What is the 10th term of this sequence?
+
+\begin{enumerate}
+	\item 37
+	\item 39
+	\item 41
+	\item 43
+	\item 45
+\end{enumerate}
+
+\qn{11}
+Solve for $x$:\quad $3(x-4)=2x+7$.
+
+\begin{enumerate}
+	\item 11
+	\item 15
+	\item 19
+	\item 23
+	\item 7
+\end{enumerate}
+
+\hqn{12}
+In triangle $PQR$, the interior angle at $Q$ is $38^\circ$ and the interior angle at $R$ is $71^\circ$.
+
+\begin{center}
+	\begin{tikzpicture}[scale=0.95]
+		\coordinate (Q) at (0,0);
+		\coordinate (R) at (5.5,0);
+		\coordinate (P) at (2.2,3.2);
+		\draw[thick] (Q)--(R)--(P)--cycle;
+		\node[below] at (Q) {$Q$};
+		\node[below] at (R) {$R$};
+		\node[above] at (P) {$P$};
+		\pic[draw,thick,"$38^\circ$" {font=\scriptsize},angle radius=0.5cm]{angle=R--Q--P};
+		\pic[draw,thick,"$71^\circ$" {font=\scriptsize},angle radius=0.5cm]{angle=P--R--Q};
+		\pic[draw,thick,"$x$" {font=\scriptsize},angle radius=0.5cm]{angle=Q--P--R};
+	\end{tikzpicture}
+\end{center}
+
+Find angle $x$ at vertex $P$.
+
+\begin{enumerate}
+	\item $61^\circ$
+	\item $67^\circ$
+	\item $71^\circ$
+	\item $109^\circ$
+	\item $142^\circ$
+\end{enumerate}
+
+\qn{13}
+At a fruit stall, four apples and three oranges cost \$17. Two apples and five oranges cost \$19.
+What is the total cost of one apple and one orange?
+
+\begin{enumerate}
+	\item \$4.00
+	\item \$4.50
+	\item \$5.00
+	\item \$5.50
+	\item \$6.00
+\end{enumerate}
+
+\qn{14}
+Using the bar chart in Question~7, what is the \textbf{total} number of books borrowed over the five months?
+
+\begin{enumerate}
+	\item 248
+	\item 252
+	\item 256
+	\item 260
+	\item 264
+\end{enumerate}
+
+\qn{15}
+A cylinder has radius 3\,cm and height 10\,cm.
+What is its volume?
+
+\begin{enumerate}
+	\item $30\pi$\,cm$^3$
+	\item $60\pi$\,cm$^3$
+	\item $90\pi$\,cm$^3$
+	\item $120\pi$\,cm$^3$
+	\item $180\pi$\,cm$^3$
+\end{enumerate}
+
+\qn{16}
+A tablet is sold for \$550 including 10\% GST.
+What was the price before GST was added?
+
+\begin{enumerate}
+	\item \$495
+	\item \$500
+	\item \$505
+	\item \$515
+	\item \$550
+\end{enumerate}
+
+\qn{17}
+Solve for $x$:\quad $5(x+2)-3(x-4)=32$.
+
+\begin{enumerate}
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+	\item 7
+\end{enumerate}
+
+\hqn{18}
+In the diagram, lines $AB$ and $CD$ are parallel. Line $EF$ is a transversal.
+
+\begin{center}
+	\begin{tikzpicture}[scale=0.9]
+		\coordinate (E) at (1.5,-0.8);
+		\coordinate (F) at (4.5,2.8);
+		\draw[thick, name path=AB] (-0.5,2)--(6.5,2) node[right] {$AB$};
+		\draw[thick, name path=CD] (-0.5,0)--(6.5,0) node[right] {$CD$};
+		\draw[thick, name path=EF] (E)--(F) node[above right] {$EF$};
+		\path[name intersections={of=AB and EF, by=Ttop}];
+		\path[name intersections={of=CD and EF, by=Tbot}];
+		\coordinate (TtopA) at ($(Ttop)+(1,0)$);
+		\coordinate (TtopE) at ($(Ttop)!0.65!(E)$);
+		\coordinate (TbotA) at ($(Tbot)+(1,0)$);
+		\coordinate (TbotF) at ($(Tbot)!0.65!(F)$);
+		\pic[draw,thick,"$118^\circ$" {font=\footnotesize,xshift=1pt},angle radius=0.5cm]{angle=TtopA--Ttop--TtopE};
+		\pic[draw,thick,"$y$" {font=\footnotesize},angle radius=0.5cm]{angle=TbotA--Tbot--TbotF};
+	\end{tikzpicture}
+\end{center}
+
+Angle $y$ and the $118^\circ$ angle are co-interior angles.
+Find the value of $y$.
+
+\begin{enumerate}
+	\item $52^\circ$
+	\item $58^\circ$
+	\item $62^\circ$
+	\item $118^\circ$
+	\item $128^\circ$
+\end{enumerate}
+
+\qn{19}
+A swimming pool already contains 240 litres of water and holds 1800 litres when full. A hose fills the pool at 12 litres per minute, starting at 3:20\,pm.
+At what time will the pool be full?
+
+\begin{enumerate}
+	\item 5:00\,pm
+	\item 5:10\,pm
+	\item 5:20\,pm
+	\item 5:30\,pm
+	\item 5:40\,pm
+\end{enumerate}
+
+\qn{20}
+What is $\dfrac{3}{8}$ of 96?
+
+\begin{enumerate}
+	\item 24
+	\item 32
+	\item 36
+	\item 48
+	\item 72
+\end{enumerate}
+
+\qn{21}
+Find the sum of the first 12 positive even numbers.
+
+\begin{enumerate}
+	\item 132
+	\item 144
+	\item 150
+	\item 156
+	\item 168
+\end{enumerate}
+
+\qn{22}
+Find the midpoint of the line segment joining $A(2,\,5)$ and $B(8,\,9)$.
+
+\begin{enumerate}
+	\item $(4,\,6)$
+	\item $(5,\,7)$
+	\item $(6,\,8)$
+	\item $(10,\,14)$
+	\item $(3,\,4)$
+\end{enumerate}
+
+\qn{23}
+In a survey of 420 students, 40\% prefer soccer and 25\% prefer basketball. The rest prefer other sports.
+How many students prefer other sports?
+
+\begin{enumerate}
+	\item 105
+	\item 126
+	\item 147
+	\item 168
+	\item 189
+\end{enumerate}
+
+\qn{24}
+A trapezium has parallel sides of length 10\,cm and 6\,cm, and the perpendicular distance between them is 4\,cm.
+What is the area of the trapezium?
+
+\begin{enumerate}
+	\item 24\,cm$^2$
+	\item 28\,cm$^2$
+	\item 32\,cm$^2$
+	\item 36\,cm$^2$
+	\item 40\,cm$^2$
+\end{enumerate}
+
+\qn{25}
+Two cars start at 9:00\,am from towns 270\,km apart and drive toward each other at constant speeds of 60\,km/h and 90\,km/h.
+At what time do they meet?
+
+\begin{enumerate}
+	\item 10:18\,am
+	\item 10:36\,am
+	\item 10:48\,am
+	\item 11:00\,am
+	\item 11:12\,am
+\end{enumerate}
+
+\qn{26}
+Simplify $\dfrac{2x+6}{2}+\dfrac{3x-9}{3}$, then find the value when $x=7$.
+
+\begin{enumerate}
+	\item 7
+	\item 10
+	\item 12
+	\item 14
+	\item 21
+\end{enumerate}
+
+\qn{27}
+On a map with scale $1:25\,000$, a river is drawn 8\,cm long.
+What is the actual length of the river?
+
+\begin{enumerate}
+	\item 0.8\,km
+	\item 1.2\,km
+	\item 1.6\,km
+	\item 2.0\,km
+	\item 2.5\,km
+\end{enumerate}
+
+\qn{28}
+Using the bar chart in Question~7, what is the \textbf{mean} number of books borrowed per month?
+
+\begin{enumerate}
+	\item 50
+	\item 51
+	\item 52
+	\item 53
+	\item 54
+\end{enumerate}
+
+\hqn{29}
+A rectangle has length 12\,cm and width 5\,cm, as shown.
+
+\begin{center}
+	\begin{tikzpicture}[scale=0.55]
+		\draw[thick,fill=lightgray!40] (0,0) rectangle (12,5);
+		\draw[thick,dashed] (0,0)--(12,5);
+		\node[below] at (6,0) {\small 12\,cm};
+		\node[left] at (0,2.5) {\small 5\,cm};
+		\node[above right,font=\small] at (6,2.5) {$d$};
+	\end{tikzpicture}
+\end{center}
+
+What is the length of the diagonal $d$?
+
+\begin{enumerate}
+	\item 11\,cm
+	\item 12\,cm
+	\item 13\,cm
+	\item 14\,cm
+	\item 17\,cm
+\end{enumerate}
+
+\qn{30}
+A bicycle originally priced at \$120 is discounted by 25\%. A club member receives an extra 10\% off the sale price.
+What does the member pay?
+
+\begin{enumerate}
+	\item \$78
+	\item \$81
+	\item \$84
+	\item \$87
+	\item \$90
+\end{enumerate}
+
+\qn{31}
+Evaluate $\dfrac{5}{6}\div\dfrac{2}{3}$.
+
+\begin{enumerate}
+	\item $\dfrac{5}{9}$
+	\item $\dfrac{4}{5}$
+	\item $\dfrac{5}{4}$
+	\item $\dfrac{3}{2}$
+	\item $\dfrac{9}{5}$
+\end{enumerate}
+
+\qn{32}
+The sum of two consecutive integers is 47.
+What is their product?
+
+\begin{enumerate}
+	\item 546
+	\item 552
+	\item 558
+	\item 560
+	\item 576
+\end{enumerate}
+
+\qn{33}
+A cuboid has length 4\,cm, width 5\,cm and height 6\,cm.
+What is its total surface area?
+
+\begin{enumerate}
+	\item 124\,cm$^2$
+	\item 136\,cm$^2$
+	\item 148\,cm$^2$
+	\item 152\,cm$^2$
+	\item 164\,cm$^2$
+\end{enumerate}
+
+\qn{34}
+A retailer buys goods for \$240 and sells them for \$300.
+What is the profit as a percentage of the \textbf{cost price}?
+
+\begin{enumerate}
+	\item 20\%
+	\item 22\%
+	\item 25\%
+	\item 28\%
+	\item 30\%
+\end{enumerate}
+
+\qn{35}
+At a school concert, 240 tickets are sold for a total of \$2\,320. Adult tickets cost \$12 each and child tickets cost \$8 each.
+How many adult tickets were sold?
+
+\begin{enumerate}
+	\item 80
+	\item 90
+	\item 100
+	\item 110
+	\item 120
+\end{enumerate}
+
+\ariseendsec{MATHEMATICS SECTION}
+	%  SECTION 2: NUMERICAL REASONING
+	% ============================================================
+	\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 3}}
+	\fancyhead[R]{\small\textit{Section 2: Numerical Reasoning}}
+	\sectionbanner{SECTION 2: NUMERICAL REASONING}
+	\sectioninfo{30 minutes}{50 questions}{NOT permitted}
+	
+	\textbf{Instructions:} Answer all 50 questions. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+	
+	\vspace{0.2cm}
+	
+	\qn{1}
+	A chef divides a cake into 8 equal slices. She then cuts 5 of those slices in half and the remaining 3 into thirds. How many pieces does she now have?
+	\begin{enumerate}
+		\item 17\item 18\item 19\item 20\item 21
+	\end{enumerate}
+	
+	\qn{2}
+	The numbers in the grid follow a pattern. Find the missing value.\\[0.2cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 21&27&33\\\hline 12&18&24\\\hline 3&9&\textbf{?}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 12\item 13\item 14\item 15\item 16
+	\end{enumerate}
+	
+	\qn{3}
+	A market stall buys mangoes for \$0.75 each and sells them for \$1.35 each. How many mangoes must be sold to make a profit of \$540?
+	\begin{enumerate}
+		\item 800\item 850\item 900\item 950\item 1\,000
+	\end{enumerate}
+	
+	\qn{4}
+	What is the missing number?\quad $4\quad12\quad\mathbf{?}\quad108\quad324$
+	\begin{enumerate}
+		\item 24\item 30\item 36\item 42\item 48
+	\end{enumerate}
+	
+	\noindent\textbf{Use the table below to answer Questions 5 and 6.}\\[0.15cm]
+	The table shows data on 3-bedroom houses sold in five regional Victorian towns over 12 months.\\[0.1cm]
+	\begin{tabular}{|l|c|c|c|c|}
+		\hline
+		\textbf{Town}&\textbf{Rent/mo}&\textbf{Sale (Occ.)}&\textbf{Sales}&\textbf{Sale (Unocc.)}\\\hline
+		Geelong&\$1\,750&\$580\,000&55&\$560\,000\\\hline
+		Ballarat&\$1\,400&\$420\,000&72&\$405\,000\\\hline
+		Bendigo&\$1\,550&\$485\,000&58&\$470\,000\\\hline
+		Shepparton&\$1\,300&\$380\,000&81&\$365\,000\\\hline
+		Mildura&\$1\,450&\$395\,000&63&\$380\,000\\\hline
+	\end{tabular}
+	
+	\qn{5}
+	Which town had the \textbf{highest} median occupied selling price?
+	\begin{enumerate}
+		\item Geelong\item Ballarat\item Bendigo\item Shepparton\item Mildura
+	\end{enumerate}
+	
+	\qn{6}
+	What is the ratio of the highest to the lowest median monthly rent (in simplest form)?
+	\begin{enumerate}
+		\item $5:4$\item $7:5$\item $35:26$\item $35:28$\item $7:4$
+	\end{enumerate}
+	
+	\qn{7}
+	In each triangle, the centre value equals the product of the three corners divided by their sum. Triangle 1: corners 2, 4, 6 --- centre 4. Triangle 2: corners 3, 4, 5 --- centre $?$
+	\begin{enumerate}
+		\item 3\item 4\item 5\item 6\item 7
+	\end{enumerate}
+	
+	\qn{8}
+	A wildlife carer needs 220\,g of feed per possum per day. How many kilograms does she need to feed 5 possums for 8 days?
+	\begin{enumerate}
+		\item 7.8\,kg\item 8.4\,kg\item 8.8\,kg\item 9.2\,kg\item 9.6\,kg
+	\end{enumerate}
+	
+	\qn{9}
+	Find the missing number in the grid.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 11&5&8\\\hline 7&9&\textbf{?}\\\hline 6&14&4\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 5\item 6\item 7\item 8\item 9
+	\end{enumerate}
+	
+	\qn{10}
+	If the code for PLANET is 6241573 and the code for LANE is 2415, what is the code for PLANT?
+	\begin{enumerate}
+		\item 62417\item 62471\item 62147\item 64217\item 62415
+	\end{enumerate}
+	
+	\qn{11}
+	The average of ten numbers is 9. Four new numbers --- 12, 14, 16, and an unknown $x$ --- are added. The new average of all fourteen numbers is 11. Find $x$.
+	\begin{enumerate}
+		\item 18\item 20\item 22\item 24\item 26
+	\end{enumerate}
+	
+	\qn{12}
+	The following groups share a pattern. Find the missing number.\\[0.1cm]
+	$[24,\,6,\,4]\quad[35,\,7,\,5]\quad[48,\,?,\,6]$
+	\begin{enumerate}
+		\item 6\item 7\item 8\item 9\item 10
+	\end{enumerate}
+	
+	\qn{13}
+	A triangular park trail has legs of 5.4\,km, 4.1\,km and 3.5\,km. Runners complete 5 laps. What is the total distance?
+	\begin{enumerate}
+		\item 62.0\,km\item 64.5\,km\item 65.0\,km\item 67.5\,km\item 70.0\,km
+	\end{enumerate}
+	
+	\qn{14}
+	Find the sum of the four unknown symbols ($\bullet$, $\blacksquare$, $\blacktriangle$, $\diamondsuit$) in the grid.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|}
+		\hline 16&\textbf{$\bullet$}&16&16&16\\\hline 16&14&14&14&16\\\hline 14&14&12&14&16\\\hline 16&14&12&12&\textbf{$\blacktriangle$}\\\hline\textbf{$\blacksquare$}&16&16&16&\textbf{$\diamondsuit$}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 50\item 52\item 54\item 56\item 58
+	\end{enumerate}
+	
+	\qn{15}
+	Mia is on level 5, moving up 7 levels per minute. Noah is on level 96, moving down 4 levels per minute. At which level do they meet?
+	\begin{enumerate}
+		\item 58\item 61\item 63\item 65\item 68
+	\end{enumerate}
+	
+	\qn{16}
+	The 3rd, 4th and 5th terms of a sequence with constant difference are 2,\ 9 and 16. What is the sum of all seven terms?
+	\begin{enumerate}
+		\item 56\item 63\item 70\item 77\item 84
+	\end{enumerate}
+	
+	\qn{17}
+	$\boxed{81}\;\boxed{?}\;\boxed{36}\;\boxed{16}\;\boxed{9}\;\boxed{4}\;\boxed{1}$\\[0.1cm]
+	What is the missing number?
+	\begin{enumerate}
+		\item 25\item 36\item 49\item 64\item 81
+	\end{enumerate}
+	
+	\qn{18}
+	My kitchen clock runs 5 minutes fast. My tram departs at 10:20\,am and always leaves 5 minutes early. I need 28 minutes to walk to the stop. According to my clock, when should I leave home?
+	\begin{enumerate}
+		\item 9:35\,am\item 9:39\,am\item 9:42\,am\item 9:47\,am\item 9:52\,am
+	\end{enumerate}
+	
+	\qn{19}
+	A wheel diagram has five segments. Going clockwise the values are: 8,\ ?,\ 17,\ 24,\ 32. The differences between consecutive segments increase by 1 each step.
+	\begin{enumerate}
+		\item 10\item 11\item 12\item 13\item 14
+	\end{enumerate}
+	
+	\qn{20}
+	What is the missing number? Each cell equals the sum of the cell above and the cell to the left.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 3&5&7\\\hline 5&*&12\\\hline 7&12&\textbf{?}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 17\item 18\item 19\item 20\item 21
+	\end{enumerate}
+	
+	\qn{21}
+	Symbols replace digits. Find the missing digit ($\heartsuit$).\\[0.2cm]
+	$\begin{array}{r}9\;4\;\blacksquare\;7\\-\;\bullet\;6\;2\;\star\\\hline 5\;\heartsuit\;9\;1\end{array}$
+	\begin{enumerate}
+		\item 4\item 5\item 6\item 7\item 8
+	\end{enumerate}
+	
+	\qn{22}
+	Sam has 13 coins. He has twice as many 10-cent coins as 20-cent coins, and one \$1 coin. How much money does he have?
+	\begin{enumerate}
+		\item \$2.40\item \$2.60\item \$2.80\item \$3.00\item \$3.20
+	\end{enumerate}
+	
+	\qn{23}
+	Find the missing number:\quad $11\;\;27\;\;55\;\;111\;\;\mathbf{?}$
+	\begin{enumerate}
+		\item 220\item 221\item 222\item 223\item 224
+	\end{enumerate}
+	
+	\noindent\textbf{Use the table below to answer Questions 24 and 25.}\\[0.15cm]
+	A school canteen orders snacks at the following bulk prices:\\[0.1cm]
+	\begin{tabular}{|c|c|c|c|c|c|}
+		\hline\textbf{Units ordered}&80&120&160&200&240\\\hline
+		\textbf{Total cost}&\$960&\$1\,440&\$1\,920&\$2\,400&\$2\,880\\\hline
+	\end{tabular}
+	
+	\qn{24}
+	Which statement is most correct?
+	\begin{enumerate}
+		\item The canteen pays a flat \$12 per unit.
+		\item Smaller orders are cheaper per unit.
+		\item Larger orders receive a discount per unit.
+		\item The cost per unit falls as order size increases.
+		\item The cost per unit varies unpredictably with order size.
+	\end{enumerate}
+	
+	\qn{25}
+	The canteen orders 180 units. Twelve units are given away free at a school event. An extra \$3 per paying unit covers the free items. Which equation best represents total income from paying units ($P$ = paying units, $I$ = total income)?
+	\begin{enumerate}
+		\item $I=12P$\item $I=15P$\item $I=12P+36$\item $I=15(P-12)$\item $P=12(I+3)$
+	\end{enumerate}
+	
+	\qn{26}
+	$\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\circ\circ\circ=24$\\
+	$\blacktriangleright\blacktriangleright\blacktriangleright\circ\circ\circ\circ=11$\\
+	Find the value of $\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\circ\circ$.
+	\begin{enumerate}
+		\item 14\item 15\item 16\item 17\item 18
+	\end{enumerate}
+	
+	\qn{27}
+	What are the next two characters in this series?\\
+	$6\quad J\quad 10\quad N\quad 15\quad S\quad 21\quad\mathbf{?}\quad*$
+	\begin{enumerate}
+		\item Y and 28\item Y and 29\item Z and 28\item Z and 29\item Z and 30
+	\end{enumerate}
+	
+	\qn{28}
+	Cards labelled with the letters of DOT and ADOPT are placed in a box. One card is drawn at random. What is the probability the letter appears in \textbf{both} words?
+	\begin{enumerate}
+		\item $\dfrac{1}{3}$\item $\dfrac{5}{12}$\item $\dfrac{1}{2}$\item $\dfrac{2}{3}$\item $\dfrac{3}{4}$
+	\end{enumerate}
+	
+	\qn{29}
+	Each row in the grid increases by 3 and each column increases by 4. Find the sum of the four missing numbers.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|}
+		\hline 5&8&11&14&17\\\hline 9&12&15&\textbf{?}&21\\\hline 13&16&\textbf{?}&22&25\\\hline 17&\textbf{?}&23&\textbf{?}&29\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 80\item 82\item 83\item 84\item 86
+	\end{enumerate}
+	
+	\qn{30}
+	In a number pyramid, each number equals the sum of the two numbers directly below it. The bottom row is $5,\,7,\,9,\,11$. What is the top number?
+	\begin{enumerate}
+		\item 28\item 30\item 32\item 34\item 36
+	\end{enumerate}
+	
+	\qn{31}
+	Four consecutive even numbers sum to 108. What is the largest?
+	\begin{enumerate}
+		\item 26\item 28\item 30\item 32\item 34
+	\end{enumerate}
+	
+	\qn{32}
+	Find the missing number.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|}
+		\hline 4&7&5&6&8\\\hline 16&49&25&36&\textbf{?}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 49\item 56\item 64\item 72\item 81
+	\end{enumerate}
+	
+	\qn{33}
+	Flag poles are placed every 4\,m along one side of a street 292\,m long, with a pole at each end. How many poles are needed?
+	\begin{enumerate}
+		\item 72\item 73\item 74\item 75\item 76
+	\end{enumerate}
+	
+	\qn{34}
+	A jacket costs 55\% more than a shirt. The shirt costs \$40. How much does the jacket cost?
+	\begin{enumerate}
+		\item \$58\item \$60\item \$62\item \$64\item \$66
+	\end{enumerate}
+	
+	\qn{35}
+	Find the missing number:\quad $2\quad5\quad26\quad677\quad\mathbf{?}$
+	\begin{enumerate}
+		\item 458\,326\item 458\,327\item 458\,328\item 458\,329\item 458\,330
+	\end{enumerate}
+	
+	\qn{36}
+	A swimmer improves her lap time by 5\% each week. After 4 weeks she completes a lap in exactly 48 seconds. Approximately how long did she take in week 1?
+	\begin{enumerate}
+		\item 54\,sec\item 55\,sec\item 56\,sec\item 57\,sec\item 58\,sec
+	\end{enumerate}
+	
+	\qn{37}
+	In a class of 40 students, students may join chess, robotics, or both. Eight join both. Eighteen join chess. Sixteen join robotics. How many join \textbf{neither}?
+	\begin{enumerate}
+		\item 12\item 13\item 14\item 15\item 16
+	\end{enumerate}
+	
+	\qn{38}
+	Which number is the odd one out?\quad $63\quad67\quad71\quad77\quad83$
+	\begin{enumerate}
+		\item 63\item 67\item 71\item 77\item 83
+	\end{enumerate}
+	
+	\qn{39}
+	\begin{tabular}{|c|}\hline 12\\\hline 8\quad9\\\hline\end{tabular}\;\;
+	\begin{tabular}{|c|}\hline 9\\\hline 5\quad11\\\hline\end{tabular}\;\;
+	\begin{tabular}{|c|}\hline 14\\\hline 9\quad$*$\\\hline\end{tabular}\\[0.15cm]
+	Using the same rule, find $*$.
+	\begin{enumerate}
+		\item 6\item 7\item 8\item 9\item 10
+	\end{enumerate}
+	
+	\qn{40}
+	The grid has letters and numbers following patterns in rows and columns. Find the values of ? and *.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|c|}
+		\hline 19&G&23&F&\textbf{*}&D\\\hline&15&\textbf{?}&19&O&\\\hline&Y&30&X&34&\\\hline&&Z&52&&\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item $?=17,\;*=27$\item $?=H,\;*=27$\item $?=17,\;*=26$\item $?=I,\;*=25$\item $?=18,\;*=28$
+	\end{enumerate}
+	
+	\qn{41}
+	If all vowels have value 2 and all consonants have value 4, which word has the \textbf{lowest} total?
+	\begin{enumerate}
+		\item icy\item orbit\item plain\item stout\item crave
+	\end{enumerate}
+	
+	\qn{42}
+	Find what $*$, $?$, and $\#$ represent.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline $*$&48&24\\\hline 192&$?$&48\\\hline 384&192&$\#$\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 96, 96, 96\item 72, 96, 96\item 96, 84, 72\item 24, 144, 36\item 48, 96, 48
+	\end{enumerate}
+	
+	\qn{43}
+	A wheel of circles has a centre value of 7. Outer values going clockwise: 7, ?, 35, 49, 63. The pattern multiplies the centre by the position number (1, 2, 3, 4, 5). Find the missing value.
+	\begin{enumerate}
+		\item 12\item 14\item 16\item 18\item 21
+	\end{enumerate}
+	
+	\qn{44}
+	Apples are stacked in a square pyramid. Layer 1: 1 apple; Layer 2: 4; Layer 3: 9; Layer 4: 16; Layer 5: 25; Layer 6: 36. How many apples are in the pyramid in total?
+	\begin{enumerate}
+		\item 86\item 91\item 96\item 101\item 106
+	\end{enumerate}
+	
+	\qn{45}
+	On weekends, Leo reads for 2\,h\,30\,min in the morning and 2\,h\,30\,min in the evening. He plays sport for 1 hour. He sleeps for 9 hours. What fraction of his non-sleeping day is spent reading?
+	\begin{enumerate}
+		\item $\dfrac{5}{12}$\item $\dfrac{7}{16}$\item $\dfrac{1}{3}$\item $\dfrac{3}{8}$\item $\dfrac{5}{16}$
+	\end{enumerate}
+	
+	\qn{46}
+	Find the missing number:\quad $\boxed{40}\;\boxed{9}\;\boxed{35}\;\boxed{12}\;\boxed{?}\;\boxed{15}\;\boxed{18}$
+	\begin{enumerate}
+		\item 22\item 23\item 24\item 25\item 26
+	\end{enumerate}
+	
+	\qn{47}
+	Three triangles have a top number and two base numbers. The top equals the product of the bases.\\
+	T1: top=72, bases=8, 9.\quad T2: top=110, bases=10, 11.\quad T3: top=?, bases=12, 13.
+	\begin{enumerate}
+		\item 144\item 148\item 152\item 156\item 160
+	\end{enumerate}
+	
+	\qn{48}
+	Spiders have 8 legs; beetles have 6 legs. In a jar there are equal numbers of each. Total legs = 154. How many of each insect?
+	\begin{enumerate}
+		\item 9\item 10\item 11\item 12\item 13
+	\end{enumerate}
+	
+	\qn{49}
+	Find the value of ? and \#.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 5&20&\textbf{?}\\\hline&10&40\\\hline$\#$&15&60\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item $?=80,\;\#=2$ \item $?=80,\;\#=3$ \item $?=40,\;\#=2$ \item $?=80,\;\#=5$ \item $?=60,\;\#=3$
+	\end{enumerate}
+	
+	\qn{50}
+	A vending machine accepts \$1, \$2 and \$5 coins only. A student inserts exactly 8 coins totalling \$19. How many \$5 coins did she use?
+	\begin{enumerate}
+		\item 1\item 2\item 3\item 4\item 5
+	\end{enumerate}
+	
+% ============================================================
+%  SECTION 3: READING COMPREHENSION
+% ============================================================
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 3}}
+\fancyhead[R]{\small\textit{Section 3: Reading Comprehension}}
+\sectionbanner{SECTION 3: READING COMPREHENSION}
+\sectioninfo{35 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} Read each passage carefully before answering. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\vspace{0.2cm}
+
+\noindent\textbf{Read the following passage to answer Questions 1--13.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	For as long as Nora could remember, the workshop at the back of her uncle's cottage had smelled of brass polish and split oak. Cogs sat in labelled jars along the windowsill. Drawers held screws so tiny they looked like metal dust. Her uncle, Marius, had mended clocks for half the county, listening to each ticker the way a doctor listens to a heartbeat. Visitors arrived with carriage clocks, schoolhouse regulators, and pocket watches that had crossed oceans in waistcoat linings.
+
+	When he died in autumn, the workshop did not close immediately. Nora's parents spoke in low voices about selling the cottage. The historical society wrote a polite letter asking whether any pieces might be donated to the town museum. Nora, who was fourteen and quiet in the way people mistake for indifference, asked for one month before anyone decided anything. She did not explain her request fully. She only said that something on the bench was unfinished.
+
+	She had never been allowed to oil the escapement or file a gear without supervision. Still, she knew where Marius kept his loupe, his notes, and the half-finished marine chronometer he had been repairing for a client in Geelong. The client's name was taped to the bench: \textit{H. Sandoval, due December}. December was three weeks away. The chronometer's brass case was dented on one corner, as though it had survived more than its owner would admit.
+
+	Nora began with cleaning. Dust had settled into the instrument's gears like grey snow. She worked evenings after school, hands steadier than she expected. On the fourth night she found Marius's sketchbook open to a drawing of the same chronometer, annotated with calculations she could not yet follow. At the bottom of the page, in his cramped script, he had written: \textit{Accuracy is patience made visible.} She copied the phrase onto a strip of masking tape and stuck it above the bench.
+
+	Her mother watched from the doorway one night and said, ``You can't become him in three weeks.'' Nora did not argue. She replaced a cracked mainspring using tools that felt too large for her wrists and too small for the grief sitting in her throat. Twice she set the balance wheel spinning and heard only a dull scrape. On the third attempt the tick emerged --- thin, hesitant, then regular.
+
+	The chronometer gained three minutes each day at first. By the second week it lost only forty seconds. Nora telephoned Mr Sandoval and explained the situation. He replied that his father had sailed by the stars; he could wait a little longer for a clock that had sailed through time. His voice on the line was tired, but not angry. Nora wrote his words in the margin of the sketchbook.
+
+	Word travelled through the town. A neighbour brought soup and left without asking whether Nora wanted company. The museum curator visited, not to claim the workshop, but to leave a pamphlet on apprentice programmes. An older man Nora recognised from market days stood in the lane and told her he still wound the regulator Marius had fixed for his bakery twenty years earlier. Nora understood then that Marius had been more than a private craftsman. He had been a hinge between generations --- someone whose work let other people's stories keep their tempo.
+
+	On the morning she delivered the chronometer, snow had not yet fallen, but the air held that bright chill that makes metal gleam. Mr Sandoval wept without embarrassment and insisted she take payment even though she had done the work for no charge. ``Your uncle would have wanted you to eat lunch before you faint,'' he said, pressing a paper bag into her hands. Nora walked home through the town common, where workers were hanging paper lanterns for the midwinter festival.
+
+	She paused beneath an oak whose branches had been stripped for the season. In the workshop window behind her, the bench was clear for the first time in months. The jars of cogs still lined the sill. The sketchbook lay closed. For the first time since the funeral, Nora did not feel that time had stopped. She felt, instead, that it had been wound carefully forward --- not erased, not replaced, but set moving again by the same patient hands she was only beginning to trust as her own.
+
+	\hfill\small\textit{The Clockmaker's Niece}
+\end{tcolorbox}
+
+\qn{1}
+According to the passage, Marius was known in the community for:
+\begin{enumerate}
+	\item Selling imported watches at the town market.
+	\item Repairing a wide variety of timepieces with careful attention.
+	\item Writing historical pamphlets for the museum.
+	\item Refusing to work on clocks brought in by strangers.
+	\item Training apprentices who later moved to Geelong.
+\end{enumerate}
+
+\qn{2}
+Nora asks for one month before decisions are made about the workshop mainly because:
+\begin{enumerate}
+	\item She hopes to sell the cottage herself for profit.
+	\item She wants time to complete unfinished work on the bench.
+	\item The historical society has already claimed the building.
+	\item Her parents have forbidden her from entering the workshop.
+	\item Mr Sandoval has threatened legal action.
+\end{enumerate}
+
+\qn{3}
+The marine chronometer is especially important to the story because it:
+\begin{enumerate}
+	\item Represents a promised repair that connects Nora to her uncle's professional obligations.
+	\item Was stolen from the museum before Marius died.
+	\item Cannot be repaired without factory machinery.
+	\item Belonged to Nora's mother when she was young.
+	\item Has no identified owner or deadline.
+\end{enumerate}
+
+\qn{4}
+The note \textit{``Accuracy is patience made visible''} most strongly suggests that:
+\begin{enumerate}
+	\item Marius believed careful, sustained effort shows in precise results.
+	\item Nora should work as quickly as possible to meet the deadline.
+	\item Clocks are more accurate than people at measuring grief.
+	\item The museum requires perfect instruments before accepting donations.
+	\item Mr Sandoval will reject any chronometer that runs fast.
+\end{enumerate}
+
+\qn{5}
+When Nora's mother says, ``You can't become him in three weeks,'' she implies that:
+\begin{enumerate}
+	\item Nora lacks any practical skill with tools.
+	\item Mastery of Marius's craft cannot be achieved instantly.
+	\item The workshop will be demolished within three weeks.
+	\item Nora should abandon the chronometer and return to school full time.
+	\item Marius was not a skilled clockmaker.
+\end{enumerate}
+
+\qn{6}
+The reader can infer that Nora's early attempts to repair the chronometer were:
+\begin{enumerate}
+	\item Immediately successful without difficulty.
+	\item Abandoned after the first failed test.
+	\item Performed only with professional assistance from the curator.
+	\item Frustrating at first but eventually effective.
+	\item Unrelated to the mainspring problem.
+\end{enumerate}
+
+\qn{7}
+Mr Sandoval's comment about his father sailing by the stars is significant because it:
+\begin{enumerate}
+	\item Shows he understands the personal and historical value of waiting for careful work.
+	\item Proves he no longer needs the chronometer for any purpose.
+	\item Indicates that he will refuse to pay for the repair.
+	\item Suggests he plans to return the instrument to the ocean.
+	\item Reveals that he is Nora's uncle by marriage.
+\end{enumerate}
+
+\qn{8}
+The word ``hinge'' in the phrase ``a hinge between generations'' is used to suggest that Marius:
+\begin{enumerate}
+	\item Physically built doors for local houses.
+	\item Connected people's lives across time through his craft.
+	\item Prevented the museum from collecting any clocks.
+	\item Opposed apprentice programmes in the town.
+	\item Worked only on instruments made for children.
+\end{enumerate}
+
+\qn{9}
+The visits from the neighbour, curator, and older man from market days suggest that:
+\begin{enumerate}
+	\item The town wishes to forget Marius as quickly as possible.
+	\item Marius's influence extended quietly into many ordinary lives.
+	\item Nora is being pressured to leave the county immediately.
+	\item The workshop is scheduled for demolition that week.
+	\item Mr Sandoval has complained about Nora's work to the council.
+\end{enumerate}
+
+\qn{10}
+Nora copies Marius's phrase onto masking tape above the bench because:
+\begin{enumerate}
+	\item She intends to sell the quote to the museum.
+	\item She wants a visible reminder of the standard she is trying to meet.
+	\item The curator requires every apprentice to label tools in that way.
+	\item She believes the phrase will make the chronometer run faster.
+	\item Her mother has asked her to decorate the workshop before sale.
+\end{enumerate}
+
+\qn{11}
+The description of the air holding ``that bright chill that makes metal gleam'' contributes to a mood that is:
+\begin{enumerate}
+	\item Comic and carefree.
+	\item Bitter and accusatory.
+	\item Quietly hopeful and sharply clear.
+	\item Panicked and chaotic.
+	\item Dreamlike and unreal.
+\end{enumerate}
+
+\qn{12}
+The final paragraph suggests that Nora's experience in the workshop has helped her to:
+\begin{enumerate}
+	\item Decide never to enter the cottage again.
+	\item Replace her grief with anger toward her parents.
+	\item Begin accepting both loss and her own emerging capability.
+	\item Prove that Mr Sandoval's chronometer was never valuable.
+	\item Forget Marius entirely by the midwinter festival.
+\end{enumerate}
+
+\qn{13}
+The overall purpose of the passage is best described as:
+\begin{enumerate}
+	\item To explain the technical history of marine chronometers.
+	\item To argue that museums should seize private workshops after owners die.
+	\item To portray a young person carrying forward a craft under pressure of loss and time.
+	\item To warn readers against repairing delicate instruments at home.
+	\item To compare Geelong with Nora's town for tourism purposes.
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following poem to answer Questions 14--19.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\setlength{\parskip}{0pt}
+	\textit{The station platform holds its breath at dawn,\\
+		a row of empty benches, one cup of tea\\
+		gone cold beside the timetable's folded page.\\
+		I used to meet my father here each June\\
+		before the holiday train pulled out of sight.\hfill 5\\[0.25cm]
+	Now the board flickers names I do not know.\\
+		Commuters stream past like a single current,\\
+		faces tuned to phones, to podcasts, to the hour.\\
+		I stand where he would lift his case and wave,\\
+		and listen for a whistle that will not come.\hfill 10\\[0.25cm]
+	Somewhere a door slams. Somewhere a child laughs.\\
+		The city keeps its promise to move on.\\
+		I fold the useless ticket in my pocket,\\
+		not to travel, but to weigh what time has kept ---\\
+		the platform, the light, the habit of goodbye.\hfill 18}
+
+	\hfill\small\textit{Platform at Dawn}
+\end{tcolorbox}
+
+\qn{14}
+The opening image of the platform ``holding its breath'' suggests:
+\begin{enumerate}
+	\item The station is dangerously overcrowded.
+	\item The scene is still and suspended in the early morning.
+	\item The speaker is unable to breathe because of smoke.
+	\item A train has broken down on the tracks.
+	\item The timetable has been cancelled permanently.
+\end{enumerate}
+
+\qn{15}
+The cold cup of tea and folded timetable in lines 2--4 imply:
+\begin{enumerate}
+	\item The speaker has just purchased refreshments for a large group.
+	\item Someone was expected but has not arrived or has already gone.
+	\item The station café has run out of hot water.
+	\item The speaker is employed to clean the platform each dawn.
+	\item A train accident has delayed all services for weeks.
+\end{enumerate}
+
+\qn{16}
+In lines 6--10, the commuters are described as ``a single current'' mainly to emphasise:
+\begin{enumerate}
+	\item Their uninterrupted, collective movement through the station.
+	\item Their refusal to board any train.
+	\item Their anger toward the speaker's father.
+	\item Their shared interest in holiday travel.
+	\item Their dependence on paper timetables.
+\end{enumerate}
+
+\qn{17}
+The speaker listens ``for a whistle that will not come'' because:
+\begin{enumerate}
+	\item The father no longer makes the journey the speaker remembers.
+	\item All trains have been banned from the city.
+	\item The speaker has lost the ability to hear sounds.
+	\item The platform is used only for freight at night.
+	\item The father is waiting on a different bench nearby.
+\end{enumerate}
+
+\qn{18}
+The line ``The city keeps its promise to move on'' suggests that:
+\begin{enumerate}
+	\item Urban life continues its routines despite personal loss.
+	\item The council has promised to rebuild the station.
+	\item The speaker has decided to leave the country.
+	\item Public transport is more reliable than it once was.
+	\item The father has broken a legal agreement.
+\end{enumerate}
+
+\qn{19}
+The poem's central theme is best described as:
+\begin{enumerate}
+	\item The dangers of using phones on railway platforms.
+	\item Memory, absence, and the persistence of place after someone is gone.
+	\item The superiority of rural life over city commuting.
+	\item A child's first experience of independent travel.
+	\item The financial cost of maintaining public transport.
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Questions 20--23: Language, grammar and vocabulary.}
+
+\qn{20}
+Identify the \textbf{personification} in the following extract.\\[0.1cm]
+\textit{``The empty house settled into silence, holding its breath until the key turned in the lock. Outside, the fence leaned toward the garden as if listening for footsteps on the path.''}
+\begin{enumerate}
+	\item ``The empty house settled into silence.''
+	\item ``Holding its breath until the key turned in the lock.''
+	\item ``The fence leaned toward the garden.''
+	\item ``As if listening for footsteps on the path.''
+	\item ``Outside, the fence.''
+\end{enumerate}
+
+\qn{21}
+Choose the sentence with \textbf{correct punctuation}.
+\begin{enumerate}
+	\item ``I can finish the diagram tonight'' said Priya. ``It only needs two labels.''
+	\item ``I can finish the diagram tonight,'' said Priya, ``It only needs two labels.''
+	\item ``I can finish the diagram tonight,'' said Priya. ``It only needs two labels.''
+	\item ``I can finish the diagram tonight'' said Priya, ``it only needs two labels.''
+	\item I can finish the diagram tonight, said Priya. It only needs two labels.
+\end{enumerate}
+
+\qn{22}
+Which option contains the \textbf{correct spelling} of the underlined words?\\
+The report included a \underline{concensus} on \underline{millenium} targets and a brief \underline{occurance} summary.
+\begin{enumerate}
+	\item consensus, millennium, occurrence
+	\item concensus, millennium, occurrence
+	\item consensus, millenium, occurrence
+	\item consensus, millennium, occurance
+	\item concensus, millenium, occurance
+\end{enumerate}
+
+\qn{23}
+Which sentence is \textbf{grammatically correct}?
+\begin{enumerate}
+	\item The team of researchers is presenting its findings tomorrow.
+	\item Neither the principal nor the teachers was informed of the change.
+	\item Each of the volunteers have completed the safety module.
+	\item Either the captain or her crew members is responsible for the log.
+	\item A number of errors was discovered during proofreading.
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 24--36.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	Microplastics are plastic fragments smaller than five millimetres. They enter the environment from many sources: the breakdown of discarded bags and bottles, fibres released when synthetic clothes are washed, and tiny beads once used in some cosmetics. Because they are so small, they pass easily through filtration systems and spread through rivers, soil, and ocean currents.
+
+	Scientists first paid serious attention to microplastics in marine settings, where they accumulate in surface waters and deep sediments. Fish and shellfish can ingest particles mistaken for food. Studies have found microplastics in seafood sold for human consumption, though the health effects of eating them remain an active area of research. What is clear is that plastics designed to last decades are appearing inside organisms that complete their lives in a single season.
+
+	The problem is not limited to the sea. Agricultural land can receive microplastics through compost made from contaminated material, through plastic mulch that fragments in fields, and through irrigation water carrying particles downstream. Earthworms exposed in laboratory conditions have been shown to ingest microplastics, which may affect their growth and their role in keeping soil healthy. When soil processes are disturbed, plant nutrition and water retention can suffer as well.
+
+	Drinking water supplies have also been tested internationally. Treatment plants remove many contaminants, yet microplastics have been detected in treated water in several countries at low concentrations. Bottled water has, in some surveys, contained more particles than tap water, likely because of both the manufacturing process and the opening of the cap. The issue therefore reaches households in ways consumers may not see.
+
+	Airborne microplastics are a newer focus. Particles can be lifted from roads, playgrounds, and drying laundry, then inhaled in dust. Research into respiratory exposure is still developing, but it has prompted questions about indoor environments, especially rooms where textiles are stored or cleaned frequently. Children, who breathe more rapidly relative to body size, are often highlighted in public health discussions.
+
+	Why do microplastics persist? Most conventional plastics do not biodegrade in meaningful time frames. Instead they fragment into smaller and smaller pieces while remaining chemically recognisable as plastic. Additives used to colour or soften products can leach out, raising separate concerns about toxicity. Even biodegradable plastics require particular conditions to break down and may not do so in oceans or landfill as consumers expect.
+
+	Responses range from bans on single-use items to improved wastewater filters at textile factories. Some clothing brands now market washing bags meant to trap fibres in home laundry. Community clean-ups reduce larger litter before it fragments, though they cannot retrieve what has already dispersed at microscopic scale. Policy debates frequently return to the same tension: individual choices matter, yet most leakage occurs within systems that consumers do not control.
+
+	Researchers stress that uncertainty should not delay action on sources that are already well understood. Reducing unnecessary plastic packaging, redesigning textiles that shed fewer fibres, and investing in waste collection where it is weakest can lower inputs before cleanup becomes impossible. Microplastics are, in one sense, a mirror held up to modern consumption: they show how durable materials can outlast the brief uses for which we often design them.
+
+	\hfill\small\textit{Microplastics Everywhere}
+\end{tcolorbox}
+
+\qn{24}
+According to the passage, microplastics are defined as:
+\begin{enumerate}
+	\item Any plastic object visible on a riverbank.
+	\item Fragments of plastic smaller than five millimetres.
+	\item Only the beads used in certain cosmetics.
+	\item Fibres that appear exclusively in synthetic clothing.
+	\item Particles that dissolve completely in ocean water.
+\end{enumerate}
+
+\qn{25}
+One reason microplastics spread so widely is that they:
+\begin{enumerate}
+	\item Are too large to be transported by currents.
+	\item Pass easily through many filtration systems.
+	\item Biodegrade within days of entering soil.
+	\item Are heavier than water and sink only in harbours.
+	\item Occur naturally in untreated drinking water.
+\end{enumerate}
+
+\qn{26}
+The passage indicates that when fish ingest microplastics:
+\begin{enumerate}
+	\item Scientists have proven they cause immediate human disease.
+	\item The particles may be mistaken for food.
+	\item All seafood becomes unsafe to sell legally.
+	\item The fish automatically expel every particle within hours.
+	\item Only deep-sea species are affected.
+\end{enumerate}
+
+\qn{27}
+Microplastics reach agricultural land through sources that include:
+\begin{enumerate}
+	\item Only direct spraying of pesticides from aircraft.
+	\item Compost, mulches, and irrigation water carrying particles.
+	\item The natural moulting of earthworms each spring.
+	\item Exclusively volcanic ash deposits.
+	\item Replacement of soil by concrete in city centres.
+\end{enumerate}
+
+\qn{28}
+The discussion of earthworms is included mainly to show that microplastics:
+\begin{enumerate}
+	\item Improve soil nutrition when present in large amounts.
+	\item May affect organisms that help maintain healthy soil.
+	\item Are harmless to every land animal.
+	\item Prevent plants from absorbing any water.
+	\item Exist only in laboratories, not in real fields.
+\end{enumerate}
+
+\qn{29}
+What comparison does the passage make between bottled water and tap water?
+\begin{enumerate}
+	\item Bottled water has never been tested for microplastics.
+	\item Tap water always contains more particles than bottled water.
+	\item Some surveys have found more microplastics in bottled water than in treated tap water.
+	\item Both are legally required to be free of all fibres.
+	\item Only bottled water is safe for children to drink.
+\end{enumerate}
+
+\qn{30}
+The word ``leach'' in the context of additives most nearly means:
+\begin{enumerate}
+	\item To escape gradually into the surrounding material.
+	\item To strengthen the colour of a product permanently.
+	\item To filter solid waste from drinking water.
+	\item To collect particles using washing bags.
+	\item To harden plastic so it cannot fragment.
+\end{enumerate}
+
+\qn{31}
+Airborne microplastics are described as a concern partly because:
+\begin{enumerate}
+	\item They can be inhaled after becoming part of dust.
+	\item They remain too large to enter the respiratory system.
+	\item They affect only outdoor workers on highways.
+	\item They dissolve immediately in humid indoor air.
+	\item They have been banned from all playgrounds worldwide.
+\end{enumerate}
+
+\qn{32}
+Which statement best reflects the author's explanation of why conventional plastics persist?
+\begin{enumerate}
+	\item They biodegrade quickly once exposed to sunlight.
+	\item They break into smaller pieces while remaining plastic for long periods.
+	\item They vanish once they reach five millimetres in size.
+	\item They convert automatically into nutrients for earthworms.
+	\item They persist only in cosmetics and clothing fibres.
+\end{enumerate}
+
+\qn{33}
+Which of the following is \textbf{not} mentioned as a response to microplastic pollution?
+\begin{enumerate}
+	\item Bans on some single-use plastic items.
+	\item Washing bags intended to trap fibres during laundry.
+	\item Community clean-ups of larger litter.
+	\item Improved filters at some textile factories.
+	\item Mandatory replacement of all soil with sand.
+\end{enumerate}
+
+\qn{34}
+The passage suggests that policy debates often return to a tension between:
+\begin{enumerate}
+	\item Individual consumer choices and larger systems beyond consumer control.
+	\item Marine research and agricultural research funding.
+	\item Bottled water companies and glass bottle manufacturers.
+	\item Children and adults living in the same household.
+	\item Biodegradable plastics and metal packaging only.
+\end{enumerate}
+
+\qn{35}
+The metaphor of microplastics as ``a mirror held up to modern consumption'' implies that they:
+\begin{enumerate}
+	\item Reveal how long-lasting materials often serve brief purposes.
+	\item Show that plastic is less durable than previously thought.
+	\item Prove that consumers cannot make any meaningful choices.
+	\item Demonstrate that mirrors are manufactured using microbeads.
+	\item Indicate that reflection is the main cause of ocean pollution.
+\end{enumerate}
+
+\qn{36}
+The overall purpose of the passage is best described as:
+\begin{enumerate}
+	\item To entertain readers with stories about laundry habits.
+	\item To explain how microplastics spread, why they persist, and what responses are being considered.
+	\item To argue that all plastic production should cease within one year.
+	\item To compare bottled water brands for taste and price.
+	\item To persuade readers that earthworms are the primary source of microplastics.
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following two passages to answer Questions 37--43.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	\textbf{Passage I --- by Lila Mensah}
+
+	Our school introduced a daily ``quiet hour'' after lunch: no announcements, no corridor shouting, lights dimmed in the library, and phones expected to stay in bags. At first I thought it was ridiculous --- another rule made by adults who had forgotten what it feels like to shout across a quadrangle because your friend is late for class. By the second week I noticed something stranger. People actually spoke softly when the hour ended, as if the calm had lingered in the walls. Teachers reported fewer headaches. Students who usually ate alone began sitting together without the noise that had made conversation feel pointless.
+
+	I am not claiming silence solves every problem. Anxiety does not vanish because a bell has rung. I am saying that a shared rhythm can change how a community listens. When the hour was debated at assembly, critics called it artificial. Maybe it is. But so is a bell schedule, and we have lived by bells for years without pretending they are natural events like sunrise.
+
+	\textbf{Passage II --- by Tomás Rivera}
+
+	I work in the cafeteria during lunch, which means the quiet hour lands on my busiest shift. Clattering trays and slamming doors are not disrespect --- they are the sound of four hundred hungry students being fed in thirty minutes. When staff are told to ``reduce noise,'' we hear that our labour is the disruption, not the overcrowded timetable that leaves one person scraping plates while another restocks cups and a third counts change.
+
+	I support students who need calmer spaces. My own daughter struggled with sensory overload in her first year of high school. I question whether one universal hour, imposed from above, respects the workers and pupils whose needs do not fit a single mould. Quiet for the library is reasonable. Quiet for the entire building can become another rule that looks peaceful on paper and feels punitive in practice --- especially for those of us whose jobs sound different from study but are just as necessary.
+
+	\hfill\small\textit{The Quiet Hour}
+\end{tcolorbox}
+
+\qn{37}
+Lila's main argument is that the quiet hour:
+\begin{enumerate}
+	\item Has permanently eliminated all conflict in the school.
+	\item Can subtly improve how students and staff interact, despite initial scepticism.
+	\item Should be extended to every hour of the school day.
+	\item Proves that phones are the only source of stress.
+	\item Was rejected by teachers after the first week.
+\end{enumerate}
+
+\qn{38}
+The detail that students ``spoke softly when the hour ended'' suggests that:
+\begin{enumerate}
+	\item The policy had a lingering effect beyond the scheduled time.
+	\item Students were afraid of being punished if they spoke at normal volume.
+	\item The library lights remained dim for the rest of the day.
+	\item Teachers banned conversation after lunch entirely.
+	\item The quiet hour failed to change any behaviour.
+\end{enumerate}
+
+\qn{39}
+When Lila compares the quiet hour to ``a bell schedule,'' she implies that:
+\begin{enumerate}
+	\item Both are structured routines that shape school life.
+	\item Bells are more harmful than any silence policy.
+	\item Students should be allowed to ignore all timetables.
+	\item Artificial rules are always ineffective.
+	\item Assembly debates are unnecessary in schools.
+\end{enumerate}
+
+\qn{40}
+Tomás's primary concern is that the quiet hour:
+\begin{enumerate}
+	\item Does not apply to any staff in the cafeteria.
+	\item Treats necessary work noise as disrespect and overlooks practical constraints.
+	\item Has reduced the number of meals served at lunch.
+	\item Forces students to eat in the library only.
+	\item Was introduced without any discussion at assembly.
+\end{enumerate}
+
+\qn{41}
+Unlike Lila, Tomás emphasises:
+\begin{enumerate}
+	\item The social benefits of eating alone in silence.
+	\item The experiences of staff whose work does not fit a uniform policy.
+	\item The need for louder announcements after lunch.
+	\item The superiority of paper timetables over digital ones.
+	\item The failure of students to sit together at lunch.
+\end{enumerate}
+
+\qn{42}
+Both writers would most likely agree that:
+\begin{enumerate}
+	\item Schools should consider whether calm environments matter for learning and wellbeing.
+	\item All corridor noise should be punished as disrespect.
+	\item Cafeteria workers should control school policy decisions alone.
+	\item A single rule can never affect student behaviour in any way.
+	\item Phones must be banned from schools entirely.
+\end{enumerate}
+
+\qn{43}
+Which title would best suit \textbf{both} passages?
+\begin{enumerate}
+	\item \textit{Why Libraries Should Replace Cafeterias}
+	\item \textit{The Costs and Benefits of Imposing Quiet in Schools}
+	\item \textit{How to Serve Four Hundred Meals in Silence}
+	\item \textit{Bells, Headaches, and the End of Assembly}
+	\item \textit{Phones, Trays, and the Perfect Timetable}
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 44--47.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	The first time Jonah cycled the bush track to his grandfather's shack, he arrived with a puncture, two mosquito bites, and the certainty that country life was an elaborate prank adults played on children. The shack leaned slightly, as though tired. Tin cans marked the path. A radio inside played cricket scores at low volume, even when no one was home.
+
+	His grandfather, Walt, did not offer sympathy. He handed Jonah a pump, pointed at the tyre, and said, ``You'll remember the repair longer than the ride.'' Jonah inflated the tube, swatted at mosquitoes, and wondered why anyone chose to live twenty minutes from the nearest milk bar.
+
+	Over the next visits, the track stopped punishing him. He learned to read the slope of the ground after rain, to recognise the call of grey currawongs, and to bring his own snacks instead of complaining. Walt taught him to patch a tube by lamplight, to stack firewood so it would dry, and to leave the shack door unlatched for travellers --- a habit Jonah found alarming until Walt explained that the nearest help at night was the length of a tired walk away. ``A closed door tells a story you might not mean,'' Walt said.
+
+	On Jonah's twelfth visit, a storm knocked a branch across the track. Walt's radio reported flooded crossings nearer town. Jonah imagined his mother's voice telling him to turn around. Instead he cleared what he could, rode for help, and returned with the ranger whose chainsaw finished the job. Walt said little, but placed Jonah's name on the tin can nearest the door --- the one guests tapped when they arrived, the way Jonah had once tapped without knowing the custom's meaning.
+
+	Jonah still prefers the milk bar on hot afternoons. He no longer thinks the bush is a prank. He understands it as a place that tests whether you will come back after inconvenience --- and whether you will leave the door open for someone else making the same slow journey.
+
+	\hfill\small\textit{The Tin Can Path}
+\end{tcolorbox}
+
+\qn{44}
+During Jonah's first visit, his attitude toward the bush is best described as:
+\begin{enumerate}
+	\item Enthusiastic and confident from the start.
+	\item Reluctant and inclined to see country life as unwelcome hardship.
+	\item Indifferent because he has visited many times before.
+	\item Angry because Walt refuses to own a car.
+	\item Fearful because the radio is always too loud.
+\end{enumerate}
+
+\qn{45}
+Walt's instruction about remembering the repair ``longer than the ride'' suggests he believes:
+\begin{enumerate}
+	\item Jonah should avoid cycling in future.
+	\item Practical skills learned through difficulty are retained.
+	\item Cricket scores are more educational than bike maintenance.
+	\item Children should never travel alone to the shack.
+	\item Punctures are impossible to fix without professional help.
+\end{enumerate}
+
+\qn{46}
+The unlatched door custom is important because it reveals Walt's view that:
+\begin{enumerate}
+	\item Security is less important than offering shelter to people who may need it.
+	\item Travellers should pay for any food they find inside.
+	\item The shack is actually a ranger station in disguise.
+	\item Jonah must lock the door whenever he leaves town.
+	\item Radio broadcasts can guide lost visitors more safely than open doors.
+\end{enumerate}
+
+\qn{47}
+The placement of Jonah's name on the nearest tin can at the end of the passage most strongly suggests that:
+\begin{enumerate}
+	\item Walt recognises Jonah as someone who now belongs to the place and its habits.
+	\item Jonah has been banned from future visits for clearing the track.
+	\item The ranger will replace Walt as owner of the shack.
+	\item Jonah has decided to move permanently into town.
+	\item The tin cans are used to record cricket scores only.
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Questions 48--50: Language, grammar and vocabulary.}
+
+\qn{48}
+What does the idiom \textbf{``to burn the midnight oil''} mean?
+\begin{enumerate}
+	\item To waste fuel by leaving lamps on unnecessarily.
+	\item To work late into the night.
+	\item To destroy important documents before an audit.
+	\item To cook a meal at an unusually late hour.
+	\item To avoid studying until the morning.
+\end{enumerate}
+
+\qn{49}
+Which word is most nearly \textbf{opposite} in meaning to \textbf{FRUGAL}?
+\begin{enumerate}
+	\item thrifty
+	\item economical
+	\item extravagant
+	\item careful
+	\item prudent
+\end{enumerate}
+
+\qn{50}
+Which sentence uses the \textbf{semicolon incorrectly}?
+\begin{enumerate}
+	\item The venue was full; many guests stood at the back.
+	\item Because the road was icy; traffic moved slowly.
+	\item Four teams entered the relay; only two finished under the time limit.
+	\item She packed her notes early; nevertheless, she reviewed them on the train.
+	\item The lecture ended at noon; lunch was served in the hall.
+\end{enumerate}
+
+\ariseendsec{READING COMPREHENSION SECTION}
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 3}}
+\fancyhead[R]{\small\textit{Section 4: Verbal Reasoning}}
+\sectionbanner{SECTION 4: VERBAL REASONING}
+\sectioninfo{30 minutes}{60 questions}{NOT permitted}
+
+\textbf{Instructions:} Answer all 60 questions. Choose the best answer from A, B, C, D or E.
+
+\vspace{0.2cm}
+
+\qn{1}
+Most similar in meaning to \textbf{AMENABLE}?
+\begin{enumerate}
+	\item compliant\item hostile\item indifferent\item rebellious\item stubborn
+\end{enumerate}
+
+\qn{2}
+Word picture puzzle:\\[0.1cm]
+\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.30\textwidth]
+	\centering\large\textbf{HEAD}\\\textbf{OVER}\\\textbf{HEELS}
+\end{tcolorbox}
+Which phrase does this puzzle represent?
+\begin{enumerate}
+	\item head over heels\item over the top\item heels over head\item head in the clouds\item on your toes
+\end{enumerate}
+
+\qn{3}
+\textbf{BRISK} is to \textbf{ENERGETIC} as \textbf{SLUGGISH} is to:
+\begin{enumerate}
+	\item lethargic\item hurried\item alert\item restless\item animated
+\end{enumerate}
+
+\qn{4}
+\begin{tabular}{|c|c|c|}
+	\hline mentor & tutor & coach\\\hline
+\end{tabular}\\[0.1cm]
+Which word best fits as a fourth?
+\begin{enumerate}
+	\item pupil\item guide\item opponent\item spectator\item novice
+\end{enumerate}
+
+\qn{5}
+Which word would come \textbf{third} in a dictionary?\\
+\textit{perennial, perceive, perimeter, perish, persist}
+\begin{enumerate}
+	\item perennial\item perceive\item perimeter\item perish\item persist
+\end{enumerate}
+
+\qn{6}
+Which option, when rearranged, does \textbf{not} make a musical instrument?\\
+\textit{EFLUT,\ LIOVNI,\ CLANO,\ IAPNO,\ NAGRO}
+\begin{enumerate}
+	\item EFLUT\item LIOVNI\item CLANO\item IAPNO\item NAGRO
+\end{enumerate}
+
+\qn{7}
+Mia is ranking cycling routes by difficulty:\\
+Sunset Loop is harder than River Bend.\\
+Forest Climb is harder than Sunset Loop.\\
+Meadow Trail is harder than River Bend but easier than Sunset Loop.\\
+Which route is the \textbf{easiest}?
+\begin{enumerate}
+	\item Sunset Loop\item River Bend\item Forest Climb\item Meadow Trail\item Hill Crest
+\end{enumerate}
+
+\qn{8}
+What is the meaning of \textbf{CANDID} in this sentence?\\
+\textit{``The witness gave a candid account of what happened at the intersection.''}
+\begin{enumerate}
+	\item deceptive\item honest\item vague\item exaggerated\item reluctant
+\end{enumerate}
+
+\qn{9}
+Most similar in meaning to \textbf{ALLEVIATE}?
+\begin{enumerate}
+	\item aggravate\item mitigate\item promote\item diminish\item intensify
+\end{enumerate}
+
+\qn{10}
+Language code: \textit{Ker} = birds; \textit{Met} = eat; \textit{Pol} = fish.\\
+``Birds eat fish'' $=$ \textit{Ker Met Pol.}\\
+Translate: \textbf{``Fish eat birds.''}
+\begin{enumerate}
+	\item Pol Met Ker.\item Ker Pol Met.\item Met Ker Pol.\item Pol Ker Met.\item Ker Met Pol.
+\end{enumerate}
+
+\qn{11}
+Which two words in the list have the same meaning?\\
+1.\,respite\quad 2.\,lament\quad 3.\,reprieve\quad 4.\,acclaim\quad 5.\,censure
+\begin{enumerate}
+	\item 1 and 3\item 2 and 5\item 3 and 4\item 1 and 5\item 2 and 4
+\end{enumerate}
+
+\qn{12}
+Dr Patel, a school counsellor, notices a student has been absent from class three times in one week without explanation. What should she do \textbf{first}?
+\begin{enumerate}
+	\item Report the student to the principal immediately.
+	\item Contact the student's family to check on their wellbeing.
+	\item Search the student's bag for a note.
+	\item Do nothing --- absences are common at this age.
+	\item Ask classmates to explain where the student has been.
+\end{enumerate}
+
+\qn{13}
+All the words in the box share a common property.\\[0.1cm]
+\begin{tabular}{|c|c|c|c|}
+	\hline beseech & entreat & implore & supplicate\\\hline
+\end{tabular}\\[0.1cm]
+Which word could also be in the box?
+\begin{enumerate}
+	\item command\item demand\item plead\item instruct\item decree
+\end{enumerate}
+
+\qn{14}
+All \textbf{florps} are \textbf{glints}. Some \textbf{glints} are \textbf{wexels}. No \textbf{wexels} are \textbf{florps}.\\
+Which must be true?
+\begin{enumerate}
+	\item All glints are florps.\item Some florps may be wexels.\item All wexels are florps.\item No glints are wexels.\item Some wexels are florps.
+\end{enumerate}
+
+\qn{15}
+\begin{tabular}{|c|c|c|c|}
+	\hline 1\,sun & 2\,day & 3\,light & 4\,after\\\hline 5\,noon & 6\,work & 7\,time & 8\,head\\\hline
+\end{tabular}\\[0.1cm]
+Which pair does \textbf{not} make a compound word?
+\begin{enumerate}
+	\item 1 and 3\item 2 and 3\item 4 and 5\item 6 and 2\item 7 and 8
+\end{enumerate}
+
+\qn{16}
+Which sentence, when unjumbled, makes the \textbf{least} sense?\\
+A:\,ancient/ocean/the/swim/whales\quad B:\,songs/sing/underwater/whales\\
+C:\,desert/the/fly/through/whales\quad D:\,kilometres/migrate/thousands/whales\\
+E:\,air/surface/the/for/whales
+\begin{enumerate}
+	\item A\item B\item C\item D\item E
+\end{enumerate}
+
+\qn{17}
+Which idiom means to \textbf{reveal a secret accidentally}?
+\begin{enumerate}
+	\item Bark up the wrong tree.\item Let the cat out of the bag.\item Jump the gun.\item Bite the bullet.\item Hold your tongue.
+\end{enumerate}
+
+\qn{18}
+If one letter is removed from \textbf{ESTRANGE} and the remaining letters rearranged, which word is a synonym for \textbf{STRANGE}?
+\begin{enumerate}
+	\item negates\item eastern\item strange\item largest\item earnest
+\end{enumerate}
+
+\qn{19}
+Which one letter replaces every $*$ in the sentence?\\
+\textit{``That d*g was f*ll*wing me ar*und all day.''}
+\begin{enumerate}
+	\item a\item e\item i\item o\item u
+\end{enumerate}
+
+\qn{20}
+Which \textbf{two} words --- one from each group --- have the same meaning?\\
+Group 1: placate, agitate, extol\quad Group 2: appease, irritate, praise
+\begin{enumerate}
+	\item placate and appease\item agitate and irritate\item extol and praise\item Both A and C\item Both B and C
+\end{enumerate}
+
+\qn{21}
+Choose the word \textbf{opposite} in meaning to \textbf{IMPEDE}.
+\begin{enumerate}
+	\item hinder\item obstruct\item facilitate\item restrict\item delay
+\end{enumerate}
+
+\qn{22}
+Which \textbf{two} statements together prove that Leo earns \textbf{more} than Maya?\\
+1.\ Leo earns more than Finn.\quad 2.\ Maya earns less than Grace.\\
+3.\ Finn earns more than Maya.\quad 4.\ Grace earns less than Finn.
+\begin{enumerate}
+	\item 1 and 3\item 2 and 4\item 3 and 4\item 1 and 4\item 2 and 3
+\end{enumerate}
+
+\qn{23}
+\textbf{CONDUIT} is to \textbf{WATER} as \textbf{WIRE} is to:
+\begin{enumerate}
+	\item behaviour\item liquid\item electricity\item television\item signal
+\end{enumerate}
+
+\qn{24}
+Five authors at a literary festival share common habits.\\
+Alice always carries a notebook.\quad Benjamin carries scarves but not a waistcoat.\\
+Clara wears sunglasses.\quad Daniel and Evelyn prefer similar genres.\\
+Evelyn will not wear a waistcoat.\\
+Who wears a waistcoat but not a trilby?
+\begin{enumerate}
+	\item Alice\item Benjamin\item Clara\item Daniel\item Evelyn
+\end{enumerate}
+
+\qn{25}
+Symbols represent words:\\
+$\circledcirc\;\triangle\;\heartsuit$ = ``Monkeys like bananas.''\\
+$\square\;\circledcirc\;\circledast$ = ``Children watch monkeys.''\\
+$\heartsuit\;\triangle\;\square$ = ``Bananas feed children.''\\
+Which symbol represents \textbf{watch}?
+\begin{enumerate}
+	\item $\circledcirc$\item $\triangle$\item $\heartsuit$\item $\circledast$\item $\square$
+\end{enumerate}
+
+\qn{26}
+Cryptic clue: \textit{``Weaving machinery appears ominously close.''}
+\begin{enumerate}
+	\item heddles\item yarns\item looms\item shuttles\item spindles
+\end{enumerate}
+
+\qn{27}
+A \textbf{CHOICE} cannot exist without:
+\begin{enumerate}
+	\item data\item authority\item options\item intuition\item certainty
+\end{enumerate}
+
+\qn{28}
+Which word is \textbf{not} similar in meaning to \textbf{CAJOLE}?
+\begin{enumerate}
+	\item criticise\item persuade\item flatter\item coax\item wheedle
+\end{enumerate}
+
+\qn{29}
+\textbf{STRADDLE} is to \textbf{SITTING} as \textbf{BOUNDING} is to:
+\begin{enumerate}
+	\item serving\item running\item agreeing\item directing\item leaping
+\end{enumerate}
+
+\qn{30}
+Which combination of letters completes all three words?\\
+\noindent tri\underline{\quad\;\;}h\quad\quad \underline{\quad\;\;}ire\quad\quad j\underline{\quad\;\;}er
+\begin{enumerate}
+	\item ent\item ump\item est\item exp\item ict
+\end{enumerate}
+
+\qn{31}
+Most similar in meaning to \textbf{USURPER}?
+\begin{enumerate}
+	\item advocate\item follower\item supplanter\item dissident\item guardian
+\end{enumerate}
+
+\qn{32}
+In this code, each word is written backwards. If the code for SUN is NUS and the code for STAR is RATS, then the code for KITTENS is:
+\begin{enumerate}
+	\item SNETTIK\item SNETTNI\item SNETIK\item NETTIKS\item KNETTIS
+\end{enumerate}
+
+\qn{33}
+All words in the box are alike. Which could \textbf{not} be in the box?\\[0.1cm]
+\begin{tabular}{|c|c|c|c|}
+	\hline sharp & keen & acute & biting\\\hline
+\end{tabular}
+\begin{enumerate}
+	\item penetrating\item trenchant\item dull\item cutting\item incisive
+\end{enumerate}
+
+\qn{34}
+Which \textbf{two} sentences together prove that Mrs Langford's family once owned the Bravoran jewels?\\
+1.\ Elanora owned a diamond ring.\quad 2.\ The Bravoran collection once belonged to the Grevesian family.\\
+3.\ Mrs Langford's friend Elanora had expensive tastes.\\
+4.\ Elanora's father sold the Bravoran jewels when in financial difficulty.\\
+5.\ Mr Langford bought the collection from the Grevesian family.
+\begin{enumerate}
+	\item 1 and 4\item 2 and 4\item 2 and 5\item 1 and 3\item 3 and 5
+\end{enumerate}
+
+\qn{35}
+Passage: \textit{``Commander Ellis had been our neighbour for years. He was the same age as my parents. He died of a heart attack after rescuing a reckless teenager who had ignored storm warnings at the pier.''}\\
+\textbf{Statement:} The narrator believes the rescued teenager bears some responsibility for Commander Ellis's death.
+\begin{enumerate}
+	\item Correct.\item A likely fact.\item An unlikely fact.\item Incorrect.\item Cannot be determined.
+\end{enumerate}
+
+\qn{36}
+If all \textbf{NOGFLIES} are \textbf{MIDIES} and \textbf{HUMMOLS}. Some \textbf{MIDIES} are \textbf{BIDDLES}. No \textbf{BIDDLES} are \textbf{NOGFLIES}.\\
+Which is unquestionably \textbf{incorrect}?
+\begin{enumerate}
+	\item No HUMMOLS are MIDIES.\item Some MIDIES are BIDDLES.\item Some HUMMOLS are MIDIES.\item No NOGFLIES are BIDDLES.\item All BIDDLES are HUMMOLS.
+\end{enumerate}
+
+\qn{37}
+Alien language:\\
+\textit{Fela yanimmo Lewp.} = ``His son hooked the fish.''\\
+\textit{Fela jabdi Dalto.} = ``His son netted the fish.''\\
+\textit{Fela jumnov Dalto cx Lewp.}\\
+What might sentence 3 most likely mean?
+\begin{enumerate}
+	\item His son caught the biggest fish.\item Dalto and Lewp both caught fish together.\item Lewp fished better than Dalto.\item Dalto ate Lewp's fish.\item Lewp taught Dalto to fish.
+\end{enumerate}
+
+\qn{38}
+Most similar in meaning to \textbf{VACILLATE}?
+\begin{enumerate}
+	\item accelerate\item waver\item confront\item simplify\item resolve
+\end{enumerate}
+
+\qn{39}
+Word picture puzzle:\\[0.1cm]
+\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.45\textwidth]
+	\centering\textbf{pri}\quad\textbf{|}\quad\textbf{UCEBDMR}
+\end{tcolorbox}
+Which word appears in \textbf{both} phrases?
+\begin{enumerate}
+	\item split\item half\item cut\item middle\item price
+\end{enumerate}
+
+\qn{40}
+Most similar in meaning to \textbf{SUSCEPTIBLE}?
+\begin{enumerate}
+	\item anxious\item likely\item inevitable\item vulnerable\item resistant
+\end{enumerate}
+
+\qn{41}
+\textbf{ACCORD} is to \textbf{HARMONY} as \textbf{POLEMIC} is to:
+\begin{enumerate}
+	\item controversy\item agreement\item disease\item polyglot\item silence
+\end{enumerate}
+
+\qn{42}
+Opposite in meaning to \textbf{ERRONEOUS}?
+\begin{enumerate}
+	\item accentuated\item deliberate\item accurate\item false\item mistaken
+\end{enumerate}
+
+\qn{43}
+Which \textbf{two} are primarily played indoors on a court?\\
+1.\,lacrosse\quad 2.\,netball\quad 3.\,badminton\quad 4.\,hockey\quad 5.\,cricket\quad 6.\,football
+\begin{enumerate}
+	\item 1 and 6\item 1 and 4\item 3 and 6\item 2 and 3\item 4 and 5
+\end{enumerate}
+
+\qn{44}
+Unjumble \textbf{ULJBITANOI}. Which group does it belong to?
+\begin{enumerate}
+	\item emotion\item planet\item forest\item sport\item instrument
+\end{enumerate}
+
+\qn{45}
+Every fourth letter of the alphabet (D, H, L, P, T, X) is written in capitals; all others in lower case.\\
+How would you write \textbf{COMBINED}?
+\begin{enumerate}
+	\item coMbineD\item CombIned\item coMbIneD\item ComBined\item combIned
+\end{enumerate}
+
+\qn{46}
+\textbf{DISSATISFIED} is to \textbf{PLEASED} as \textbf{CURIOUS} is to:
+\begin{enumerate}
+	\item tolerate\item enquire\item indifferent\item excited\item puzzled
+\end{enumerate}
+
+\qn{47}
+Make the best sentence from these words.\\
+What is the first letter of the \textbf{last} word?\\
+\textit{hotter/events/bushfire/of/months/during/the/more/year/frequent/are}
+\begin{enumerate}
+	\item Y\item M\item H\item E\item R
+\end{enumerate}
+
+\qn{48}
+Most similar in meaning to \textbf{GREGARIOUS}?
+\begin{enumerate}
+	\item solitary\item sociable\item aggressive\item cautious\item reserved
+\end{enumerate}
+
+\qn{49}
+Word picture puzzle:\\[0.1cm]
+\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.30\textwidth]
+	\centering\large\textbf{I}\\\textbf{STAND}
+\end{tcolorbox}
+Which phrase does this puzzle represent?
+\begin{enumerate}
+	\item I understand\item understandable\item I stand alone\item misunderstand\item stand by me
+\end{enumerate}
+
+\qn{50}
+Most similar in meaning to \textbf{APPREHENSIVE}?
+\begin{enumerate}
+	\item relieved\item confident\item anxious\item decisive\item composed
+\end{enumerate}
+
+\qn{51}
+\textbf{ASCEND} is to \textbf{RISE} as \textbf{PLUMMET} is to:
+\begin{enumerate}
+	\item hover\item fall\item climb\item float\item soar
+\end{enumerate}
+
+\qn{52}
+\begin{tabular}{|c|c|c|}
+	\hline architect & surveyor & engineer\\\hline
+\end{tabular}\\[0.1cm]
+Which word fits best as a fourth?
+\begin{enumerate}
+	\item painter\item planner\item driver\item farmer\item chef
+\end{enumerate}
+
+\qn{53}
+Which two statements prove Nina earns more than Sam?\\
+1.\ Nina earns more than Tom.\quad 2.\ Sam earns less than Uma.\\
+3.\ Tom earns more than Sam.\quad 4.\ Uma earns less than Tom.
+\begin{enumerate}
+	\item 1 and 3\item 2 and 4\item 3 and 4\item 1 and 4\item 1 and 2
+\end{enumerate}
+
+\qn{54}
+\textbf{RESERVOIR} is to \textbf{WATER} as \textbf{LIBRARY} is to:
+\begin{enumerate}
+	\item knowledge\item reading\item books\item building\item silence
+\end{enumerate}
+
+\qn{55}
+Not similar in meaning to \textbf{CANDID}?
+\begin{enumerate}
+	\item frank\item honest\item evasive\item sincere\item forthright
+\end{enumerate}
+
+\qn{56}
+Which unjumbled sentence makes the \textbf{most} sense?\\
+A:\,galaxies/billions/universe/the/contains/of\\
+B:\,rivers/fish/the/run/into/backwards\\
+C:\,leaves/the/ground/snow/the/gently/covered\\
+D:\,purple/planets/seven/upside-down/dance\\
+E:\,ancient/the/winds/carried/dust/desert/across
+\begin{enumerate}
+	\item A\item B\item C\item D\item E
+\end{enumerate}
+
+\qn{57}
+Odd one out:
+\begin{enumerate}
+	\item thermometer\item microphone\item magnifying glass\item microscope\item telescope
+\end{enumerate}
+
+\qn{58}
+\textbf{CHAOS} is to \textbf{ORDER} as \textbf{IGNORANCE} is to:
+\begin{enumerate}
+	\item education\item knowledge\item confusion\item learning\item doubt
+\end{enumerate}
+
+\qn{59}
+\textbf{INDULGENT} is to \_\_\_\_ as \textbf{AUSTERE} is to \_\_\_\_.
+\begin{enumerate}
+	\item lenient --- strict\item kind --- cruel\item rich --- poor\item warm --- cold\item generous --- stingy
+\end{enumerate}
+
+\qn{60}
+Make the best sentence from:\\
+\textit{innovation/drives/technology/sustainable/global/modern}\\
+What is the first letter of the \textbf{last} word in the best sentence?
+\begin{enumerate}
+	\item I\item D\item T\item M\item G
+\end{enumerate}
+
+\ariseendsec{VERBAL REASONING SECTION}
+% ============================================================
+%  SECTION 5: PERSUASIVE WRITING
+% ============================================================
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 3}}
+\fancyhead[R]{\small\textit{Section 5: Persuasive Writing}}
+\sectionbanner{SECTION 5: PERSUASIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=white,colframe=ariseblack,arc=2mm,boxrule=1pt]
+	\textbf{\large BACKGROUND INFORMATION}\\[0.2cm]
+	\small
+	Across Australia, many secondary schools are debating whether homework should be replaced with structured ``independent learning'' tasks completed during school hours under teacher supervision. Supporters argue that supervised study reduces inequality, because not all students have quiet study spaces or adult help at home. They also claim that finishing core practice at school improves wellbeing and sleep.
+
+	Critics respond that homework builds self-discipline and time management --- skills essential for senior school and university. They warn that removing homework may reduce the amount of material students can cover, and that some families value the chance to discuss schoolwork together at home.
+
+	Several pilot programs have reported mixed results: some schools saw improved student confidence, while others found that a minority of students used supervised time inefficiently without clear routines.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+	\centering\textbf{\large WRITING TASK}\\[0.2cm]
+	\large\textit{``All homework should be replaced with supervised independent learning at school.''}\\[0.2cm]
+	\normalsize Write a persuasive piece \textbf{either for or against} this statement.\\
+	Use the background information and your own ideas to support your argument.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+	\item State your position clearly in your opening paragraph
+	\item Support your argument with at least \textbf{two distinct reasons}
+	\item Acknowledge and counter at least one opposing viewpoint
+	\item Use persuasive techniques (rhetorical questions, examples, strong vocabulary)
+	\item Write a strong concluding statement
+	\item Aim for \textbf{200--280 words}
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\ariseendsec{PERSUASIVE WRITING SECTION}
+
+% ============================================================
+%  SECTION 6: CREATIVE WRITING
+% ============================================================
+\fancyhead[R]{\small\textit{Section 6: Creative Writing}}
+\sectionbanner{SECTION 6: CREATIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+	\centering\textbf{\large WRITING TASK}\\[0.25cm]
+	\large\textit{Write a short story or narrative inspired by the following prompt:}\\[0.2cm]
+	\normalsize\textbf{You discover a door in your school that no one else seems to notice. When you open it, the hallway on the other side is not the one you expected.}\\[0.2cm]
+	You may write from any point of view and focus on character, setting, or what happens next.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+	\item Your writing should be lively and engaging from the first sentence
+	\item Use descriptive language, varied sentence structure and original ideas
+	\item Punctuation, content, creativity, structure, grammar, spelling and relevance are all assessed
+	\item Aim for \textbf{200--280 words}
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\begin{center}
+	\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=0.88\textwidth,arc=2mm,boxrule=1.5pt]
+		\color{white}\centering\large\textbf{END OF EXAM SET 3}\\[0.15cm]
+		\normalsize\textit{You have completed all six sections. Please review your work.}\\[0.1cm]
+		\small\textit{ARise Tutoring Practice Exam Package\ \ |\ \ \textcopyright\ ARise Tutoring 2026}
+	\end{tcolorbox}
+\end{center}
+
+\end{document}

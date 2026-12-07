@@ -1,0 +1,1013 @@
+{
+  "generated_at": "2026-06-14T17:42:11",
+  "sets_compared": [
+    "fs3",
+    "fs4",
+    "fs5",
+    "fs6"
+  ],
+  "targets": {
+    "section_max": 40,
+    "overall_max": 35
+  },
+  "overall": {
+    "repetition_score": 19,
+    "band": "healthy",
+    "pass": false
+  },
+  "sections": {
+    "M": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6"
+      ],
+      "question_counts": {
+        "fs3": 35,
+        "fs4": 35,
+        "fs5": 35,
+        "fs6": 35
+      },
+      "clone_pairs": [
+        {
+          "a": "fs3 M q11",
+          "b": "fs5 M q4",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q17",
+          "b": "fs4 M q12",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q31",
+          "b": "fs5 M q8",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q34",
+          "b": "fs4 M q34",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q14",
+          "b": "fs5 M q2",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q31",
+          "b": "fs5 M q8",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q14",
+          "b": "fs5 M q14",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q6",
+          "b": "fs5 M q5",
+          "score": 0.999,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q8",
+          "score": 0.998,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q2",
+          "b": "fs6 M q7",
+          "score": 0.987,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q12",
+          "b": "fs6 M q20",
+          "score": 0.986,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q16",
+          "b": "fs5 M q12",
+          "score": 0.971,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q25",
+          "b": "fs6 M q24",
+          "score": 0.967,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q8",
+          "b": "fs5 M q12",
+          "score": 0.951,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q5",
+          "b": "fs6 M q7",
+          "score": 0.938,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q30",
+          "score": 0.93,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q6",
+          "b": "fs6 M q33",
+          "score": 0.927,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q20",
+          "b": "fs5 M q2",
+          "score": 0.917,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q1",
+          "b": "fs6 M q2",
+          "score": 0.907,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs6 M q15",
+          "score": 0.904,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q15",
+          "b": "fs5 M q10",
+          "score": 0.902,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q16",
+          "b": "fs4 M q30",
+          "score": 0.896,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q16",
+          "b": "fs6 M q6",
+          "score": 0.896,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q20",
+          "score": 0.894,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q18",
+          "score": 0.883,
+          "kind": "numbers-masked"
+        }
+      ],
+      "sister_pairs": [
+        {
+          "a": "fs3 M q33",
+          "b": "fs6 M q32",
+          "score": 0.795,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q26",
+          "b": "fs6 M q17",
+          "score": 0.79,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q29",
+          "b": "fs5 M q35",
+          "score": 0.788,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q26",
+          "b": "fs5 M q13",
+          "score": 0.784,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q9",
+          "b": "fs5 M q32",
+          "score": 0.78,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q27",
+          "score": 0.78,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs5 M q9",
+          "score": 0.775,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q35",
+          "b": "fs6 M q35",
+          "score": 0.759,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q17",
+          "b": "fs5 M q26",
+          "score": 0.758,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q13",
+          "b": "fs6 M q22",
+          "score": 0.754,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q28",
+          "score": 0.749,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q20",
+          "b": "fs6 M q22",
+          "score": 0.747,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q27",
+          "b": "fs4 M q26",
+          "score": 0.729,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q35",
+          "b": "fs4 M q2",
+          "score": 0.727,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q17",
+          "score": 0.709,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q19",
+          "b": "fs6 M q33",
+          "score": 0.709,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q11",
+          "b": "fs5 M q27",
+          "score": 0.701,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q5",
+          "b": "fs6 M q27",
+          "score": 0.701,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q18",
+          "b": "fs4 M q24",
+          "score": 0.698,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q32",
+          "b": "fs5 M q33",
+          "score": 0.697,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q24",
+          "b": "fs4 M q29",
+          "score": 0.694,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q29",
+          "b": "fs5 M q24",
+          "score": 0.681,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q4",
+          "b": "fs6 M q9",
+          "score": 0.68,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q21",
+          "b": "fs5 M q21",
+          "score": 0.671,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q24",
+          "b": "fs5 M q15",
+          "score": 0.667,
+          "kind": "numbers-masked"
+        }
+      ],
+      "clone_count": 42,
+      "sister_count": 48,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.72,
+        "fs3|fs5": 0.671,
+        "fs3|fs6": 0.699,
+        "fs4|fs5": 0.616,
+        "fs4|fs6": 0.623,
+        "fs5|fs6": 0.571
+      },
+      "mean_pair_cosine": 0.65,
+      "clone_rate": 0.407,
+      "sister_rate": 0.414,
+      "repetition_score": 50,
+      "band": "too-repetitive",
+      "pass": false,
+      "type_coverage": {
+        "types_seen": 12,
+        "types_repeated": 9,
+        "types_missing": [
+          "bearings/compass",
+          "multi-step data interpretation"
+        ]
+      },
+      "recommendations": [
+        "Math is effectively cloned across sets: 14 number-masked matches at ~1.0, several in the SAME question slot (fs3 q34/fs4 q34, fs4 q14/fs5 q14). Regenerate using different algebra/geometry TYPES rather than reskinning the same item.",
+        "Replace the repeated solve-for-x linear equation (fs3 q11 / fs5 q4) and percentage-change item (fs3 q31 / fs4 q31 / fs5 q8) in at least 2 of 4 sets with distinct types (simultaneous equations, inequalities, formula rearrangement, ratio-with-3-parts).",
+        "Break slot alignment: do not keep the same question type at the same question number across sets."
+      ]
+    },
+    "NR": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6"
+      ],
+      "question_counts": {
+        "fs3": 50,
+        "fs4": 50,
+        "fs5": 50,
+        "fs6": 50
+      },
+      "clone_pairs": [
+        {
+          "a": "fs3 NR q35",
+          "b": "fs6 NR q43",
+          "score": 0.982,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q46",
+          "b": "fs6 NR q43",
+          "score": 0.98,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q24",
+          "score": 0.978,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q49",
+          "b": "fs5 NR q3",
+          "score": 0.972,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q32",
+          "b": "fs5 NR q3",
+          "score": 0.965,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q43",
+          "b": "fs5 NR q24",
+          "score": 0.96,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q38",
+          "b": "fs6 NR q10",
+          "score": 0.949,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q29",
+          "b": "fs4 NR q18",
+          "score": 0.948,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q9",
+          "b": "fs5 NR q3",
+          "score": 0.935,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q10",
+          "b": "fs4 NR q19",
+          "score": 0.934,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q26",
+          "b": "fs4 NR q43",
+          "score": 0.933,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q24",
+          "b": "fs6 NR q13",
+          "score": 0.922,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q24",
+          "b": "fs6 NR q24",
+          "score": 0.922,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q17",
+          "b": "fs6 NR q43",
+          "score": 0.921,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q35",
+          "b": "fs6 NR q4",
+          "score": 0.92,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q42",
+          "b": "fs5 NR q3",
+          "score": 0.916,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q38",
+          "b": "fs5 NR q6",
+          "score": 0.903,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q2",
+          "b": "fs5 NR q3",
+          "score": 0.898,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q37",
+          "score": 0.897,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q9",
+          "b": "fs6 NR q3",
+          "score": 0.894,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q10",
+          "b": "fs6 NR q44",
+          "score": 0.894,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q21",
+          "score": 0.892,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q14",
+          "b": "fs5 NR q3",
+          "score": 0.889,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q12",
+          "score": 0.878,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q9",
+          "b": "fs4 NR q9",
+          "score": 0.877,
+          "kind": "numbers-masked"
+        }
+      ],
+      "sister_pairs": [
+        {
+          "a": "fs3 NR q23",
+          "b": "fs5 NR q3",
+          "score": 0.799,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q44",
+          "b": "fs4 NR q7",
+          "score": 0.777,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs6 NR q39",
+          "score": 0.771,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs6 NR q17",
+          "score": 0.77,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q45",
+          "b": "fs5 NR q36",
+          "score": 0.769,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q13",
+          "b": "fs6 NR q4",
+          "score": 0.767,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q48",
+          "b": "fs6 NR q36",
+          "score": 0.758,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q16",
+          "b": "fs4 NR q21",
+          "score": 0.757,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q1",
+          "b": "fs6 NR q13",
+          "score": 0.746,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q12",
+          "b": "fs6 NR q13",
+          "score": 0.739,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q40",
+          "b": "fs5 NR q3",
+          "score": 0.738,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q30",
+          "b": "fs4 NR q9",
+          "score": 0.73,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs6 NR q25",
+          "score": 0.73,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q21",
+          "b": "fs5 NR q24",
+          "score": 0.729,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q8",
+          "b": "fs5 NR q11",
+          "score": 0.727,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q13",
+          "b": "fs5 NR q42",
+          "score": 0.713,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q29",
+          "score": 0.713,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q41",
+          "b": "fs6 NR q4",
+          "score": 0.704,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q17",
+          "b": "fs4 NR q35",
+          "score": 0.701,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q18",
+          "b": "fs6 NR q21",
+          "score": 0.701,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q28",
+          "b": "fs4 NR q5",
+          "score": 0.699,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs6 NR q35",
+          "score": 0.696,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q8",
+          "b": "fs5 NR q10",
+          "score": 0.695,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q18",
+          "b": "fs5 NR q39",
+          "score": 0.691,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q19",
+          "score": 0.69,
+          "kind": "numbers-masked"
+        }
+      ],
+      "clone_count": 38,
+      "sister_count": 69,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.674,
+        "fs3|fs5": 0.613,
+        "fs3|fs6": 0.554,
+        "fs4|fs5": 0.632,
+        "fs4|fs6": 0.623,
+        "fs5|fs6": 0.449
+      },
+      "mean_pair_cosine": 0.591,
+      "clone_rate": 0.225,
+      "sister_rate": 0.4,
+      "repetition_score": 32,
+      "band": "acceptable",
+      "pass": true,
+      "type_coverage": {
+        "types_seen": 11,
+        "types_repeated": 7,
+        "types_missing": [
+          "calendar/clock logic variety"
+        ]
+      },
+      "recommendations": [
+        "38 clone + 69 sister matches (mostly number-masked) means sequences/grids/symbol-substitution reuse the same structures. Rotate openers so the first ~10 NR questions differ in type order from every other set.",
+        "Diversify the symbol-substitution and number-grid items (fs3 q35 recurs in fs5 q24 and fs6 q43) with new operations/relationships, not just new digits."
+      ]
+    },
+    "RC": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6"
+      ],
+      "question_counts": {
+        "fs3": 50,
+        "fs4": 50,
+        "fs5": 50,
+        "fs6": 50
+      },
+      "clone_pairs": [],
+      "sister_pairs": [
+        {
+          "a": "fs4 RC q18",
+          "b": "fs5 RC q18",
+          "score": 0.596,
+          "kind": "verbatim"
+        }
+      ],
+      "clone_count": 0,
+      "sister_count": 1,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.663,
+        "fs3|fs5": 0.616,
+        "fs3|fs6": 0.641,
+        "fs4|fs5": 0.592,
+        "fs4|fs6": 0.58,
+        "fs5|fs6": 0.617
+      },
+      "mean_pair_cosine": 0.618,
+      "clone_rate": 0.0,
+      "sister_rate": 0.01,
+      "repetition_score": 10,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {
+        "types_seen": 9,
+        "types_repeated": 2,
+        "types_missing": []
+      },
+      "recommendations": [
+        "Healthy: only one borderline pair (fs4 q18 / fs5 q18). Maintain distinct passage genres/topics per set."
+      ]
+    },
+    "VR": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6"
+      ],
+      "question_counts": {
+        "fs3": 60,
+        "fs4": 60,
+        "fs5": 60,
+        "fs6": 60
+      },
+      "clone_pairs": [
+        {
+          "a": "fs3 VR q53",
+          "b": "fs4 VR q53",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q59",
+          "b": "fs4 VR q59",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q60",
+          "b": "fs4 VR q60",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q57",
+          "b": "fs5 VR q32",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q60",
+          "b": "fs5 VR q60",
+          "score": 0.902,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs4 VR q58",
+          "b": "fs5 VR q31",
+          "score": 0.884,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q56",
+          "b": "fs5 VR q35",
+          "score": 0.845,
+          "kind": "numbers-masked"
+        }
+      ],
+      "sister_pairs": [
+        {
+          "a": "fs3 VR q11",
+          "b": "fs4 VR q12",
+          "score": 0.763,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q36",
+          "b": "fs5 VR q45",
+          "score": 0.733,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q32",
+          "b": "fs5 VR q15",
+          "score": 0.727,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q36",
+          "b": "fs5 VR q19",
+          "score": 0.712,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q22",
+          "b": "fs4 VR q53",
+          "score": 0.7,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q54",
+          "b": "fs5 VR q54",
+          "score": 0.697,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs3 VR q55",
+          "b": "fs4 VR q21",
+          "score": 0.696,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 VR q58",
+          "b": "fs6 VR q4",
+          "score": 0.682,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 VR q8",
+          "b": "fs6 VR q15",
+          "score": 0.657,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q43",
+          "b": "fs4 VR q12",
+          "score": 0.635,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q15",
+          "b": "fs4 VR q12",
+          "score": 0.625,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q9",
+          "b": "fs5 VR q21",
+          "score": 0.624,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q24",
+          "b": "fs5 VR q9",
+          "score": 0.608,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 VR q12",
+          "b": "fs6 VR q58",
+          "score": 0.559,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q51",
+          "b": "fs5 VR q47",
+          "score": 0.551,
+          "kind": "numbers-masked"
+        }
+      ],
+      "clone_count": 7,
+      "sister_count": 15,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.633,
+        "fs3|fs5": 0.517,
+        "fs3|fs6": 0.528,
+        "fs4|fs5": 0.591,
+        "fs4|fs6": 0.539,
+        "fs5|fs6": 0.392
+      },
+      "mean_pair_cosine": 0.533,
+      "clone_rate": 0.054,
+      "sister_rate": 0.108,
+      "repetition_score": 14,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {
+        "types_seen": 10,
+        "types_repeated": 4,
+        "types_missing": []
+      },
+      "recommendations": [
+        "Overall varied, but the end-of-section items are near-identical (fs3/fs4 q53, q59, q60 at 1.0; fs3 q60/fs5 q60 verbatim). Rewrite the closing analogy/code questions so the tail is not shared across sets."
+      ]
+    },
+    "PW": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6"
+      ],
+      "question_counts": {
+        "fs3": 1,
+        "fs4": 1,
+        "fs5": 1,
+        "fs6": 1
+      },
+      "clone_pairs": [],
+      "sister_pairs": [],
+      "clone_count": 0,
+      "sister_count": 0,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.381,
+        "fs3|fs5": 0.268,
+        "fs3|fs6": 0.274,
+        "fs4|fs5": 0.284,
+        "fs4|fs6": 0.315,
+        "fs5|fs6": 0.268
+      },
+      "mean_pair_cosine": 0.298,
+      "clone_rate": 0.0,
+      "sister_rate": 0.0,
+      "repetition_score": 4,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {
+        "types_seen": 4,
+        "types_repeated": 0,
+        "types_missing": []
+      },
+      "recommendations": [
+        "Healthy: each set uses a distinct debate issue. Keep new topics per set."
+      ]
+    },
+    "CW": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6"
+      ],
+      "question_counts": {
+        "fs3": 1,
+        "fs4": 1,
+        "fs5": 1,
+        "fs6": 1
+      },
+      "clone_pairs": [],
+      "sister_pairs": [],
+      "clone_count": 0,
+      "sister_count": 0,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.361,
+        "fs3|fs5": 0.248,
+        "fs3|fs6": 0.264,
+        "fs4|fs5": 0.424,
+        "fs4|fs6": 0.324,
+        "fs5|fs6": 0.335
+      },
+      "mean_pair_cosine": 0.326,
+      "clone_rate": 0.0,
+      "sister_rate": 0.0,
+      "repetition_score": 5,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {
+        "types_seen": 4,
+        "types_repeated": 0,
+        "types_missing": []
+      },
+      "recommendations": [
+        "Healthy: distinct creative stimuli per set. Keep new prompts per set."
+      ]
+    }
+  }
+}

@@ -1,0 +1,2097 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{array,colortbl,booktabs,tabularx}
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multicol}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usetikzlibrary{calc,arrows.meta,angles,quotes}
+
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise 2025}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{label=\textbf{\Alph*.}, leftmargin=1.5cm, itemsep=2pt}
+
+\newcommand{\sectionbanner}[1]{%
+	\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,
+		width=\textwidth,arc=0mm,boxrule=0pt,top=5pt,bottom=5pt]
+		\color{white}\Large\textbf{#1}
+\end{tcolorbox}}
+
+\newcommand{\sectioninfo}[3]{%
+	\begin{tcolorbox}[colback=lightgray,colframe=medgray,
+		width=\textwidth,boxrule=0.5pt,top=3pt,bottom=3pt]
+		\textbf{Time:} #1\quad|\quad\textbf{Questions:} #2\quad|\quad\textbf{Calculators:} #3
+	\end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\hqn}[1]{\vspace{0.8em}\noindent\textbf{\textit{Question #1}}\par\vspace{0.25em}}
+\newcommand{\qn}[1]{\vspace{0.55em}\noindent\textbf{Question #1}\par\vspace{0.1em}}
+
+\newcommand{\ariseendsec}[1]{%
+	\vspace{0.4cm}
+	\begin{center}
+		\colorbox{lightgray}{\makebox[0.92\textwidth]{\textbf{END OF #1}}}\\[0.15cm]
+		\small\textit{Check your work, then proceed to the next section.}
+	\end{center}\newpage}
+
+\newcommand{\planbox}{\begin{tcolorbox}[colback=white,colframe=medgray,
+		arc=1mm,boxrule=0.5pt,title=\textbf{Planning Space (not assessed)}]
+		\vspace{3.8cm}\end{tcolorbox}\vspace{0.3cm}}
+
+\newcommand{\writinglines}[1][16]{%
+	\foreach \i in {1,...,#1}{\noindent\rule{\textwidth}{0.3pt}\\[0.52cm]}}
+
+\begin{document}
+	
+	% ============================================================
+	%  COVER PAGE
+	% ============================================================
+	\thispagestyle{empty}
+	\vspace*{1cm}
+	\begin{center}
+		{\Large\textbf{ARISE TUTORING}}\\[0.3cm]
+		{\Huge\textbf{YEAR 8 \& 9 SHS PRACTICE EXAM}}\\[0.9cm]
+		\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,width=0.70\textwidth,arc=2mm,boxrule=1.5pt]
+			\centering
+			{\Large\textbf{EXAM SET 2}}\\[0.2cm]
+			\large Complete Practice Examination
+		\end{tcolorbox}
+		\vspace{0.7cm}
+		\begin{minipage}{0.86\textwidth}\centering\normalsize
+			\begin{tabular}{r@{\quad}l}
+				\textbf{Section 1: Mathematics}           & 30 min $|$ 35 questions\\[3pt]
+				\textbf{Section 2: Numerical Reasoning}   & 30 min $|$ 45 questions\\[3pt]
+				\textbf{Section 3: Reading Comprehension} & 30 min $|$ 36 questions\\[3pt]
+				\textbf{Section 4: Verbal Reasoning}      & 30 min $|$ 60 questions\\[3pt]
+				\textbf{Section 5: Persuasive Writing}    & 20 min $|$ 1 extended task\\[3pt]
+				\textbf{Section 6: Creative Writing}      & 20 min $|$ 1 extended task\\[6pt]
+			\end{tabular}\\[0.4cm]
+			\textbf{Total Time: 2 hours 40 minutes}
+		\end{minipage}
+		\vspace{0.7cm}
+		
+		\begin{tcolorbox}[colback=white,colframe=ariseblack,width=0.86\textwidth,arc=2mm,boxrule=1pt]
+			\centering\textbf{IMPORTANT INFORMATION}\\[0.2cm]
+			\begin{itemize}[leftmargin=1.4cm,itemsep=1pt]
+				\item Complete each section under strict timed conditions
+				\item Calculators are \textbf{NOT} permitted in any section
+				\item Four options (A--D) per question; no penalty for incorrect answers
+				\item Attempt every question; you may write on this paper
+			\end{itemize}
+		\end{tcolorbox}
+		\vspace{0.7cm}
+		\textbf{Student Name:}\;\underline{\hspace{7cm}}\quad\textbf{Date:}\;\underline{\hspace{3cm}}
+	\end{center}
+	\vfill
+	\begin{center}
+		\fbox{\parbox{0.86\textwidth}{\centering\small
+				\textbf{DISCLAIMER \& COPYRIGHT}\\[0.1cm]
+				This material is the copyrighted property of ARise Tutoring. For personal student use only.
+				Unauthorised reproduction or distribution is strictly prohibited.}}
+	\end{center}
+	\newpage
+	
+	% ============================================================
+	%  SECTION 1: MATHEMATICS
+	% ============================================================
+	\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 2}}
+	\fancyhead[R]{\small\textit{Section 1: Mathematics}}
+	\sectionbanner{SECTION 1: MATHEMATICS}
+	\sectioninfo{30 minutes}{35 questions}{NOT permitted}
+	
+	\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C} or \textbf{D}.
+	You may write on this paper. No calculators permitted.
+	
+	\vspace{0.3cm}
+	
+	\hqn{1}
+	For a school project, students pack supply boxes.
+	\begin{itemize}[leftmargin=1.5cm,itemsep=1pt]
+		\item Each box contains $2^2$ pencils and $3^2$ rulers (so the total items per box is $2^2\times 3^2$).
+		\item The class packs $2^3\times 3^3$ boxes in total.
+		\item Only $\dfrac{2}{3}$ of the boxes pass quality inspection; the rest are recycled.
+	\end{itemize}
+	How many items in total are in the boxes that passed?\\
+	Give your answer as a product of powers of 2 and 3.
+	
+	\begin{enumerate}
+		\item $2^5\,3^5$
+		\item $2^6\,3^4$
+		\item $2^4\,3^6$
+		\item $2^7\,3^3$
+	\end{enumerate}
+	
+	\hqn{2}
+	Tom collects toy cars and model trains. He has four times as many toy cars as model trains.
+	
+	Given that his total collection amounts to 520 items, how many toy cars does Tom have?
+	
+	\begin{enumerate}
+		\item 104
+		\item 208
+		\item 312
+		\item 416
+	\end{enumerate}
+	
+	\hqn{3}
+	Emma is flying from Sydney to Dubai. She departs Sydney at 9:00\,pm. The flight takes 14 hours. Dubai local time is 6 hours \emph{behind} Sydney local time.
+	
+	What is the local time in Dubai when Emma arrives?
+	
+	\begin{enumerate}
+		\item 5:00\,am
+		\item 11:00\,am
+		\item 3:00\,pm
+		\item 7:00\,am
+	\end{enumerate}
+	
+	\hqn{4}
+	A jacket is reduced by 25\% in a clearance sale. The reduced price is then reduced by a further 10\% for loyalty-card holders.
+	
+	If the original price was \$800, what is the final price paid by a loyalty-card holder?
+	
+	\begin{enumerate}
+		\item \$500
+		\item \$520
+		\item \$540
+		\item \$560
+	\end{enumerate}
+	
+	\hqn{5}
+	A commercial printing press prints 240 pages per minute.
+	
+	How many hours will it take to print 43\,200 pages?
+	
+	\begin{enumerate}
+		\item 2
+		\item 3
+		\item 4
+		\item 5
+	\end{enumerate}
+	
+	\hqn{6}
+	An airline requires that the total of length $+$ width $+$ depth of any checked bag must not exceed 180\,cm. Sam's bag has a length of 60\,cm and a width of 60\,cm.
+	
+	What is the maximum length (in cm) of an item that could fit inside Sam's bag without bending?
+	
+	\begin{enumerate}
+		\item 60
+		\item $60\sqrt{2}$
+		\item $60\sqrt{3}$
+		\item 120
+	\end{enumerate}
+	
+	\hqn{7}
+	Lucas goes for a long run and records his distance from home every hour. His results are shown below.
+	
+	\begin{center}
+		\begin{tikzpicture}
+			\begin{axis}[
+				width=8.5cm, height=5.5cm,
+				xlabel={Time (hours)},
+				ylabel={Distance from home (km)},
+				xmin=0, xmax=4.5, ymin=0, ymax=30,
+				xtick={0,1,2,3,4},
+				ytick={0,5,10,15,20,25,30},
+				grid=both,
+				minor grid style={line width=.1pt, draw=gray!25},
+				major grid style={line width=.2pt, draw=gray!50},
+				axis lines=left,
+				tick label style={font=\small},
+				label style={font=\small},
+				]
+				\addplot[mark=square*, mark size=2pt, color=black, thick] coordinates {
+					(0,0)(1,6)(2,10)(3,22)(4,28)
+				};
+			\end{axis}
+		\end{tikzpicture}
+	\end{center}
+	
+	Assume his distance--time graph is made of straight-line segments between each pair of times.
+	
+	Between which two hours was Lucas running \textbf{fastest}?
+	
+	\begin{enumerate}
+		\item Between 0 and 1 hours
+		\item Between 1 and 2 hours
+		\item Between 2 and 3 hours
+		\item Between 3 and 4 hours
+	\end{enumerate}
+	
+	\hqn{8}
+	At a school canteen, one pie and three sandwiches cost \$12. Two pies and one sandwich cost \$9.
+	
+	Find the total cost of one can of soft drink and one bottle of juice.
+	
+	\textit{(Correction: Find the cost of one sandwich.)}
+	
+	\begin{enumerate}
+		\item \$1.50
+		\item \$2.00
+		\item \$3.00
+		\item \$4.50
+	\end{enumerate}
+	
+	\hqn{9}
+	The 4th, 5th and 6th terms of an arithmetic sequence are 9, 14 and 19 respectively.
+	
+	What is the sum of all eight terms of this sequence?
+	
+	\begin{enumerate}
+		\item 84
+		\item 88
+		\item 92
+		\item 96
+	\end{enumerate}
+	
+	\hqn{10}
+	Oliver spends $\dfrac{1}{4}$ of his savings on a textbook and $\dfrac{1}{3}$ of his savings on a new game. He has \$35 remaining.
+	
+	How much money did Oliver have originally?
+	
+	\begin{enumerate}
+		\item \$60
+		\item \$72
+		\item \$84
+		\item \$96
+	\end{enumerate}
+	
+	\hqn{11}
+	In a board game, Nina currently holds $\dfrac{1}{5}$ of all the cards in the deck. She lands on a Power Square, which immediately gives her 50\% more cards than she currently holds.
+	
+	What fraction of the total deck does Nina now have?
+	
+	\begin{enumerate}
+		\item $\dfrac{1}{5}$
+		\item $\dfrac{1}{4}$
+		\item $\dfrac{3}{10}$
+		\item $\dfrac{2}{5}$
+	\end{enumerate}
+	
+	\hqn{12}
+	A regular hexagon and a square share a common side $CD$, as shown in the diagram. The hexagon is positioned above the square.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85]
+			% Square below: C=(0,0), D=(2,0), E=(2,-2), F=(0,-2)
+			\draw[thick] (0,0)--(2,0)--(2,-2)--(0,-2)--cycle;
+			\node[above left] at (0,0) {$C$};
+			\node[above right] at (2,0) {$D$};
+			% Hexagon above side CD
+			\coordinate (Hc) at (0,0);
+			\coordinate (Hd) at (2,0);
+			\coordinate (H3) at (3,1.732);
+			\coordinate (H4) at (2,3.464);
+			\coordinate (H5) at (0,3.464);
+			\coordinate (H6) at (-1,1.732);
+			\draw[thick] (Hc)--(Hd)--(H3)--(H4)--(H5)--(H6)--cycle;
+			% Mark angle alpha at D
+			\draw[thick,->] (2,-0.7) arc(270:60:0.7) node[midway,right] {$\alpha$};
+		\end{tikzpicture}
+	\end{center}
+	
+	What is angle $\alpha$ between the outer side of the hexagon at $D$ and the outer side of the square at $D$?
+	
+	\begin{enumerate}
+		\item $140^\circ$
+		\item $145^\circ$
+		\item $148^\circ$
+		\item $150^\circ$
+	\end{enumerate}
+	
+	\hqn{13}
+	An electric scooter was sold for \$1\,980 including 10\% GST. Before adding the GST, the seller made a 20\% profit on their original cost price.
+	
+	What was the seller's original cost price?
+	
+	\begin{enumerate}
+		\item \$1\,500
+		\item \$1\,600
+		\item \$1\,650
+		\item \$1\,800
+	\end{enumerate}
+	
+	\hqn{14}
+	A caf\'{e} storage rack holds small, medium and large cups. Initially, $\dfrac{1}{6}$ of the cups are small, $\dfrac{1}{3}$ are medium, and the rest are large.
+	
+	After the manager adds 8 large cups, the probability that a randomly chosen cup is \textbf{not} small becomes $\dfrac{7}{8}$.
+	
+	How many medium cups were there \textbf{originally}?
+	
+	\begin{enumerate}
+		\item 6
+		\item 7
+		\item 8
+		\item 9
+	\end{enumerate}
+	
+	\hqn{15}
+	A tap fills a vase at a \textbf{constant flow rate} (same volume of water added every second). The graph below shows how the height of the water $h$ in the vase changes with time $t$ while the tap is running.
+	
+	\begin{center}
+		\begin{tikzpicture}
+			\begin{axis}[
+				width=8cm, height=5.5cm,
+				xlabel={Time ($t$)},
+				ylabel={Water Height ($h$)},
+				xmin=0, xmax=5.5, ymin=0, ymax=12,
+				xtick={1,2,3,4,5},
+				xticklabels={A,B,C,D,E},
+				ytick=\empty,
+				axis lines=left,
+				tick label style={font=\small},
+				label style={font=\small},
+				]
+				\addplot[mark=square*, mark size=2pt, color=black, thick] coordinates {
+					(1,5.0)(2,7.8)(3,9.6)(4,10.8)(5,11.4)
+				};
+			\end{axis}
+		\end{tikzpicture}
+	\end{center}
+	
+	Which vase shape \textbf{best} matches this graph?
+	
+	\begin{enumerate}
+		\item A straight cylinder (same width all the way up).
+		\item A vase that is narrow at the base and widens toward the top.
+		\item A vase that is wide at the base and narrows toward the top.
+		\item An hourglass-shaped vase: narrow base, wide middle, narrow top.
+	\end{enumerate}
+	
+	\hqn{16}
+	Consider the following three right-angled triangles.\\[0.2cm]
+	Triangle 1 has opposite side 3 and adjacent side 4, forming angle $a$.\\
+	Triangle 2 has opposite side 5 and adjacent side 12, forming angle $b$.\\
+	Triangle 3 has opposite side 8 and adjacent side 6, forming angle $c$.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.55]
+			% T1: right triangle with legs 3 (vertical) and 4 (horizontal)
+			\draw[thick] (0,0)--(4,0)--(4,3)--cycle;
+			\draw (3.7,0) rectangle (4,0.3);
+			\node[below] at (2,0) {\small 4};
+			\node[right] at (4,1.5) {\small 3};
+			\node[below left] at (0,0) {\small $a$};
+			\node[below] at (2,-0.6) {\small T1};
+			
+			% T2: right triangle with legs 5 (vertical) and 12 (horizontal)
+			\draw[thick] (7,0)--(19,0)--(19,5)--cycle;
+			\draw (18.7,0) rectangle (19,0.3);
+			\node[below] at (13,0) {\small 12};
+			\node[right] at (19,2.5) {\small 5};
+			\node[below left] at (7,0) {\small $b$};
+			\node[below] at (13,-0.6) {\small T2};
+			
+			% T3: right triangle with legs 8 (vertical) and 6 (horizontal)
+			\draw[thick] (22,0)--(28,0)--(28,8)--cycle;
+			\draw (27.7,0) rectangle (28,0.3);
+			\node[below] at (25,0) {\small 6};
+			\node[right] at (28,4) {\small 8};
+			\node[below left] at (22,0) {\small $c$};
+			\node[below] at (25,-0.6) {\small T3};
+		\end{tikzpicture}
+	\end{center}
+	
+	Which option places the angles in \textbf{ascending} order?
+	
+	\begin{enumerate}
+		\item $a < b < c$
+		\item $b < a < c$
+		\item $c < a < b$
+		\item $b < c < a$
+	\end{enumerate}
+	
+	\hqn{17}
+	At 2:00\,pm, Jennifer is in the park. She notices that a vertical ruler 50\,cm tall casts a shadow 60\,cm long. Her own shadow measures 2.16\,m.
+	
+	What is Jennifer's height?
+	
+	\begin{enumerate}
+		\item 160\,cm
+		\item 175\,cm
+		\item 180\,cm
+		\item 185\,cm
+	\end{enumerate}
+	
+	\hqn{18}
+	In a fitness park, there are two running tracks:
+	\begin{itemize}[leftmargin=1.5cm,itemsep=1pt]
+		\item Track A is a circular loop with radius 50\,m.
+		\item Track B is a rectangular loop measuring 100\,m by 60\,m.
+	\end{itemize}
+	
+	Which track offers the \textbf{longer} distance for one complete lap?\\
+	(Use $\pi = 3.14$.)
+	
+	\begin{enumerate}
+		\item Track A (circular)
+		\item Track B (rectangular)
+		\item Both tracks offer the same distance.
+		\item It cannot be determined.
+	\end{enumerate}
+	
+	\hqn{19}
+	Towns $P$ and $Q$ are 150\,km apart.
+	
+	Cyclist X leaves $P$ at 8:00\,am at a constant 30\,km/h. After 2 hours of cycling, Cyclist X takes a 30-minute rest, then continues toward $Q$ at 30\,km/h.
+	
+	Cyclist Y leaves $Q$ at 8:30\,am, cycling toward $P$ at a constant 45\,km/h.
+	
+	At what time do the cyclists meet, and how far from Town $P$ is the meeting point?
+	
+	\begin{enumerate}
+		\item 10:30\,am,\ 60\,km from $P$
+		\item 11:00\,am,\ 75\,km from $P$
+		\item 10:00\,am,\ 50\,km from $P$
+		\item 10:30\,am,\ 75\,km from $P$
+	\end{enumerate}
+	
+	\hqn{20}
+	Consider the points $A(1,\,3)$,\ $B(3,\,7)$ and $C(5,\,4)$.
+	
+	\begin{center}
+		\begin{tikzpicture}
+			\begin{axis}[
+				width=6.5cm, height=6.5cm,
+				xmin=0, xmax=6, ymin=0, ymax=8,
+				xtick={0,1,2,3,4,5,6},
+				ytick={0,1,2,3,4,5,6,7,8},
+				grid=both,
+				minor grid style={line width=.1pt,draw=gray!25},
+				major grid style={line width=.2pt,draw=gray!50},
+				axis lines=left,
+				tick label style={font=\small},
+				]
+				\addplot[mark=*, mark size=2.5pt, color=black, thick] coordinates {(1,3)(3,7)(5,4)};
+				\node[above left,font=\small] at (axis cs:1,3) {$A$};
+				\node[above left,font=\small] at (axis cs:3,7) {$B$};
+				\node[above right,font=\small] at (axis cs:5,4) {$C$};
+				\draw[thick] (axis cs:1,3)--(axis cs:3,7)--(axis cs:5,4);
+			\end{axis}
+		\end{tikzpicture}
+	\end{center}
+	
+	Find the product of the gradient of $AB$ and the gradient of $BC$.
+	
+	\begin{enumerate}
+		\item $-4$
+		\item $-3$
+		\item $-1$
+		\item $3$
+	\end{enumerate}
+	
+	\hqn{21}
+	A rectangle has width 10\,cm and height 8\,cm. A semicircle with diameter equal to the width of the rectangle is removed from the \emph{top} of the rectangle, as shown.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.55]
+			\draw[thick,fill=lightgray] (0,0) rectangle (5,4);
+			\draw[thick,fill=white] (2.5,4) circle (2.5);
+			\clip (0,0) rectangle (5,4);
+			\draw[thick,fill=lightgray] (0,0) rectangle (5,4);
+			\draw[thick,fill=white] (0,4) arc (180:0:2.5);
+			\draw[thick] (0,0)--(0,4) arc (180:0:2.5)--(5,4)--(5,0)--cycle;
+			\node[below] at (2.5,0) {\small 10\,cm};
+			\node[right] at (5,2) {\small 8\,cm};
+		\end{tikzpicture}
+	\end{center}
+	
+	What is the remaining shaded area?
+	
+	\begin{enumerate}
+		\item $(80 - 12.5\pi)\,\text{cm}^2$
+		\item $(80 - 25\pi)\,\text{cm}^2$
+		\item $(80 - 6.25\pi)\,\text{cm}^2$
+		\item $(160 - 25\pi)\,\text{cm}^2$
+	\end{enumerate}
+	
+	\hqn{22}
+	Rodger had chosen a cuboid-shaped gift box. He decided to double all three dimensions to fit larger presents.
+	
+	Determine the \textbf{percentage increase} in the volume of the box.
+	
+	\begin{enumerate}
+		\item 100\%
+		\item 400\%
+		\item 700\%
+		\item 800\%
+	\end{enumerate}
+	
+	\hqn{23}
+	Ryan and Sophie share some money in the ratio $3:2$. Later, Sophie gives \$20 to Ryan. After this transfer, the ratio of Ryan's money to Sophie's money is $4:1$.
+	
+	Calculate the \textbf{total} amount of money Ryan and Sophie had originally.
+	
+	\begin{enumerate}
+		\item \$60
+		\item \$80
+		\item \$100
+		\item \$120
+	\end{enumerate}
+	
+	\hqn{24}
+	The Year 8 class at Ridgeview School were surveyed on their favourite sport, with results shown below.
+	
+	\begin{center}
+		\begin{tikzpicture}
+			\begin{axis}[
+				ybar,
+				bar width=0.35cm,
+				width=9cm, height=6cm,
+				ylabel={Number of students},
+				symbolic x coords={Football,Basketball,Swimming,Cricket},
+				xtick=data,
+				x tick label style={font=\small, rotate=0},
+				ymin=0, ymax=10,
+				ytick={0,2,4,6,8,10},
+				legend style={at={(0.97,0.97)}, anchor=north east, font=\small},
+				legend entries={Boys, Girls},
+				nodes near coords style={font=\tiny},
+				axis lines=left,
+				label style={font=\small},
+				enlarge x limits=0.2,
+				]
+				\addplot[fill=black!70] coordinates {(Football,8)(Basketball,6)(Swimming,4)(Cricket,3)};
+				\addplot[fill=gray!40] coordinates {(Football,2)(Basketball,5)(Swimming,7)(Cricket,1)};
+			\end{axis}
+		\end{tikzpicture}
+	\end{center}
+	
+	A student is chosen at random from the entire Year 8 class.
+	
+	What is the probability that the selected student is either a \textbf{girl who chose Swimming} or a \textbf{boy who chose Basketball}?
+	
+	\begin{enumerate}
+		\item $\dfrac{7}{36}$
+		\item $\dfrac{11}{36}$
+		\item $\dfrac{13}{36}$
+		\item $\dfrac{7}{18}$
+	\end{enumerate}
+	
+	\hqn{25}
+	In the diagram, the exterior angle at vertex $P$ of triangle $PQR$ is $118^\circ$. The interior angle at $R$ is $52^\circ$.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9]
+			\coordinate (Q) at (0,0);
+			\coordinate (R) at (5,0);
+			\coordinate (P) at (1.5,2.5);
+			\draw[thick] (Q)--(R)--(P)--cycle;
+			% Extend QP beyond P
+			\coordinate (Pext) at ($(P)!1.4!(Q)$);
+			\draw[thick,dashed] (P)--(Pext);
+			\node[below] at (Q) {$Q$};
+			\node[below] at (R) {$R$};
+			\node[above right] at (P) {$P$};
+			\pic[draw,thick,"$118^\circ$" {font=\small, xshift=2pt},angle radius=0.7cm]{angle=Q--P--Pext};
+			\pic[draw,thick,"$52^\circ$" {font=\small},angle radius=0.6cm]{angle=P--R--Q};
+			\node[above left,font=\small] at ($(Q)!0.5!(P)$) {$x$};
+		\end{tikzpicture}
+	\end{center}
+	
+	Find angle $x$ at vertex $Q$.
+	
+	\begin{enumerate}
+		\item $48^\circ$
+		\item $62^\circ$
+		\item $66^\circ$
+		\item $70^\circ$
+	\end{enumerate}
+	
+	\hqn{26}
+	A rectangular classroom floor measures 8\,m by 6\,m and is to be tiled using identical right-angled triangular tiles. Each tile has legs of length 40\,cm and 30\,cm.
+	
+	How many tiles are needed to cover the floor completely?
+	
+	\begin{enumerate}
+		\item 400
+		\item 600
+		\item 800
+		\item 1000
+	\end{enumerate}
+	
+	\hqn{27}
+	The points $A(2,\,5)$,\ $B(-3,\,7)$ and $C(1,\,-4)$ are reflected in the $y$-axis.
+	
+	Which option gives the correct new positions?
+	
+	\begin{enumerate}
+		\item $(-2,\,5)$,\ $(3,\,7)$,\ $(-1,\,-4)$
+		\item $(2,\,-5)$,\ $(-3,\,-7)$,\ $(1,\,4)$
+		\item $(-2,\,-5)$,\ $(3,\,-7)$,\ $(-1,\,4)$
+		\item $(2,\,5)$,\ $(-3,\,7)$,\ $(1,\,-4)$
+	\end{enumerate}
+	
+	\hqn{28}
+	For a school concert, Ava makes bunting using 4 identical isosceles triangles, each with a base of 12\,cm and equal sides of 13\,cm. The triangles are placed with their bases along a straight rope, alternating pointing up and pointing down, as shown. The rope segment is exactly covered by the four triangle bases.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.5]
+			% Rope
+			\draw[thick] (0,0)--(48,0);
+			% Triangle 1 (up): base 0-12
+			\draw[thick] (0,0)--(6,5)--(12,0);
+			% Triangle 2 (down): base 12-24
+			\draw[thick] (12,0)--(18,-5)--(24,0);
+			% Triangle 3 (up): base 24-36
+			\draw[thick] (24,0)--(30,5)--(36,0);
+			% Triangle 4 (down): base 36-48
+			\draw[thick] (36,0)--(42,-5)--(48,0);
+			% Dotted outer line
+			\draw[thick, dotted] (0,0)--(6,5)--(12,0)--(18,-5)--(24,0)--(30,5)--(36,0)--(42,-5)--(48,0);
+			% Rope label
+			\node[below] at (24,-6.5) {\small $4 \times 12 = 48$\,cm};
+		\end{tikzpicture}
+	\end{center}
+	
+	The dotted line traces all outer slanted edges from one end of the rope to the other.
+	
+	What is the total length of the dotted line?
+	
+	\begin{enumerate}
+		\item 48\,cm
+		\item 72\,cm
+		\item 96\,cm
+		\item 104\,cm
+	\end{enumerate}
+	
+	\hqn{29}
+	A sphere has a volume of $4\,500\pi$\,cm$^3$. A cylinder with the same radius as the sphere has its height equal to the diameter of the sphere.
+	
+	What is the volume of the cylinder?
+	
+	\begin{enumerate}
+		\item $4\,500\pi$\,cm$^3$
+		\item $5\,400\pi$\,cm$^3$
+		\item $6\,750\pi$\,cm$^3$
+		\item $9\,000\pi$\,cm$^3$
+	\end{enumerate}
+	
+	\hqn{30}
+	A local chess club runs a competition with 10 players.
+	\begin{itemize}[leftmargin=1.5cm,itemsep=1pt]
+		\item Every player plays every other player exactly once (round-robin).
+		\item Unfortunately, 2 games are cancelled due to illness.
+		\item After the round-robin stage, the top 2 players play one final match.
+	\end{itemize}
+	
+	How many games are played in total?
+	
+	\begin{enumerate}
+		\item 43
+		\item 44
+		\item 45
+		\item 46
+	\end{enumerate}
+	
+	\hqn{31}
+	At a caf\'{e}, three coffees and two muffins cost \$19. One coffee and four muffins cost \$13.
+	
+	Find the total cost of one coffee and one muffin.
+	
+	\begin{enumerate}
+		\item \$5
+		\item \$6
+		\item \$7
+		\item \$8
+	\end{enumerate}
+	
+	\hqn{32}
+	In a group of 80 students: 42 study French, 38 study Spanish and 34 study German. 15 study both French and Spanish, 12 study both Spanish and German, 18 study both French and German. 8 study all three languages.
+	
+	How many students study \textbf{none} of the three languages?
+	
+	\begin{enumerate}
+		\item 2
+		\item 3
+		\item 5
+		\item 7
+	\end{enumerate}
+	
+	\hqn{33}
+	Kelly won a gold bar shaped like a trapezoidal prism. The cross-section is a trapezoid with parallel sides of 4\,cm and 8\,cm, and a perpendicular height of 5\,cm. The bar has a length of 15\,cm.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65,x={(1cm,0cm)},y={(0cm,1cm)},z={(0.4cm,0.3cm)}]
+			% Front face (trapezoid): bottom-left(0,0), bottom-right(8,0), top-right(7,5), top-left(3,5)
+			\draw[thick,fill=lightgray!50] (0,0,0)--(8,0,0)--(7,5,0)--(3,5,0)--cycle;
+			% Back face
+			\draw[thick,fill=lightgray!30] (0,0,6)--(8,0,6)--(7,5,6)--(3,5,6)--cycle;
+			% Connecting edges
+			\draw[thick] (0,0,0)--(0,0,6);
+			\draw[thick] (8,0,0)--(8,0,6);
+			\draw[thick] (7,5,0)--(7,5,6);
+			\draw[thick] (3,5,0)--(3,5,6);
+			% Top face
+			\draw[thick,fill=lightgray!70] (3,5,0)--(7,5,0)--(7,5,6)--(3,5,6)--cycle;
+			% Dimension labels
+			\draw[<->,thick] (0,-0.7,0)--(8,-0.7,0) node[midway,below]{\small 8\,cm};
+			\draw[<->,thick] (3,5.5,0)--(7,5.5,0) node[midway,above]{\small 4\,cm};
+			\draw[<->,thick] (-0.7,0,0)--(-0.7,5,0) node[midway,left]{\small 5\,cm};
+			\draw[<->,thick] (8.5,0,0)--(8.5,0,6) node[midway,right]{\small 15\,cm};
+		\end{tikzpicture}
+	\end{center}
+	
+	How much gold (by volume) is needed to make the bar?
+	
+	\begin{enumerate}
+		\item 300\,cm$^3$
+		\item 360\,cm$^3$
+		\item 420\,cm$^3$
+		\item 450\,cm$^3$
+	\end{enumerate}
+	
+	\hqn{34}
+	A company makes packaging in the shape of a triangular prism. The cross-sectional triangle is right-angled with legs of 6\,cm and 8\,cm.
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.7,x={(1cm,0cm)},y={(0cm,1cm)},z={(0.4cm,0.3cm)}]
+			% Front triangle: (0,0,0),(6,0,0),(0,8,0)
+			\draw[thick,fill=lightgray!40] (0,0,0)--(6,0,0)--(0,8,0)--cycle;
+			% Back triangle
+			\draw[thick,fill=lightgray!20] (0,0,5)--(6,0,5)--(0,8,5)--cycle;
+			% Connecting edges
+			\draw[thick] (0,0,0)--(0,0,5);
+			\draw[thick] (6,0,0)--(6,0,5);
+			\draw[thick] (0,8,0)--(0,8,5);
+			% Labels
+			\draw[<->,thick] (0,-0.5,0)--(6,-0.5,0) node[midway,below]{\small 6\,cm};
+			\draw[<->,thick] (-0.5,0,0)--(-0.5,8,0) node[midway,left]{\small 8\,cm};
+			\draw[<->,thick] (6.5,0,0)--(6.5,0,5) node[midway,right]{\small $L$};
+		\end{tikzpicture}
+	\end{center}
+	
+	The ratio of the total triangular face area to the total rectangular face area must be $1:4$ for the best appearance. Find the length $L$ of the prism.
+	
+	\begin{enumerate}
+		\item 6\,cm
+		\item 7\,cm
+		\item 8\,cm
+		\item 10\,cm
+	\end{enumerate}
+	
+	\hqn{35}
+	On a standard die, the number of dots on opposite faces always adds up to 7.
+	
+	The \emph{vertex sum} of a vertex is the sum of the dots on the three faces that meet at that vertex. For example, if faces showing 1, 2 and 3 meet at vertex $P$, the vertex sum at $P$ is $1+2+3=6$.
+	
+	Vertices $Q$, $R$ and $S$ are three other vertices of the same die.
+	\begin{itemize}[leftmargin=1.5cm,itemsep=1pt]
+		\item Vertex $Q$ shares faces 1 and 2 with $P$, but not face 3.
+		\item Vertex $R$ shares faces 1 and 3 with $P$, but not face 2.
+		\item Vertex $S$ shares faces 2 and 3 with $P$, but not face 1.
+	\end{itemize}
+	
+	Which vertex has the \textbf{largest} vertex sum?
+	
+	\begin{enumerate}
+		\item $Q$ (sum $= 7$)
+		\item $R$ (sum $= 9$)
+		\item $S$ (sum $= 11$)
+		\item All three have equal vertex sums.
+	\end{enumerate}
+	
+	\ariseendsec{MATHEMATICS SECTION}
+	
+	% ============================================================
+	%  SECTION 2: NUMERICAL REASONING
+	% ============================================================
+	\fancyhead[R]{\small\textit{Section 2: Numerical Reasoning}}
+	\sectionbanner{SECTION 2: NUMERICAL REASONING}
+	\sectioninfo{30 minutes}{45 questions}{NOT permitted}
+	
+	\textbf{Instructions:} Answer all 45 questions. Choose the best answer from A, B, C or D.
+	
+	\vspace{0.2cm}
+	
+	\qn{1}
+	A baker divides a fresh loaf into 6 equal pieces. She then cuts 4 of those pieces in half and the remaining 2 into thirds. How many pieces does she now have?
+	\begin{enumerate}
+		\item 12\item 13\item 14\item 16
+	\end{enumerate}
+	
+	\qn{2}
+	The numbers in the grid follow a pattern. Find the missing value.\\[0.2cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 18&24&30\\\hline 9&15&21\\\hline 0&6&\textbf{?}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 9\item 10\item 12\item 15
+	\end{enumerate}
+	
+	\qn{3}
+	A florist buys bunches of tulips for \$0.80 each and sells them for \$1.60 each. How many bunches must be sold to make a profit of \$480?
+	\begin{enumerate}
+		\item 400\item 500\item 600\item 700
+	\end{enumerate}
+	
+	\qn{4}
+	What is the missing number?\quad $5\quad15\quad\mathbf{?}\quad135\quad405$
+	\begin{enumerate}
+		\item 30\item 40\item 45\item 60
+	\end{enumerate}
+	
+	\noindent\textbf{Use the table below to answer Questions 5 and 6.}\\[0.15cm]
+	The table shows data on 3-bedroom houses sold in five Melbourne suburbs over 12 months.\\[0.1cm]
+	\begin{tabular}{|l|c|c|c|c|}
+		\hline
+		\textbf{Suburb}&\textbf{Rent/mo}&\textbf{Sale (Occ.)}&\textbf{Sales}&\textbf{Sale (Unocc.)}\\\hline
+		Footscray&\$1\,900&\$650\,000&48&\$625\,000\\\hline
+		Richmond&\$2\,800&\$1\,050\,000&29&\$1\,010\,000\\\hline
+		Sunshine&\$1\,600&\$500\,000&61&\$480\,000\\\hline
+		Hawthorn&\$2\,500&\$1\,200\,000&33&\$1\,150\,000\\\hline
+		Collingwood&\$2\,200&\$820\,000&42&\$790\,000\\\hline
+	\end{tabular}
+	
+	\qn{5}
+	Which suburb had the \textbf{highest} median occupied selling price?
+	\begin{enumerate}
+		\item Footscray\item Richmond\item Sunshine\item Hawthorn
+	\end{enumerate}
+	
+	\qn{6}
+	What is the ratio of the highest to the lowest median monthly rent (in simplest form)?
+	\begin{enumerate}
+		\item $7:4$\item $14:8$\item $28:16$\item $7:8$
+	\end{enumerate}
+	
+	\qn{7}
+	In each triangle, the centre value equals the product of the three corners divided by their sum. Triangle 1: corners 2, 3, 6 --- centre 2. Triangle 2: corners 4, 5, 6 --- centre $?$
+	\begin{enumerate}
+		\item 3\item 4\item 5\item 8
+	\end{enumerate}
+	
+	\qn{8}
+	A zookeeper needs 180\,g of feed per rabbit per day. How many kilograms does she need to feed 7 rabbits for 6 days?
+	\begin{enumerate}
+		\item 6.3\,kg\item 7.2\,kg\item 7.56\,kg\item 8.0\,kg
+	\end{enumerate}
+	
+	\qn{9}
+	Find the missing number in the grid.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 9&4&7\\\hline 6&8&\textbf{?}\\\hline &12&5\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 4\item 5\item 6\item 7
+	\end{enumerate}
+	
+	\qn{10}
+	If the code for BLANKET is 3241867 and the code for LANE is 2416, what is the code for BLANK?
+	\begin{enumerate}
+		\item 32416\item 32461\item 32146\item 34216
+	\end{enumerate}
+	
+	\qn{11}
+	The average of nine numbers is 8. Three new numbers --- 11, 15, and an unknown $x$ --- are added. The new average of all twelve numbers is 10. Find $x$.
+	\begin{enumerate}
+		\item 20\item 23\item 25\item 27
+	\end{enumerate}
+	
+	\qn{12}
+	The following groups share a pattern. Find the missing number.\\[0.1cm]
+	$[20,\,4,\,5]\quad[42,\,6,\,7]\quad[54,\,?,\,9]$
+	\begin{enumerate}
+		\item 5\item 6\item 7\item 8
+	\end{enumerate}
+	
+	\qn{13}
+	A triangular running course has legs of 4.5\,km, 6.2\,km and 3.8\,km. Athletes complete 4 laps. What is the total distance?
+	\begin{enumerate}
+		\item 56.0\,km\item 58.0\,km\item 59.0\,km\item 60.0\,km
+	\end{enumerate}
+	
+	\qn{14}
+	Find the sum of the four unknown symbols ($\bullet$, $\blacksquare$, $\blacktriangle$, $\diamondsuit$) in the grid.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|}
+		\hline 14&\textbf{$\bullet$}&14&14&14\\\hline 14&12&12&12&14\\\hline 12&12&10&12&14\\\hline 14&12&10&10&\textbf{$\blacktriangle$}\\\hline\textbf{$\blacksquare$}&14&14&14&\textbf{$\diamondsuit$}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 46\item 48\item 50\item 52
+	\end{enumerate}
+	
+	\qn{15}
+	Cai is on level 3, moving up 8 levels per minute. Dan is on level 91, moving down 5 levels per minute. At which level do they meet?
+	\begin{enumerate}
+		\item 54\item 57\item 59\item 63
+	\end{enumerate}
+	
+	\qn{16}
+	The 3rd, 4th and 5th terms of a sequence with constant difference are $-2$,\ 5 and 12. What is the sum of all seven terms?
+	\begin{enumerate}
+		\item 63\item 70\item 77\item 84
+	\end{enumerate}
+	
+	\qn{17}
+	$\boxed{86}\;\boxed{?}\;\boxed{38}\;\boxed{16}\;\boxed{14}\;\boxed{7}\;\boxed{5}$\\[0.1cm]
+	What is the missing number?
+	\begin{enumerate}
+		\item 42\item 43\item 44\item 45
+	\end{enumerate}
+	
+	\qn{18}
+	My wall clock runs 7 minutes fast. My train departs at 9:10\,am and always leaves 4 minutes early. I need 25 minutes to walk to the station. According to my clock, when should I leave home?
+	\begin{enumerate}
+		\item 8:30\,am\item 8:34\,am\item 8:37\,am\item 8:44\,am
+	\end{enumerate}
+	
+	\qn{19}
+	A wheel diagram has five segments. Going clockwise the values are: 6,\ ?,\ 14,\ 20,\ 27. The differences between consecutive segments increase by 1 each step.
+	\begin{enumerate}
+		\item 9\item 10\item 11\item 12
+	\end{enumerate}
+	
+	\qn{20}
+	What is the missing number? Each cell equals the sum of the cell above and the cell to the left.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline 2&4&6\\\hline 4&*&10\\\hline 6&10&\textbf{?}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 14\item 16\item 18\item 20
+	\end{enumerate}
+	
+	\qn{21}
+	Symbols replace digits. Find the missing digit ($\heartsuit$).\\[0.2cm]
+	$\begin{array}{r}8\;3\;\blacksquare\;6\\-\;\bullet\;4\;7\;\star\\\hline 4\;\heartsuit\;8\;2\end{array}$
+	\begin{enumerate}
+		\item 5\item 6\item 7\item 8
+	\end{enumerate}
+	
+	\qn{22}
+	Jake has 13 coins. He has three times as many 10-cent coins as 20-cent coins, and one \$1 coin. How much money does he have?
+	\begin{enumerate}
+		\item \$1.60\item \$1.90\item \$2.20\item \$2.50
+	\end{enumerate}
+	
+	\qn{23}
+	Find the missing number:\quad $12\;\;25\;\;51\;\;103\;\;\mathbf{?}$
+	\begin{enumerate}
+		\item 204\item 205\item 206\item 207
+	\end{enumerate}
+	
+	\noindent\textbf{Use the table below to answer Questions 24 and 25.}\\[0.15cm]
+	A catering company charges the following based on guest numbers:\\[0.1cm]
+	\begin{tabular}{|c|c|c|c|c|c|}
+		\hline\textbf{Guests}&100&125&175&225&275\\\hline
+		\textbf{Cost}&\$4\,500&\$5\,625&\$7\,875&\$10\,125&\$12\,375\\\hline
+	\end{tabular}
+	
+	\qn{24}
+	Which statement is most correct?
+	\begin{enumerate}
+		\item The company charges a flat \$45 per guest.
+		\item Smaller functions are cheaper per guest.
+		\item Larger functions get a discount per guest.
+		\item The cost per guest is constant regardless of numbers.
+	\end{enumerate}
+	
+	\qn{25}
+	The final guest count is 200. Ten guests receive complimentary tickets. An extra \$8 per paying guest covers the complimentary meals. Which equation best represents total income collected from paying guests ($G$ = paying guests, $C$ = total collected)?
+	\begin{enumerate}
+		\item $C=45G$\item $C=53G$\item $C=45G+80$\item $G=45(C+8)$
+	\end{enumerate}
+	
+	\qn{26}
+	$\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\circ\circ\circ=24$\\
+	$\blacktriangleright\blacktriangleright\blacktriangleright\circ\circ\circ\circ=11$\\
+	Find the value of $\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\blacktriangleright\circ\circ$.
+	\begin{enumerate}
+		\item 14\item 15\item 16\item 17
+	\end{enumerate}
+	
+	\qn{27}
+	What are the next two characters in this series?\\
+	$5\quad H\quad 8\quad L\quad 13\quad Q\quad 20\quad\mathbf{?}\quad*$
+	\begin{enumerate}
+		\item W and 29\item X and 29\item W and 30\item X and 30
+	\end{enumerate}
+	
+	\qn{28}
+	Cards labelled with the letters of PROBLEM and SOLVER are placed in a box. One card is drawn at random. What is the probability the letter appears in \textbf{both} words?
+	\begin{enumerate}
+		\item $\dfrac{3}{12}$\item $\dfrac{1}{4}$\item $\dfrac{3}{7}$\item $\dfrac{4}{12}$
+	\end{enumerate}
+	
+	\qn{29}
+	Find the sum of the four unknown numbers in the grid.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|}
+		\hline A&$-4$&C&$-1$&E\\\hline 2&G&3&I&\textbf{?}\\\hline K&6&M&9&O\\\hline 12&\textbf{?}&15&S&18\\\hline U&21&\textbf{?}&\textbf{?}&Y\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 70\item 74\item 78\item 82
+	\end{enumerate}
+	
+	\qn{30}
+	A binary tree: each parent node equals the sum of its two children. The bottom row is $2,\,4,\,6,\,9,\,13,\,18$. What is the top number?
+	\begin{enumerate}
+		\item 92\item 96\item 100\item 104
+	\end{enumerate}
+	
+	\qn{31}
+	Four consecutive even numbers sum to 100. What is the largest?
+	\begin{enumerate}
+		\item 24\item 26\item 28\item 30
+	\end{enumerate}
+	
+	\qn{32}
+	Find the missing number.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|}
+		\hline 3&6&4&5&7\\\hline 9&36&16&25&\textbf{?}\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 36\item 42\item 49\item 56
+	\end{enumerate}
+	
+	\qn{33}
+	Fence posts are placed every 3.5\,m along one side of a road 245\,m long, with a post at each end. How many posts are needed?
+	\begin{enumerate}
+		\item 70\item 71\item 72\item 73
+	\end{enumerate}
+	
+	\qn{34}
+	A dress costs 45\% more than a skirt. The skirt costs \$60. How much does the dress cost?
+	\begin{enumerate}
+		\item \$82\item \$85\item \$87\item \$89
+	\end{enumerate}
+	
+	\qn{35}
+	Find the missing number:\quad $3\quad4\quad13\quad170\quad\mathbf{?}$
+	\begin{enumerate}
+		\item 28\,899\item 28\,900\item 28\,901\item 28\,902
+	\end{enumerate}
+	
+	\qn{36}
+	A cyclist improves her lap time by 5\% each week. After 4 weeks she completes a lap in exactly 40 seconds. Approximately how long did she take in week 1?
+	\begin{enumerate}
+		\item 47\,sec\item 48\,sec\item 49\,sec\item 50\,sec
+	\end{enumerate}
+	
+	\qn{37}
+	In a class of 35 students, students may join drama, art, or both. Six join both. Sixteen join drama. Fifteen join art. How many join \textbf{neither}?
+	\begin{enumerate}
+		\item 7\item 8\item 9\item 10
+	\end{enumerate}
+	
+	\qn{38}
+	Which number is the odd one out?\quad $57\quad61\quad67\quad71\quad77$
+	\begin{enumerate}
+		\item 57\item 61\item 71\item 77
+	\end{enumerate}
+	
+	\qn{39}
+	\begin{tabular}{|c|}\hline 10\\\hline 6\quad8\\\hline\end{tabular}\;\;
+	\begin{tabular}{|c|}\hline 7\\\hline 4\quad9\\\hline\end{tabular}\;\;
+	\begin{tabular}{|c|}\hline 11\\\hline 7\quad$*$\\\hline\end{tabular}\\[0.15cm]
+	Using the same rule, find $*$.
+	\begin{enumerate}
+		\item 5\item 6\item 7\item 8
+	\end{enumerate}
+	
+	\qn{40}
+	The grid has letters and numbers following patterns in rows and columns. Find the values of ? and *.\\[0.15cm]
+	\begin{tabular}{|c|c|c|c|c|c|}
+		\hline 17&F&21&E&\textbf{*}&C\\\hline&13&\textbf{?}&17&N&\\\hline&X&28&W&32&\\\hline&&Z&48&&\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item $?=15,\;*=25$\item $?=M,\;*=25$\item $?=15,\;*=24$\item $?=N,\;*=23$
+	\end{enumerate}
+	
+	\qn{41}
+	If all vowels have value 1 and all consonants have value 3, which word has the \textbf{lowest} total?
+	\begin{enumerate}
+		\item orange\item create\item friend\item mirror
+	\end{enumerate}
+	
+	\qn{42}
+	Find what $*$, $?$, and $\#$ represent.\\[0.15cm]
+	\begin{tabular}{|c|c|c|}
+		\hline $*$&36&18\\\hline 144&$?$&36\\\hline 288&144&$\#$\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item 72, 72, 72\item 54, 72, 72\item 72, 63, 54\item 18, 108, 27
+	\end{enumerate}
+	
+	\qn{43}
+	A wheel of circles has a centre value of 6. Outer values going clockwise: 6, ?, 30, 42, 54. The pattern multiplies the centre by the position number (1, 2, 3, 4, 5). Find the missing value.
+	\begin{enumerate}
+		\item 12\item 15\item 18\item 24
+	\end{enumerate}
+	
+	\qn{44}
+	Apples are stacked in a square pyramid. Layer 1: 1 apple; Layer 2: 4; Layer 3: 9; Layer 4: 16; Layer 5: 25. How many apples are in the pyramid in total?
+	\begin{enumerate}
+		\item 50\item 55\item 60\item 65
+	\end{enumerate}
+	
+	\qn{45}
+	On holidays, Priya reads for 1\,h\,30\,min in the morning and 2\,h\,15\,min in the afternoon. She exercises for 45 minutes. She sleeps for 9 hours. What fraction of her non-sleeping day is spent reading?
+	\begin{enumerate}
+		\item $\dfrac{1}{4}$\item $\dfrac{3}{8}$\item $\dfrac{1}{3}$\item $\dfrac{5}{12}$
+	\end{enumerate}
+	
+	\ariseendsec{NUMERICAL REASONING SECTION}
+	
+	% ============================================================
+	%  SECTION 3: READING COMPREHENSION
+	% ============================================================
+	\fancyhead[R]{\small\textit{Section 3: Reading Comprehension}}
+	\sectionbanner{SECTION 3: READING COMPREHENSION}
+	\sectioninfo{30 minutes}{36 questions}{NOT permitted}
+	
+	\textbf{Instructions:} Read each passage carefully before answering. Choose the best answer from A, B, C or D.
+	
+	\vspace{0.2cm}
+	
+	\noindent\textbf{Read the following passage to answer Questions 1--7.}
+	
+	\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+		\small
+		Mira had been delivering mail to Fernlea Street for eleven years. She knew which house left water for her bicycle in summer, which family signed for packages without complaint, and which letterbox jammed if you pushed too hard. She knew the rhythms of the street the way a musician knows a piece of music by heart --- not the notes themselves, but the feeling beneath them.
+		
+		The letter she was holding now was different. It was handwritten --- rare enough to slow her pace --- addressed in the careful, deliberate cursive of someone who had learned to write when handwriting still mattered. The return address was a town in central Victoria she had never heard of. The recipient's name was Mr Thomas Bridger, who had lived at Number~14 for as long as Mira had worked the route.
+		
+		She had no reason to look at letters closely. She had every reason not to. But something about the handwriting --- its particular care --- made her pause at the gate.
+		
+		Mr Bridger was in the garden. He was ninety-one years old, worked the beds every morning for exactly forty minutes, and had never once failed to greet Mira by name. Today he did not look up.
+		
+		She placed the letter in the box. She rode on.
+		
+		Three days later, she noticed the garden was unattended. A week after that, a moving van came and went. Someone else's name appeared on the mailbox by the following Monday.
+		
+		Mira kept delivering. She never learned what was in the letter. But for months afterward, whenever she reached Number~14, she rode a little slower than she needed to.
+		
+		\hfill\small\textit{The Letter Carrier} --- original ARise composition
+	\end{tcolorbox}
+	
+	\qn{1}
+	How does Mira know Mr Bridger's routine?
+	\begin{enumerate}
+		\item She asked him directly about his habits.
+		\item She has observed him over many years of delivering mail on the same route.
+		\item She read about him in the local newspaper.
+		\item A neighbour told her about Mr Bridger's garden habits.
+	\end{enumerate}
+	
+	\qn{2}
+	The phrase ``the feeling beneath'' the notes suggests that Mira:
+	\begin{enumerate}
+		\item Can hear music playing in the houses on her route.
+		\item Knows the street so well she understands its deeper rhythms and character.
+		\item Is a trained musician herself.
+		\item Finds her work boring and repetitive.
+	\end{enumerate}
+	
+	\qn{3}
+	The handwritten letter is described as unusual mainly because:
+	\begin{enumerate}
+		\item Handwritten letters no longer exist.
+		\item Letters from central Victoria are unusual.
+		\item Handwritten letters are now rare and draw attention.
+		\item Mr Bridger never receives letters.
+	\end{enumerate}
+	
+	\qn{4}
+	Why does Mira pause at the gate?
+	\begin{enumerate}
+		\item She wants to talk to Mr Bridger about the garden.
+		\item Something about the carefully handwritten letter makes her feel uneasy.
+		\item She has forgotten which letterbox belongs to Number 14.
+		\item She is tired from cycling.
+	\end{enumerate}
+	
+	\qn{5}
+	The detail that Mr Bridger ``did not look up'' is significant because:
+	\begin{enumerate}
+		\item He had gone deaf and could not hear Mira.
+		\item He always waves to Mira, so his not doing so suggests something is wrong.
+		\item He was concentrating too hard on gardening.
+		\item Mira arrived earlier than usual that day.
+	\end{enumerate}
+	
+	\qn{6}
+	The sequence of events after the letter arrives suggests:
+	\begin{enumerate}
+		\item Mr Bridger went on holiday.
+		\item Something significant happened to Mr Bridger after receiving the letter.
+		\item The post office made an error.
+		\item Mr Bridger was planning to move anyway.
+	\end{enumerate}
+	
+	\qn{7}
+	The final sentence --- ``she rode a little slower than she needed to'' --- most powerfully suggests:
+	\begin{enumerate}
+		\item Mira's bicycle has a mechanical problem.
+		\item Mira's pace is affected by her unresolved curiosity and quiet sadness.
+		\item Mira is tired at the end of her route.
+		\item Mira hopes to meet the new resident at Number~14.
+	\end{enumerate}
+	
+	\vspace{0.3cm}
+	\noindent\textbf{Read the following poem to answer Questions 8--12.}
+	
+	\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+		\setlength{\parskip}{0pt}
+		\textit{Well, son, I'll tell you:\\
+			Life for me ain't been no crystal stair.\\
+			It's had tacks in it,\\
+			And splinters,\\
+			And boards torn up,\hfill 5\\
+			And places with no carpet on the floor---\\
+			Bare.\\
+			But all the time\\
+			I'se been a-climbin' on,\\
+			And reachin' landin's,\hfill 10\\
+			And turnin' corners,\\
+			And sometimes goin' in the dark\\
+			Where there ain't been no light.\\
+			So boy, don't you turn back.\\
+			Don't you set down on the steps\hfill 15\\
+			'Cause you finds it's kinder hard.\\
+			Don't you fall now---\\
+			For I'se still goin', honey,\\
+			I'se still climbin',\\
+			And life for me ain't been no crystal stair.\hfill 20}
+		
+		\hfill\small\textit{Mother to Son} --- Langston Hughes (adapted for educational use)
+	\end{tcolorbox}
+	
+	\qn{8}
+	The central extended metaphor of this poem is:
+	\begin{enumerate}
+		\item A mother climbing a real staircase.
+		\item Life as a difficult, worn staircase compared to an ideally smooth crystal one.
+		\item A son who refuses to work hard.
+		\item The difference between rich and poor families.
+	\end{enumerate}
+	
+	\qn{9}
+	The word ``Bare'' (line 7) placed alone on its own line most powerfully emphasises:
+	\begin{enumerate}
+		\item The floor is made of bare wood.
+		\item The bleakness and absence of comfort in the mother's life.
+		\item The mother is describing a literal staircase.
+		\item The poem needs a shorter line to balance the rhythm.
+	\end{enumerate}
+	
+	\qn{10}
+	The lines \textit{``sometimes goin' in the dark / Where there ain't been no light''} (lines 12--13) suggest:
+	\begin{enumerate}
+		\item The mother walks at night without a torch.
+		\item At times the mother faced complete uncertainty and hopelessness but kept going.
+		\item The staircase in her house has no lights.
+		\item She prefers to walk in the dark.
+	\end{enumerate}
+	
+	\qn{11}
+	Which of the following best describes the mother's tone throughout the poem?
+	\begin{enumerate}
+		\item Bitter and resentful.
+		\item Gentle, resilient and encouraging.
+		\item Angry and despairing.
+		\item Cheerful and carefree.
+	\end{enumerate}
+	
+	\qn{12}
+	The mother's main message to her son is:
+	\begin{enumerate}
+		\item Life will get easier once you are older.
+		\item Keep climbing and never give up, even when the path is difficult.
+		\item Avoid making the same mistakes she made.
+		\item Fix the staircase so it is safe to use.
+	\end{enumerate}
+	
+	\vspace{0.3cm}
+	\noindent\textbf{Questions 13--17: Language, grammar and vocabulary.}
+	
+	\qn{13}
+	Identify the \textbf{simile} in the following extract.\\[0.1cm]
+	\textit{``The courtroom fell silent as the verdict was read. The judge's expression remained like carved stone, revealing nothing. Outside, a crowd had gathered, straining to hear.''} 
+	\begin{enumerate}
+		\item ``The courtroom fell silent.''
+		\item ``The judge's expression remained like carved stone.''
+		\item ``A crowd had gathered.''
+		\item ``Straining to hear.''
+	\end{enumerate}
+	
+	\qn{14}
+	Choose the sentence with \textbf{correct punctuation}.
+	\begin{enumerate}
+		\item ``I'll be there by six'' said Marco. ``Don't start without me.''
+		\item ``I'll be there by six,'' said Marco. ``Don't start without me.''
+		\item ``I'll be there by six,'' said Marco, ``Don't start without me.''
+		\item ``I'll be there by six'' said Marco, ``don't start without me.''
+	\end{enumerate}
+	
+	\qn{15}
+	Which option contains the \textbf{correct spelling} of the underlined words?\\
+	It was a \underline{privelege} and an \underline{honour} to receive the \underline{recomendation}.
+	\begin{enumerate}
+		\item privilege, honour, recommendation
+		\item priviledge, honor, recommendation
+		\item privilege, honour, recomendation
+		\item priviledge, honour, recommendation
+	\end{enumerate}
+	
+	\qn{16}
+	Which sentence is \textbf{grammatically correct}?
+	\begin{enumerate}
+		\item Neither the coach nor the players was satisfied with the performance.
+		\item The committee has reached their decision unanimously.
+		\item Either the principal or her deputies are responsible for the policy.
+		\item Each of the students have submitted their own assignments.
+	\end{enumerate}
+	
+	\qn{17}
+	Sort the following sentences into the most logical paragraph order.\\
+	1.\ The gallery opened to the public in 1968 with a permanent collection of over 12\,000 works.\\
+	2.\ Today it is recognised as one of the most significant cultural institutions in the southern hemisphere.\\
+	3.\ The foundation of the collection was established through a series of private donations in the 1950s.\\
+	4.\ In the decades since, the collection has grown to encompass more than 70\,000 objects.
+	\begin{enumerate}
+		\item 3, 1, 4, 2\item 1, 3, 4, 2\item 3, 1, 2, 4\item 1, 3, 2, 4
+	\end{enumerate}
+	
+	\vspace{0.3cm}
+	\noindent\textbf{Read the following passage to answer Questions 18--24.}
+	
+	\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+		\small
+		While much public attention focuses on threatened land and ocean animals, freshwater ecosystems house the planet's most rapidly declining species. Freshwater fish, amphibians, molluscs and plants have declined on average by 84\% since 1970 --- nearly twice the rate of terrestrial or marine species.
+		
+		The drivers are interconnected and well-documented. Habitat loss is the primary factor: wetlands have been drained for agriculture, rivers diverted for irrigation, and floodplains converted to farmland. Freshwater species are particularly vulnerable because they cannot migrate across land to find new habitats when their own are destroyed.
+		
+		Pollution compounds the problem. Agricultural runoff introduces excess nitrogen and phosphorus into waterways, causing algal blooms that consume oxygen and suffocate other species. Microplastics and pharmaceutical residues have also been detected in freshwater systems globally, though their long-term effects remain under investigation.
+		
+		Climate change threatens to destabilise the seasonal flow patterns that freshwater species have evolved over thousands of years. Rivers that once ran reliably are now erratic; some waterways that once flowed year-round have begun drying seasonally in regions never previously affected by drought.
+		
+		The good news --- if qualified --- is that freshwater ecosystems are highly responsive to intervention. Rivers that have been allowed to return to natural flow patterns recover surprisingly quickly. The challenge is not scientific but political and economic: convincing governments and industries to prioritise ecological restoration over short-term agricultural and development interests.
+		
+		\hfill\small\textit{The Silent Extinction} --- adapted, ARise Tutoring 2025
+	\end{tcolorbox}
+	
+	\qn{18}
+	By how much have freshwater species declined on average since 1970?
+	\begin{enumerate}
+		\item 42\%\item 64\%\item 84\%\item 96\%
+	\end{enumerate}
+	
+	\qn{19}
+	Why are freshwater species described as ``particularly vulnerable''?
+	\begin{enumerate}
+		\item They live in smaller habitats than land animals.
+		\item Unlike land animals, they cannot migrate across land to find new habitats.
+		\item They are smaller and therefore easier for predators to catch.
+		\item Freshwater is easier to pollute than saltwater.
+	\end{enumerate}
+	
+	\qn{20}
+	The word \textbf{``erratic''} in paragraph 4 most likely means:
+	\begin{enumerate}
+		\item faster than before\item colder than before\item unpredictable and inconsistent\item permanently dry
+	\end{enumerate}
+	
+	\qn{21}
+	According to the passage, algal blooms are caused by:
+	\begin{enumerate}
+		\item Rising water temperatures from climate change.
+		\item Excess nitrogen and phosphorus from agricultural runoff.
+		\item Microplastics entering the waterways.
+		\item Rivers that have dried seasonally.
+	\end{enumerate}
+	
+	\qn{22}
+	The passage states that the challenge of restoring freshwater ecosystems is primarily:
+	\begin{enumerate}
+		\item Scientific --- we do not yet know how to restore rivers.
+		\item Financial --- restoration programs are too expensive.
+		\item Political and economic --- governments and industries resist prioritising ecology.
+		\item Geographical --- freshwater species are too spread out to help.
+	\end{enumerate}
+	
+	\qn{23}
+	Which of the following is \textbf{not} listed as a driver of freshwater species decline?
+	\begin{enumerate}
+		\item Habitat loss\item Pollution\item Overfishing\item Climate change
+	\end{enumerate}
+	
+	\qn{24}
+	The overall purpose of this passage is best described as:
+	\begin{enumerate}
+		\item To argue that freshwater protection is more important than ocean protection.
+		\item To inform readers about the causes and potential solutions to freshwater species decline.
+		\item To persuade governments to immediately ban agriculture near rivers.
+		\item To describe specific freshwater species at risk of extinction.
+	\end{enumerate}
+	
+	\vspace{0.3cm}
+	\noindent\textbf{Read the following two passages to answer Questions 25--29.}
+	
+	\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+		\small
+		\textbf{Passage I --- by Ana Robles}
+		
+		My grandfather built his house from whatever was available: repurposed timber, corrugated iron, salvaged bricks. It was not a beautiful house by any conventional measure. It was a useful one. He taught me that quality is not always about what something looks like, but about how well it does what it was built for. I try to carry that lesson into everything I make.
+		
+		\textbf{Passage II --- by Owen Larkin}
+		
+		I spent three years designing a chair that nobody wanted to sit in. The proportions were perfect; the material exceptional --- but something was wrong. Eventually I understood: I had been designing for photographs, not for people. The best design is invisible. You do not notice it because it disappears into use. The moment you become aware of a chair's discomfort, the design has failed.
+	\end{tcolorbox}
+	
+	\qn{25}
+	Ana's central belief about quality is that it is determined by:
+	\begin{enumerate}
+		\item How expensive the materials used are.
+		\item How well something performs its intended purpose.
+		\item How visually appealing something looks.
+		\item How long something lasts.
+	\end{enumerate}
+	
+	\qn{26}
+	Owen's phrase ``designing for photographs'' suggests he was:
+	\begin{enumerate}
+		\item Creating chairs specifically for advertising shoots.
+		\item Prioritising visual appearance over practical function.
+		\item Copying designs from design magazines.
+		\item Trying to win a design award.
+	\end{enumerate}
+	
+	\qn{27}
+	The phrase ``the best design is invisible'' means:
+	\begin{enumerate}
+		\item Good design uses transparent materials.
+		\item Good design is so functional that you forget you are using it.
+		\item Designers should avoid flashy colours and patterns.
+		\item Design should be minimalist and simple.
+	\end{enumerate}
+	
+	\qn{28}
+	Both passages share the view that:
+	\begin{enumerate}
+		\item Good materials are the most important factor in design.
+		\item Appearance alone does not make something well-designed.
+		\item Design should be taught in schools.
+		\item Architects are better designers than furniture makers.
+	\end{enumerate}
+	
+	\qn{29}
+	Unlike Ana, Owen describes his understanding of good design as something:
+	\begin{enumerate}
+		\item Learned from a family member.
+		\item Acquired through a formal university education.
+		\item Arrived at through personal failure and reflection.
+		\item Discovered by watching others work.
+	\end{enumerate}
+	
+	\vspace{0.3cm}
+	\noindent\textbf{Questions 30--36: Language, grammar and vocabulary.}
+	
+	\qn{30}
+	What does the idiom \textbf{``to burn your bridges''} mean?
+	\begin{enumerate}
+		\item To destroy physical infrastructure deliberately.
+		\item To take an unnecessary risk.
+		\item To act in a way that makes it impossible to return to a previous situation.
+		\item To be overly ambitious in setting goals.
+	\end{enumerate}
+	
+	\qn{31}
+	Choose the sentence that uses the \textbf{apostrophe correctly}.
+	\begin{enumerate}
+		\item The students' assignments were returned on Tuesday.
+		\item The students assignment's were returned on Tuesday.
+		\item The students' assignment's were returned on Tuesday.
+		\item The student's assignments' were returned on Tuesday.
+	\end{enumerate}
+	
+	\qn{32}
+	Which word is most similar in meaning to \textbf{TENACIOUS}?
+	\begin{enumerate}
+		\item fragile\item careless\item persistent\item hostile
+	\end{enumerate}
+	
+	\qn{33}
+	Which word is most nearly \textbf{opposite} in meaning to \textbf{RETICENT}?
+	\begin{enumerate}
+		\item quiet\item shy\item reluctant\item forthcoming
+	\end{enumerate}
+	
+	\qn{34}
+	Choose the best word to complete the sentence:\\
+	\textit{``The surgeon's technique was so \_\_\_\_\_ that she completed the procedure in record time without a single error.''}
+	\begin{enumerate}
+		\item careless\item hurried\item methodical\item unusual
+	\end{enumerate}
+	
+	\qn{35}
+	Which sentence has \textbf{correct subject-verb agreement}?
+	\begin{enumerate}
+		\item The number of applications have risen sharply this year.
+		\item A number of scientists was invited to speak at the forum.
+		\item Both the director and the producer are attending the premiere.
+		\item Each of the runners have their own personal trainer.
+	\end{enumerate}
+	
+	\qn{36}
+	Which sentence uses the \textbf{semicolon incorrectly}?
+	\begin{enumerate}
+		\item The research was thorough; however, the conclusion was unclear.
+		\item The expedition was successful; the team returned with new specimens.
+		\item She prepared carefully; studying; practising; and reviewing her notes.
+		\item He was exhausted; nevertheless, he completed the marathon.
+	\end{enumerate}
+	
+	\ariseendsec{READING COMPREHENSION SECTION}
+	
+	% ============================================================
+	%  SECTION 4: VERBAL REASONING
+	% ============================================================
+	\fancyhead[R]{\small\textit{Section 4: Verbal Reasoning}}
+	\sectionbanner{SECTION 4: VERBAL REASONING}
+	\sectioninfo{30 minutes}{60 questions}{NOT permitted}
+	
+	\textbf{Instructions:} Answer all 60 questions. Choose the best answer from A, B, C or D.
+	
+	\vspace{0.2cm}
+	
+	\qn{1}
+	Most similar in meaning to \textbf{ELOQUENT}?
+	\begin{enumerate}
+		\item silent\item articulate\item confused\item forceful
+	\end{enumerate}
+	
+	\qn{2}
+	Word picture puzzle:\\[0.1cm]
+	\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.30\textwidth]
+		\centering\large\textbf{TOO}\\\textbf{LITTLE}\\\textbf{TOO}\\\textbf{LATE}
+	\end{tcolorbox}
+	Which phrase does this puzzle represent?
+	\begin{enumerate}
+		\item better late than never\item too little, too late\item double the trouble\item twice as late
+	\end{enumerate}
+	
+	\qn{3}
+	\textbf{PERSIST} is to \textbf{ENDURE} as \textbf{WAVER} is to:
+	\begin{enumerate}
+		\item strengthen\item decide\item vacillate\item commit
+	\end{enumerate}
+	
+	\qn{4}
+	\begin{tabular}{|c|c|c|}
+		\hline curator & steward & warden\\\hline
+	\end{tabular}\\[0.1cm]
+	Which word best fits as a fourth?
+	\begin{enumerate}
+		\item trespasser\item caretaker\item visitor\item inspector
+	\end{enumerate}
+	
+	\qn{5}
+	Which word would come \textbf{third} in a dictionary?\\
+	\textit{incline, include, incognito, incessant, incite}
+	\begin{enumerate}
+		\item incessant\item incite\item incline\item include
+	\end{enumerate}
+	
+	\qn{6}
+	Which option, when rearranged, does \textbf{not} make a musical instrument?\\
+	\textit{EFLUT,\ LIOVNI,\ RABME,\ IAPNO,\ UTERG}
+	\begin{enumerate}
+		\item EFLUT\item LIOVNI\item RABME\item IAPNO
+	\end{enumerate}
+	
+	\qn{7}
+	Sarah is ranking hiking trails by difficulty:\\
+	Summit Track is harder than Ridge Walk.\\
+	Forest Loop is harder than Summit Track.\\
+	Valley Path is harder than Ridge Walk but easier than Summit Track.\\
+	Which trail is the \textbf{easiest}?
+	\begin{enumerate}
+		\item Summit Track\item Ridge Walk\item Forest Loop\item Valley Path
+	\end{enumerate}
+	
+	\qn{8}
+	What is the meaning of \textbf{LAMINATE} in this sentence?\\
+	\textit{``She carefully peeled the laminate off the cover of the old workbook.''}
+	\begin{enumerate}
+		\item border\item illustration\item covering\item label
+	\end{enumerate}
+	
+	\qn{9}
+	Most similar in meaning to \textbf{ALLEVIATE}?
+	\begin{enumerate}
+		\item aggravate\item mitigate\item promote\item diminish
+	\end{enumerate}
+	
+	\qn{10}
+	Language code: \textit{Cli} = to; \textit{Pru} = on; \textit{Dlee} = and.\\
+	``Dogs look up to and on cats'' $=$ \textit{Mau foomlap Cli Dlee Pru ollum.}\\
+	Translate: \textbf{``Cats look on dogs.''}
+	\begin{enumerate}
+		\item Ollum foomlap Pru mau.\item Cli mau foomlap Pru ollum.\item Mau foomlap Cli ollum.\item Ollum Pru foomlap mau.
+	\end{enumerate}
+	
+	\qn{11}
+	Which two words in the list have the same meaning?\\
+	1.\,respite\quad 2.\,lament\quad 3.\,reprieve\quad 4.\,acclaim\quad 5.\,censure
+	\begin{enumerate}
+		\item 1 and 3\item 2 and 5\item 3 and 4\item 1 and 5
+	\end{enumerate}
+	
+	\qn{12}
+	Dr Reeve, a local vet, notices a puppy is losing weight instead of gaining it. What should she do \textbf{first}?
+	\begin{enumerate}
+		\item Charge the owner for specialist tests immediately.
+		\item Contact the owner and ask about the puppy's eating and activity habits.
+		\item Research puppy conditions online before doing anything.
+		\item Do nothing --- puppies vary naturally in weight.
+	\end{enumerate}
+	
+	\qn{13}
+	All the words in the box share a common property.\\[0.1cm]
+	\begin{tabular}{|c|c|c|c|}
+		\hline beg & entreat & implore & supplicate\\\hline
+	\end{tabular}\\[0.1cm]
+	Which word could also be in the box?
+	\begin{enumerate}
+		\item command\item demand\item plead\item instruct
+	\end{enumerate}
+	
+	\qn{14}
+	All \textbf{klurbs} are \textbf{wampas}. Some \textbf{wampas} are \textbf{sniggles}. No \textbf{sniggles} are \textbf{torfins}.\\
+	Which must be true?
+	\begin{enumerate}
+		\item All wampas are klurbs.\item Some klurbs may be sniggles.\item All torfins are klurbs.\item No wampas are sniggles.
+	\end{enumerate}
+	
+	\qn{15}
+	\begin{tabular}{|c|c|c|c|}
+		\hline 1\,mile & 2\,stone & 3\,sun & 4\,over\\\hline 5\,fire & 6\,back & 7\,under & 8\,light\\\hline
+	\end{tabular}\\[0.1cm]
+	Which pair does \textbf{not} make a compound word?
+	\begin{enumerate}
+		\item 1 and 8\item 3 and 8\item 4 and 7\item 7 and 1
+	\end{enumerate}
+	
+	\qn{16}
+	Which sentence, when unjumbled, makes the \textbf{least} sense?\\
+	A:\,whales/the/ancient/swim/ocean\quad B:\,whales/songs/sing/underwater\\
+	C:\,through/desert/fly/whales/the\quad D:\,thousands/migrate/whales/kilometres\\
+	E:\,whales/the/air/surface/for
+	\begin{enumerate}
+		\item A\item B\item C\item D
+	\end{enumerate}
+	
+	\qn{17}
+	Which idiom means to \textbf{reveal a secret accidentally}?
+	\begin{enumerate}
+		\item Bark up the wrong tree.\item Let the cat out of the bag.\item Jump the gun.\item Bite the bullet.
+	\end{enumerate}
+	
+	\qn{18}
+	If one letter is removed from \textbf{ESTRANGE} and the remaining letters rearranged, which word is a synonym for \textbf{GREAT}?
+	\begin{enumerate}
+		\item negates\item eastern\item strange\item largest
+	\end{enumerate}
+	
+	\qn{19}
+	Which one letter replaces every $*$ in the sentence?\\
+	\textit{``That d*g was f*ll*wing me ar*und all day.''}
+	\begin{enumerate}
+		\item a\item e\item i\item o
+	\end{enumerate}
+	
+	\qn{20}
+	Which \textbf{two} words --- one from each group --- have the same meaning?\\
+	Group 1: placate, agitate, extol\quad Group 2: appease, irritate, praise
+	\begin{enumerate}
+		\item placate and appease\item agitate and irritate\item extol and praise\item Both A and C
+	\end{enumerate}
+	
+	\qn{21}
+	Choose the word \textbf{opposite} in meaning to \textbf{IMPEDE}.
+	\begin{enumerate}
+		\item hinder\item obstruct\item facilitate\item restrict
+	\end{enumerate}
+	
+	\qn{22}
+	Which \textbf{two} statements together prove that Oscar earns \textbf{more} than Nina?\\
+	1.\ Oscar earns more than Patrick.\quad 2.\ Nina earns less than Quinn.\\
+	3.\ Patrick earns more than Nina.\quad 4.\ Quinn earns less than Patrick.
+	\begin{enumerate}
+		\item 1 and 3\item 2 and 4\item 3 and 4\item 1 and 4
+	\end{enumerate}
+	
+	\qn{23}
+	\textbf{CONDUIT} is to \textbf{WATER} as \textbf{WIRE} is to:
+	\begin{enumerate}
+		\item behaviour\item liquid\item electricity\item television
+	\end{enumerate}
+	
+	\qn{24}
+	Five food critics share common habits.\\
+	Billy always carries a notebook.\quad Thomas carries scarves but not a turtle neck.\\
+	Sarah wears sunglasses.\quad Rodger and Hamish have similar tastes.\\
+	Hamish will not wear a turtle neck.\\
+	Who wears a turtle neck but not a bowler hat?
+	\begin{enumerate}
+		\item Billy\item Thomas\item Sarah\item Rodger
+	\end{enumerate}
+	
+	\qn{25}
+	Symbols represent words:\\
+	$\circledcirc\;\vartriangle\;\varheartsuit$ = ``Monkeys like bananas.''\\
+	$\varbox\;\circledcirc\;\circledast$ = ``Children watch monkeys.''\\
+	$\varheartsuit\;\vartriangle\;\varbox$ = ``Bananas feed children.''\\
+	Which symbol represents \textbf{watch}?
+	\begin{enumerate}
+		\item $\circledcirc$\item $\vartriangle$\item $\varheartsuit$\item $\circledast$
+	\end{enumerate}
+	
+	\qn{26}
+	Cryptic clue: \textit{``Weaving machinery appears ominously close.''}
+	\begin{enumerate}
+		\item heddles\item yarns\item looms\item shuttles
+	\end{enumerate}
+	
+	\qn{27}
+	A \textbf{CHOICE} cannot exist without:
+	\begin{enumerate}
+		\item data\item authority\item options\item intuition
+	\end{enumerate}
+	
+	\qn{28}
+	Which word is \textbf{not} similar in meaning to \textbf{CAJOLE}?
+	\begin{enumerate}
+		\item criticise\item persuade\item flatter\item coax
+	\end{enumerate}
+	
+	\qn{29}
+	\textbf{STRADDLE} is to \textbf{SITTING} as \textbf{BOUNDING} is to:
+	\begin{enumerate}
+		\item serving\item running\item agreeing\item directing
+	\end{enumerate}
+	
+	\qn{30}
+	Which combination of letters completes all three words?\\
+	\noindent tri\underline{\quad\;\;}h\quad\quad \underline{\quad\;\;}ire\quad\quad j\underline{\quad\;\;}er
+	\begin{enumerate}
+		\item ent\item ump\item est\item exp
+	\end{enumerate}
+	
+	\qn{31}
+	Most similar in meaning to \textbf{USURPER}?
+	\begin{enumerate}
+		\item advocate\item follower\item supplanter\item dissident
+	\end{enumerate}
+	
+	\qn{32}
+	If the code for RABBITS is ABBSTIR, then the code for KITTENS is:
+	\begin{enumerate}
+		\item ITTKENSS\item ITTKNSE\item ITTKSNE\item ITTKNES
+	\end{enumerate}
+	
+	\qn{33}
+	All words in the box are alike. Which could \textbf{not} be in the box?\\[0.1cm]
+	\begin{tabular}{|c|c|c|c|}
+		\hline sharp & keen & acute & biting\\\hline
+	\end{tabular}
+	\begin{enumerate}
+		\item penetrating\item trenchant\item dull\item cutting
+	\end{enumerate}
+	
+	\qn{34}
+	Which \textbf{two} sentences together prove that Mrs McGregor-Smythe's family once owned the Bravoran jewels?\\
+	1.\ Elanora owned a diamond ring.\quad 2.\ The Bravoran collection once belonged to the Grevesian family.\\
+	3.\ Mrs McGregor-Smythe's friend Elanora had expensive tastes.\\
+	4.\ Elanora's father sold the Bravoran jewels when in financial difficulty.\\
+	5.\ Mr McGregor-Smythe bought the collection from the Grevesian family.
+	\begin{enumerate}
+		\item 1 and 4\item 2 and 4\item 2 and 5\item 1 and 3
+	\end{enumerate}
+	
+	\qn{35}
+	Passage: \textit{``Commander Rodney had been our friend for years. He was Mother and Daddy's age. And he'd died of a heart attack after saving a reckless young sailor who'd ignored storm warnings.''}\\
+	\textbf{Statement:} The protagonist believes the rescued sailor bears some responsibility for Commander Rodney's death.
+	\begin{enumerate}
+		\item Correct.\item A likely fact.\item An unlikely fact.\item Incorrect.
+	\end{enumerate}
+	
+	\qn{36}
+	If All NOGFLIES are MIDIES and HUMMOLS. Some MIDIES are BIDDLES. No BIDDLES are NOGFLIES.\\
+	Which is unquestionably \textbf{incorrect}?
+	\begin{enumerate}
+		\item No HUMMOLS are MIDIES.\item Some MIDIES are BIDDLES.\item Some HUMMOLS are MIDIES.\item No NOGFLIES are BIDDLES.
+	\end{enumerate}
+	
+	\qn{37}
+	Alien language:\\
+	\textit{Fela yanimmo Lewp.} = ``His son hooked the fish.''\\
+	\textit{Fela jabdi Dalto.} = ``His son netted the fish.''\\
+	\textit{Fela jumnov Dalto cx Lewp.}\\
+	What might sentence 3 most likely mean?
+	\begin{enumerate}
+		\item His son caught the biggest fish.\item Dalto and Lewp both caught fish together.\item Lewp fished better than Dalto.\item Dalto ate Lewp's fish.
+	\end{enumerate}
+	
+	\qn{38}
+	Most similar in meaning to \textbf{VACILLATE}?
+	\begin{enumerate}
+		\item accelerate\item waver\item confront\item simplify
+	\end{enumerate}
+	
+	\qn{39}
+	Word picture puzzle:\\[0.1cm]
+	\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.45\textwidth]
+		\centering\textbf{pri}\quad\textbf{|}\quad\textbf{UCEBDMR}
+	\end{tcolorbox}
+	Which word appears in \textbf{both} phrases?
+	\begin{enumerate}
+		\item split\item half\item cut\item middle
+	\end{enumerate}
+	
+	\qn{40}
+	Most similar in meaning to \textbf{SUSCEPTIBLE}?
+	\begin{enumerate}
+		\item anxious\item likely\item inevitable\item vulnerable
+	\end{enumerate}
+	
+	\qn{41}
+	\textbf{ACCORD} is to \textbf{HARMONY} as \textbf{POLEMIC} is to:
+	\begin{enumerate}
+		\item controversy\item agreement\item disease\item polyglot
+	\end{enumerate}
+	
+	\qn{42}
+	Opposite in meaning to \textbf{ERRONEOUS}?
+	\begin{enumerate}
+		\item accentuated\item deliberate\item accurate\item false
+	\end{enumerate}
+	
+	\qn{43}
+	Which \textbf{two} do \textbf{not} belong?\\
+	1.\,lacrosse\quad 2.\,netball\quad 3.\,badminton\quad 4.\,hockey\quad 5.\,cricket\quad 6.\,football
+	\begin{enumerate}
+		\item 1 and 6\item 1 and 4\item 3 and 6\item 2 and 5
+	\end{enumerate}
+	
+	\qn{44}
+	Unjumble \textbf{ULJBITANOI}. Which group does it belong to?
+	\begin{enumerate}
+		\item emotion\item planet\item forest\item sport
+	\end{enumerate}
+	
+	\qn{45}
+	Every fourth letter of the alphabet (D, H, L, P, T, X) is written in capitals; all others in lower case.\\
+	How would you write \textbf{COMBINED}?
+	\begin{enumerate}
+		\item coMbineD\item CombIned\item coMbIneD\item ComBined
+	\end{enumerate}
+	
+	\qn{46}
+	\textbf{DISSATISFIED} is to \textbf{PLEASED} as \textbf{CURIOUS} is to:
+	\begin{enumerate}
+		\item tolerate\item enquire\item indifferent\item excited
+	\end{enumerate}
+	
+	\qn{47}
+	Make the best sentence from these words.\\
+	What is the first letter of the \textbf{last} word?\\
+	\textit{hotter/events/bushfire/of/months/during/the/more/year/frequent/are}
+	\begin{enumerate}
+		\item Y\item M\item H\item E
+	\end{enumerate}
+	
+	\qn{48}
+	Most similar in meaning to \textbf{GREGARIOUS}?
+	\begin{enumerate}
+		\item solitary\item sociable\item aggressive\item cautious
+	\end{enumerate}
+	
+	\qn{49}
+	Word picture puzzle:\\[0.1cm]
+	\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.30\textwidth]
+		\centering\large\textbf{I}\\\textbf{STAND}
+	\end{tcolorbox}
+	\begin{enumerate}
+		\item I understand\item understandable\item I stand alone\item misunderstand
+	\end{enumerate}
+	
+	\qn{50}
+	Most similar to \textbf{APPREHENSIVE}?
+	\begin{enumerate}
+		\item relieved\item confident\item anxious\item decisive
+	\end{enumerate}
+	
+	\qn{51}
+	\textbf{ASCEND} is to \textbf{RISE} as \textbf{PLUMMET} is to:
+	\begin{enumerate}
+		\item hover\item fall\item climb\item float
+	\end{enumerate}
+	
+	\qn{52}
+	\begin{tabular}{|c|c|c|}
+		\hline architect & surveyor & engineer\\\hline
+	\end{tabular}\\[0.1cm]
+	Which word fits best as a fourth?
+	\begin{enumerate}
+		\item painter\item planner\item driver\item farmer
+	\end{enumerate}
+	
+	\qn{53}
+	Which two statements prove Nina earns more than Sam?\\
+	1.\ Nina earns more than Tom.\quad 2.\ Sam earns less than Uma.\\
+	3.\ Tom earns more than Sam.\quad 4.\ Uma earns less than Tom.
+	\begin{enumerate}
+		\item 1 and 3\item 2 and 4\item 3 and 4\item 1 and 4
+	\end{enumerate}
+	
+	\qn{54}
+	\textbf{RESERVOIR} is to \textbf{WATER} as \textbf{LIBRARY} is to:
+	\begin{enumerate}
+		\item knowledge\item reading\item books\item building
+	\end{enumerate}
+	
+	\qn{55}
+	Not similar in meaning to \textbf{CANDID}?
+	\begin{enumerate}
+		\item frank\item honest\item evasive\item sincere
+	\end{enumerate}
+	
+	\qn{56}
+	Which unjumbled sentence makes the \textbf{most} sense?\\
+	A:\,galaxies/billions/universe/the/contains/of\\
+	B:\,rivers/fish/the/run/into/backwards\\
+	C:\,leaves/the/ground/snow/the/gently/covered\\
+	D:\,purple/planets/seven/upside-down/dance\\
+	E:\,ancient/the/winds/carried/dust/desert/across
+	\begin{enumerate}
+		\item A\item B\item C\item E
+	\end{enumerate}
+	
+	\qn{57}
+	Odd one out:
+	\begin{enumerate}
+		\item thermometer\item microphone\item magnifying glass\item microscope
+	\end{enumerate}
+	
+	\qn{58}
+	\textbf{CHAOS} is to \textbf{ORDER} as \textbf{IGNORANCE} is to:
+	\begin{enumerate}
+		\item education\item knowledge\item confusion\item learning
+	\end{enumerate}
+	
+	\qn{59}
+	\textbf{INDULGENT} is to \_\_\_\_ as \textbf{AUSTERE} is to \_\_\_\_.
+	\begin{enumerate}
+		\item lenient --- strict\item kind --- cruel\item rich --- poor\item warm --- cold
+	\end{enumerate}
+	
+	\qn{60}
+	Make the best sentence from:\\
+	\textit{innovation/drives/technology/sustainable/global/modern}\\
+	What is the first letter of the \textbf{last} word in the best sentence?
+	\begin{enumerate}
+		\item I\item D\item T\item M
+	\end{enumerate}
+	
+	\ariseendsec{VERBAL REASONING SECTION}
+	
+	% ============================================================
+	%  SECTION 5: PERSUASIVE WRITING
+	% ============================================================
+	\fancyhead[R]{\small\textit{Section 5: Persuasive Writing}}
+	\sectionbanner{SECTION 5: PERSUASIVE WRITING}
+	\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+	
+	\begin{tcolorbox}[colback=white,colframe=ariseblack,arc=2mm,boxrule=1pt]
+		\textbf{\large BACKGROUND INFORMATION}\\[0.2cm]
+		\small
+		Australia currently uses more than 3.4 million tonnes of single-use plastics each year, with much of it ending up in landfill, waterways, or the ocean. Several states have already banned certain single-use plastic items, such as bags, straws and cutlery, citing environmental harm.
+		
+		Supporters of a national ban argue that single-use plastics cause irreversible environmental damage --- particularly to marine ecosystems --- and that reusable alternatives already exist. They point to successful bans in countries such as France, Canada and Kenya, which have dramatically reduced plastic waste without significant economic harm.
+		
+		Opponents argue that a national ban would disproportionately affect low-income households who rely on affordable single-use items, create significant costs for small businesses, and that without improved recycling infrastructure, banning items simply shifts rather than solves the problem.
+	\end{tcolorbox}
+	
+	\vspace{0.3cm}
+	\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+		\centering\textbf{\large WRITING TASK}\\[0.2cm]
+		\large\textit{``Australia should ban all single-use plastics immediately.''}\\[0.2cm]
+		\normalsize Write a persuasive piece \textbf{either for or against} this statement.\\
+		Use the background information and your own ideas to support your argument.
+	\end{tcolorbox}
+	
+	\vspace{0.3cm}
+	\textbf{When writing your response:}
+	\begin{itemize}[itemsep=1pt]
+		\item State your position clearly in your opening paragraph
+		\item Support your argument with at least \textbf{two distinct reasons}
+		\item Acknowledge and counter at least one opposing viewpoint
+		\item Use persuasive techniques (rhetorical questions, statistics, expert references)
+		\item Write a strong concluding statement
+		\item Aim for \textbf{200--280 words}
+	\end{itemize}
+	
+	\planbox
+	\textbf{Your Response:}\\[0.15cm]
+	\writinglines[16]
+	
+	\ariseendsec{PERSUASIVE WRITING SECTION}
+	
+	% ============================================================
+	%  SECTION 6: CREATIVE WRITING
+	% ============================================================
+	\fancyhead[R]{\small\textit{Section 6: Creative Writing}}
+	\sectionbanner{SECTION 6: CREATIVE WRITING}
+	\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+	
+	\vspace{0.3cm}
+	\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+		\centering\textbf{\large WRITING TASK}\\[0.25cm]
+		\large\textit{Write a short story or narrative inspired by the following prompt:}\\[0.2cm]
+		\normalsize\textbf{A letter arrives at your door addressed to someone who moved away years ago. You open it.}\\[0.2cm]
+		You may write about the person who received the letter, the person who sent it, or anyone connected to this situation.
+	\end{tcolorbox}
+	
+	\vspace{0.3cm}
+	\textbf{When writing your response:}
+	\begin{itemize}[itemsep=1pt]
+		\item Your writing should be lively and engaging from the first sentence
+		\item Use descriptive language, varied sentence structure and original ideas
+		\item Punctuation, content, creativity, structure, grammar, spelling and relevance are all assessed
+		\item Aim for \textbf{200--280 words}
+	\end{itemize}
+	
+	\planbox
+	\textbf{Your Response:}\\[0.15cm]
+	\writinglines[16]
+	
+	\begin{center}
+		\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=0.88\textwidth,arc=2mm,boxrule=1.5pt]
+			\color{white}\centering\large\textbf{END OF EXAM SET 2}\\[0.15cm]
+			\normalsize\textit{You have completed all six sections. Please review your work.}\\[0.1cm]
+			\small\textit{ARise Tutoring Practice Exam Package\ \ |\ \ \textcopyright\ ARise 2025}
+		\end{tcolorbox}
+	\end{center}
+	
+\end{document}

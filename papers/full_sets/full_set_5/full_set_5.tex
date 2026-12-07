@@ -1,0 +1,2421 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{array,colortbl,booktabs,tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multicol}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usetikzlibrary{calc,arrows.meta,angles,quotes,intersections}
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{label=\textbf{\Alph*.}, leftmargin=1.5cm, itemsep=2pt}
+\newcommand{\sectionbanner}[1]{\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=\textwidth,arc=0mm,boxrule=0pt,top=5pt,bottom=5pt]\color{white}\Large\textbf{#1}\end{tcolorbox}}
+\newcommand{\sectioninfo}[3]{\begin{tcolorbox}[colback=lightgray,colframe=medgray,width=\textwidth,boxrule=0.5pt,top=3pt,bottom=3pt]\textbf{Time:} #1\quad|\quad\textbf{Questions:} #2\quad|\quad\textbf{Calculators:} #3\end{tcolorbox}\vspace{0.25cm}}
+\newcommand{\hqn}[1]{\needspace{20\baselineskip}\vspace{0.8em}\noindent\textbf{\textit{Question #1}}\par\vspace{0.25em}}
+\newcommand{\qn}[1]{\needspace{12\baselineskip}\vspace{0.55em}\noindent\textbf{Question #1}\par\vspace{0.1em}}
+\newcommand{\ariseendsec}[1]{\vspace{0.4cm}\begin{center}\colorbox{lightgray}{\makebox[0.92\textwidth]{\textbf{END OF #1}}}\\[0.15cm]\small\textit{Check your work, then proceed to the next section.}\end{center}\newpage}
+\newcommand{\planbox}{\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt,title=\textbf{Planning Space (not assessed)}]\vspace{3.8cm}\end{tcolorbox}\vspace{0.3cm}}
+\newcommand{\writinglines}[1][16]{\foreach \i in {1,...,#1}{\noindent\rule{\textwidth}{0.3pt}\\[0.52cm]}}
+\newcommand{\mcq}[7]{\qn{#1}#2\par\begin{enumerate}\item #3\item #4\item #5\item #6\item #7\end{enumerate}}
+\newcommand{\hmcq}[7]{\hqn{#1}#2\par\begin{enumerate}\item #3\item #4\item #5\item #6\item #7\end{enumerate}}
+\begin{document}
+
+
+\thispagestyle{empty}
+\vspace*{1cm}
+\begin{center}
+{\Large\textbf{ARISE TUTORING}}\\[0.3cm]
+{\Huge\textbf{YEAR 8 \& 9 SHS PRACTICE EXAM}}\\[0.9cm]
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,width=0.70\textwidth,arc=2mm,boxrule=1.5pt]
+\centering{\Large\textbf{EXAM SET 5}}\\[0.2cm]\large Complete Practice Examination
+\end{tcolorbox}
+\vspace{0.7cm}
+\begin{minipage}{0.86\textwidth}\centering\normalsize
+\begin{tabular}{r@{\quad}l}
+\textbf{Section 1: Mathematics} & 30 min $|$ 35 questions\\[3pt]
+\textbf{Section 2: Numerical Reasoning} & 30 min $|$ 50 questions\\[3pt]
+\textbf{Section 3: Reading Comprehension} & 35 min $|$ 50 questions\\[3pt]
+\textbf{Section 4: Verbal Reasoning} & 30 min $|$ 60 questions\\[3pt]
+\textbf{Section 5: Persuasive Writing} & 20 min $|$ 1 extended task\\[3pt]
+\textbf{Section 6: Creative Writing} & 20 min $|$ 1 extended task\\[6pt]
+\end{tabular}\\[0.4cm]\textbf{Total Time: 2 hours 45 minutes}
+\end{minipage}
+\vspace{0.7cm}
+\begin{tcolorbox}[colback=white,colframe=ariseblack,width=0.86\textwidth,arc=2mm,boxrule=1pt]
+\centering\textbf{IMPORTANT INFORMATION}\\[0.2cm]
+\begin{itemize}[leftmargin=1.4cm,itemsep=1pt]
+\item Complete each section under strict timed conditions
+\item Calculators are \textbf{NOT} permitted in any section
+\item Five options (A--E) per question; no penalty for incorrect answers
+\item Attempt every question; you may write on this paper
+\end{itemize}
+\end{tcolorbox}
+\vspace{0.7cm}
+\textbf{Student Name:}\;\underline{\hspace{7cm}}\quad\textbf{Date:}\;\underline{\hspace{3cm}}
+\end{center}
+\vfill
+\begin{center}\fbox{\parbox{0.86\textwidth}{\centering\small\textbf{DISCLAIMER \& COPYRIGHT}\\[0.1cm]This material is the copyrighted property of ARise Tutoring. For personal student use only. Unauthorised reproduction or distribution is strictly prohibited.}}\end{center}
+\newpage
+\raggedright
+
+
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 5}}
+\fancyhead[R]{\small\textit{Section 1: Mathematics}}
+\sectionbanner{SECTION 1: MATHEMATICS}
+\sectioninfo{30 minutes}{35 questions}{NOT permitted}
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}. You may write on this paper. No calculators permitted.
+\vspace{0.3cm}
+
+\qn{1}
+A scoring formula gives $P=2a^2+bc$. When $a=3$, $b=-2$ and $c=5$, what value does the formula give?
+
+\begin{enumerate}
+	\item $4$
+	\item $8$
+	\item $12$
+	\item $18$
+	\item $28$
+\end{enumerate}
+
+\qn{2}
+Mei pours $\dfrac{3}{4}$ of a cup of milk into a jug already holding $\dfrac{5}{6}$ of a cup. How many cups of milk are in the jug altogether?
+
+\begin{enumerate}
+	\item $\dfrac{4}{5}$
+	\item $\dfrac{17}{12}$
+	\item $\dfrac{19}{12}$
+	\item $\dfrac{11}{6}$
+	\item $\dfrac{7}{3}$
+\end{enumerate}
+
+\qn{3}
+A shirt priced at \$80 is discounted by 15\%. What is the sale price?
+
+\begin{enumerate}
+	\item \$64.00
+	\item \$66.00
+	\item \$68.00
+	\item \$70.00
+	\item \$72.00
+\end{enumerate}
+
+\qn{4}
+Two market stalls charge the same amount when $4x-7=2x+9$, where $x$ is the number of items bought. For what value of $x$ are the charges equal?
+
+\begin{enumerate}
+	\item $x=6$
+	\item $x=7$
+	\item $x=8$
+	\item $x=9$
+	\item $x=10$
+\end{enumerate}
+
+\qn{5}
+A rectangle has length $(2x+3)$ cm and width $(x-5)$ cm. Which expression gives its area, fully expanded?
+
+\begin{enumerate}
+	\item $2x^2-7x-15$
+	\item $2x^2+7x-15$
+	\item $2x^2-x-15$
+	\item $2x^2-13x-15$
+	\item $x^2-7x-15$
+\end{enumerate}
+
+\qn{6}
+The ratio of red to blue beads is $5:3$. There are 40 red beads. How many blue beads?
+
+\begin{enumerate}
+	\item 18
+	\item 22
+	\item 24
+	\item 28
+	\item 32
+\end{enumerate}
+
+\hqn{7}
+In the diagram, find $x$.
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+\coordinate (Q) at (0,0); \coordinate (R) at (5.5,0); \coordinate (P) at (2.2,3.2);
+\draw[thick] (Q)--(R)--(P)--cycle;
+\node[below] at (Q) {$Q$}; \node[below] at (R) {$R$}; \node[above] at (P) {$P$};
+\pic[draw,thick,"$52^\circ$" {font=\scriptsize},angle radius=0.5cm]{angle=R--Q--P};
+\pic[draw,thick,"$64^\circ$" {font=\scriptsize},angle radius=0.5cm]{angle=P--R--Q};
+\pic[draw,thick,"$x$" {font=\scriptsize},angle radius=0.5cm]{angle=Q--P--R};
+\end{tikzpicture}\end{center}
+\begin{enumerate}
+\item $54^\circ$\item $58^\circ$\item $64^\circ$\item $68^\circ$\item $72^\circ$
+\end{enumerate}
+
+\qn{8}
+Three square tiles have areas of $48$, $27$ and $12$ square centimetres. The side length of the first tile, plus the side of the second, minus the side of the third, equals which length?
+
+\begin{enumerate}
+	\item $5\sqrt{3}$
+	\item $6\sqrt{3}$
+	\item $7\sqrt{3}$
+	\item $8\sqrt{3}$
+	\item $9\sqrt{3}$
+\end{enumerate}
+
+\qn{9}
+A rectangular photo is 18\,cm wide and 12\,cm high. It is enlarged so that the width becomes 27\,cm. What is the new height?
+
+\begin{enumerate}
+	\item 15\,cm
+	\item 16\,cm
+	\item 18\,cm
+	\item 20\,cm
+	\item 24\,cm
+\end{enumerate}
+
+\qn{10}
+A circular badge has a diameter of 10 cm. What is the area of the badge, in terms of $\pi$?
+
+\begin{enumerate}
+	\item $10\pi$ cm$^2$
+	\item $20\pi$ cm$^2$
+	\item $25\pi$ cm$^2$
+	\item $50\pi$ cm$^2$
+	\item $100\pi$ cm$^2$
+\end{enumerate}
+
+\hqn{11}
+Bar chart shows goals scored by five players.
+\begin{center}\begin{tikzpicture}\begin{axis}[ybar,bar width=0.5cm,width=9cm,height=6cm,ylabel={Goals},symbolic x coords={A,B,C,D,E},xtick=data,ymin=0,ymax=16,ytick={0,4,8,12,16},axis lines=left,tick label style={font=\small},label style={font=\small}]
+\addplot[fill=lightgray,draw=black,thick] coordinates {(A,6)(B,12)(C,9)(D,15)(E,7)};
+\end{axis}\end{tikzpicture}\end{center}
+What is the \textbf{range}?
+\begin{enumerate}\item 6\item 7\item 8\item 9\item 15\end{enumerate}
+
+\qn{12}
+The area of a rectangle is $x^2-11x+24$ square units. Which pair of expressions could represent its length and width?
+
+\begin{enumerate}
+	\item $(x-3)(x-8)$
+	\item $(x-4)(x-6)$
+	\item $(x-2)(x-12)$
+	\item $(x+3)(x+8)$
+	\item $(x-1)(x-24)$
+\end{enumerate}
+
+\qn{13}
+Train 240 km in 3 h. Distance in 2.5 h?
+
+\begin{enumerate}
+	\item 180 km
+	\item 190 km
+	\item 200 km
+	\item 210 km
+	\item 220 km
+\end{enumerate}
+
+\qn{14}
+A calculation multiplies $3^{-2}$ by $3^5$. Written as a single power of 3, what is the result?
+
+\begin{enumerate}
+	\item $3^2$
+	\item $3^3$
+	\item $3^7$
+	\item $3^{-7}$
+	\item $9^3$
+\end{enumerate}
+
+\hqn{15}
+Lines $AB\parallel CD$. Find $y$.
+\begin{center}\begin{tikzpicture}[scale=0.95]
+\coordinate (E) at (0.5,-0.5); \coordinate (F) at (5.5,3.5);
+\draw[thick,name path=AB] (-0.5,2.5)--(6.5,2.5);
+\draw[thick,name path=CD] (-0.5,0.5)--(6.5,0.5);
+\draw[thick,name path=EF] (E)--(F);
+\path[name intersections={of=AB and EF,by=Ttop}];
+\path[name intersections={of=CD and EF,by=Tbot}];
+\coordinate (TtopA) at ($(Ttop)+(1,0)$); \coordinate (TtopE) at ($(Ttop)!0.6!(E)$);
+\coordinate (TbotA) at ($(Tbot)+(1,0)$); \coordinate (TbotF) at ($(Tbot)!0.6!(F)$);
+\pic[draw,thick,"$112^\circ$" {font=\scriptsize,xshift=1pt},angle radius=0.45cm]{angle=TtopA--Ttop--TtopE};
+\pic[draw,thick,"$y$" {font=\scriptsize},angle radius=0.45cm]{angle=TbotA--Tbot--TbotF};
+\end{tikzpicture}\end{center}
+\begin{enumerate}\item $58^\circ$\item $68^\circ$\item $112^\circ$\item $122^\circ$\item $128^\circ$\end{enumerate}
+
+\qn{16}
+Over five basketball games, Ravi scored a mean of 12 points per game. In four of the games he scored 8, 10, 14 and 16 points. How many points did he score in the fifth game?
+
+\begin{enumerate}
+	\item 10
+	\item 12
+	\item 14
+	\item 16
+	\item 18
+\end{enumerate}
+
+\qn{17}
+Garden 10 m$\times$6 m, 1 m path outside. Area of path?
+
+\begin{enumerate}
+	\item 30 m$^2$
+	\item 32 m$^2$
+	\item 34 m$^2$
+	\item 36 m$^2$
+	\item 38 m$^2$
+\end{enumerate}
+
+\qn{18}
+$0.0045$ in scientific notation.
+
+\begin{enumerate}
+	\item $4.5\times10^{-2}$
+	\item $4.5\times10^{-3}$
+	\item $4.5\times10^{-4}$
+	\item $45\times10^{-5}$
+	\item $0.45\times10^{-2}$
+\end{enumerate}
+
+\qn{19}
+Third angle if two are $47^\circ$ and $63^\circ$.
+
+\begin{enumerate}
+	\item $60^\circ$
+	\item $65^\circ$
+	\item $70^\circ$
+	\item $75^\circ$
+	\item $80^\circ$
+\end{enumerate}
+
+\qn{20}
+A robot travels in a straight line on a grid from the point $A(1,2)$ to the point $B(7,10)$. How far does it travel?
+
+\begin{enumerate}
+	\item $6\sqrt{2}$
+	\item $8\sqrt{2}$
+	\item $10$
+	\item $2\sqrt{13}$
+	\item $4\sqrt{5}$
+\end{enumerate}
+
+\hqn{21}
+Line $m$ through $(0,4)$ and $(4,0)$; line $n$ through $(0,1)$ and $(6,4)$.
+\begin{center}\begin{tikzpicture}[scale=0.8]
+\draw[thick,->] (-0.5,0)--(7,0) node[right]{$x$};
+\draw[thick,->] (0,-0.5)--(0,5.5) node[above]{$y$};
+\draw[thick] (0,4)--(4,0) node[below right]{$m$};
+\draw[thick] (0,1)--(6,4) node[above right]{$n$};
+\foreach \x in {1,2,3,4,5,6} \draw (\x,0.08)--(\x,-0.08) node[below,font=\scriptsize]{\x};
+\foreach \y in {1,2,3,4,5} \draw (0.08,\y)--(-0.08,\y) node[left,font=\scriptsize]{\y};
+\end{tikzpicture}\end{center}
+Intersection point?
+\begin{enumerate}\item $(2,2)$\item $(2.5,1.5)$\item $(3,1)$\item $(3.5,0.5)$\item $(4,0)$\end{enumerate}
+
+\qn{22}
+Cost \$50, markup 40\%, then 10\% off marked.
+
+\begin{enumerate}
+	\item \$58.50
+	\item \$60.00
+	\item \$61.50
+	\item \$63.00
+	\item \$65.00
+\end{enumerate}
+
+\qn{23}
+Edges of triangular prism?
+
+\begin{enumerate}
+	\item 6
+	\item 7
+	\item 8
+	\item 9
+	\item 12
+\end{enumerate}
+
+\hqn{24}
+Right triangle, $AB=5$, $BC=12$, right angle at $B$.
+\begin{center}\begin{tikzpicture}[scale=0.7]
+\coordinate (B) at (0,0); \coordinate (A) at (0,3); \coordinate (C) at (7.2,0);
+\draw[thick] (A)--(B)--(C)--cycle;
+\pic[draw,thick,angle radius=0.35cm]{angle=A--B--C};
+\node[left] at (0,1.5) {5}; \node[below] at (3.6,0) {12};
+\node[above left] at (A) {$A$}; \node[below left] at (B) {$B$}; \node[below right] at (C) {$C$};
+\end{tikzpicture}\end{center}
+Length of $AC$?
+\begin{enumerate}\item 11 cm\item 12 cm\item 13 cm\item 14 cm\item 15 cm\end{enumerate}
+
+\qn{25}
+A club's total cost is $(3x+4)$ dollars and must stay below \$19. Solving $3x+4<19$, which values of $x$ are allowed?
+
+\begin{enumerate}
+	\item $x<3$
+	\item $x<4$
+	\item $x<5$
+	\item $x>5$
+	\item $x>7$
+\end{enumerate}
+
+\qn{26}
+450 g flour for 6 people. For 10?
+
+\begin{enumerate}
+	\item 650 g
+	\item 700 g
+	\item 720 g
+	\item 750 g
+	\item 800 g
+\end{enumerate}
+
+\hqn{27}
+\begin{center}\begin{tabular}{r|l}\textbf{Stem}&\textbf{Leaf}\\\hline 5&2\ 6\ 8\\6&1\ 4\ 7\ 9\\7&0\ 3\ 5\end{tabular}\end{center}
+Median score?
+\begin{enumerate}\item 62\item 64\item 66\item 67\item 69\end{enumerate}
+
+\qn{28}
+Cylinder $r=4$, $h=10$, $\pi=3.14$. Volume nearest cm$^3$?
+
+\begin{enumerate}
+	\item 402
+	\item 452
+	\item 502
+	\item 552
+	\item 602
+\end{enumerate}
+
+\qn{29}
+Each interior angle of a regular polygon is $150^\circ$. How many sides does it have?
+
+\begin{enumerate}
+	\item 8
+	\item 10
+	\item 12
+	\item 15
+	\item 18
+\end{enumerate}
+
+\qn{30}
+A function is defined by the rule $f(x)=2x^2-3x+1$. What is the value of $f(-2)$?
+
+\begin{enumerate}
+	\item 11
+	\item 13
+	\item 15
+	\item 17
+	\item 19
+\end{enumerate}
+
+\qn{31}
+Chocolates ratio milk:white:dark $=4:3:3$. Dark $=27$. Total?
+
+\begin{enumerate}
+	\item 81
+	\item 90
+	\item 99
+	\item 108
+	\item 117
+\end{enumerate}
+
+\qn{32}
+$\frac{5}{8}$ as percentage.
+
+\begin{enumerate}
+	\item 56.25\%
+	\item 58.5\%
+	\item 60\%
+	\item 62.5\%
+	\item 65\%
+\end{enumerate}
+
+\qn{33}
+Product of consecutive even integers is 168. Larger?
+
+\begin{enumerate}
+	\item 12
+	\item 13
+	\item 14
+	\item 15
+	\item 16
+\end{enumerate}
+
+\qn{34}
+Five \$5 and three \$10 notes. Expected value.
+
+\begin{enumerate}
+	\item \$5.00
+	\item \$6.25
+	\item \$6.875
+	\item \$7.50
+	\item \$8.00
+\end{enumerate}
+
+\qn{35}
+Square same perimeter as 12 cm$\times$4 cm rectangle. Side?
+
+\begin{enumerate}
+	\item 6 cm
+	\item 7 cm
+	\item 8 cm
+	\item 9 cm
+	\item 10 cm
+\end{enumerate}
+
+\ariseendsec{MATHEMATICS SECTION}
+
+\fancyhead[R]{\small\textit{Section 2: Numerical Reasoning}}
+\sectionbanner{SECTION 2: NUMERICAL REASONING}
+\sectioninfo{30 minutes}{50 questions}{NOT permitted}
+\textbf{Instructions:} Answer all 50 questions. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+\vspace{0.2cm}
+
+\qn{1}
+Find the missing term:\quad $4,\ 7,\ 13,\ 22,\ \mathbf{?}$ (successive differences increase by 3 each time)
+
+\begin{enumerate}
+	\item 31
+	\item 33
+	\item 35
+	\item 37
+	\item 39
+\end{enumerate}
+
+\qn{2}
+Five machines print 600 pages in 4 hours. How many pages do 3 machines print in 6 hours at the same rate?
+
+\begin{enumerate}
+	\item 450
+	\item 540
+	\item 600
+	\item 720
+	\item 900
+\end{enumerate}
+
+\qn{3}
+Find the missing value.\\[0.15cm]\begin{tabular}{|c|c|c|}\hline 18&12&6\\\hline 15&10&5\\\hline 12&8&\textbf{?}\\\hline\end{tabular}
+
+\begin{enumerate}
+	\item 2
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+\end{enumerate}
+
+\qn{4}
+$\bullet$ is 2 more than $\square$; $\blacktriangle$ is 3 less than $\square$; $\bullet+\blacktriangle=11$. Find $\square$.
+
+\begin{enumerate}
+	\item 4
+	\item 5
+	\item 6
+	\item 7
+	\item 8
+\end{enumerate}
+
+\qn{5}
+In a code, vowels shift forward one letter (A$\to$B, E$\to$F). Consonants unchanged. Code for \textbf{CREST}?
+
+\begin{enumerate}
+	\item CRFST
+	\item CSFST
+	\item CREST
+	\item DRFST
+	\item CRGST
+\end{enumerate}
+
+\qn{6}
+Odd one out:
+
+\begin{enumerate}
+	\item 16
+	\item 25
+	\item 36
+	\item 49
+	\item 54
+\end{enumerate}
+
+\qn{7}
+A number is doubled, then 5 is subtracted. The result is 21. What was the original number?
+
+\begin{enumerate}
+	\item 8
+	\item 11
+	\item 13
+	\item 16
+	\item 18
+\end{enumerate}
+
+\noindent\textbf{Use the table below to answer Questions 8--11.}\\[0.15cm]
+\begin{center}\small\begin{tabular}{|l|c|c|}\hline\textbf{Animal}&\textbf{Morning (kg)}&\textbf{Afternoon (kg)}\\\hline Elephant&45&38\\Giraffe&12&15\\Penguin&8&6\\Lemur&5&7\\\hline\end{tabular}\end{center}
+\qn{8}
+How many kilograms of feed does the elephant receive in one full day?
+
+\begin{enumerate}
+	\item 76
+	\item 80
+	\item 83
+	\item 86
+	\item 90
+\end{enumerate}
+
+\qn{9}
+Which animal receives the \textbf{smallest} total amount of feed per day?
+
+\begin{enumerate}
+	\item Elephant
+	\item Giraffe
+	\item Penguin
+	\item Lemur
+	\item Two animals tie
+\end{enumerate}
+
+\qn{10}
+How much more feed does the giraffe receive in the afternoon than in the morning?
+
+\begin{enumerate}
+	\item 1 kg
+	\item 2 kg
+	\item 3 kg
+	\item 4 kg
+	\item 5 kg
+\end{enumerate}
+
+\qn{11}
+What is the total feed (all animals, both sessions) for the day?
+
+\begin{enumerate}
+	\item 136 kg
+	\item 140 kg
+	\item 144 kg
+	\item 148 kg
+	\item 152 kg
+\end{enumerate}
+
+\qn{12}
+Sequence: 2, 6, 18, 54, ?
+
+\begin{enumerate}
+	\item 108
+	\item 128
+	\item 162
+	\item 216
+	\item 324
+\end{enumerate}
+
+\qn{13}
+If $A=1$, $B=2$\ldots$Z=26$, what is the sum for \textbf{STORM}?
+
+\begin{enumerate}
+	\item 77
+	\item 82
+	\item 85
+	\item 87
+	\item 92
+\end{enumerate}
+
+\qn{14}
+Grid: top-left 5, top-right 9, bottom-left 11, bottom-right ? if opposite corners sum to 26.
+
+\begin{enumerate}
+	\item 10
+	\item 12
+	\item 15
+	\item 18
+	\item 20
+\end{enumerate}
+
+\noindent\textbf{Use the tram timetable below to answer Questions 15--18.}\\[0.1cm]
+\small Tram Route 7: departures from \textbf{Station A} are every 16 minutes from 7:04 am. Each tram takes 8 minutes to reach \textbf{Station B}, then 5 minutes more to \textbf{Station C}.\\[0.15cm]
+\qn{15}
+A tram leaves Station A at 7:36 am. At what time does it reach Station B?
+
+\begin{enumerate}
+	\item 7:42 am
+	\item 7:44 am
+	\item 7:46 am
+	\item 7:48 am
+	\item 7:52 am
+\end{enumerate}
+
+\qn{16}
+A tram reaches Station C at 8:05 am. When did it leave Station A?
+
+\begin{enumerate}
+	\item 7:48 am
+	\item 7:50 am
+	\item 7:52 am
+	\item 7:54 am
+	\item 7:56 am
+\end{enumerate}
+
+\qn{17}
+How many trams leave Station A between 7:04 am and 8:04 am inclusive?
+
+\begin{enumerate}
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+	\item 7
+\end{enumerate}
+
+\qn{18}
+Two trams leave A at 7:20 and 7:52. How many minutes apart are their arrivals at Station C?
+
+\begin{enumerate}
+	\item 16
+	\item 24
+	\item 32
+	\item 40
+	\item 48
+\end{enumerate}
+
+\qn{19}
+Letters in alphabet positions: M(13), O(15), O(15), N(14). Next word uses same pattern for P(16), A(1), R(18), K(11). Sum?
+
+\begin{enumerate}
+	\item 44
+	\item 46
+	\item 48
+	\item 50
+	\item 52
+\end{enumerate}
+
+\qn{20}
+Cube net folds to box. Square opposite 3 shows 6. Face showing 1 is opposite ?
+
+\begin{enumerate}
+	\item 2
+	\item 4
+	\item 5
+	\item 6
+	\item 8
+\end{enumerate}
+
+\qn{21}
+Rule: $a\heartsuit b = 2a+b$. Find $4\heartsuit(3\heartsuit 1)$.
+
+\begin{enumerate}
+	\item 13
+	\item 15
+	\item 17
+	\item 19
+	\item 21
+\end{enumerate}
+
+\qn{22}
+Palindrome year between 2000 and 2100 with middle digits 33?
+
+\begin{enumerate}
+	\item 2032
+	\item 2042
+	\item 2052
+	\item 2062
+	\item 2072
+\end{enumerate}
+
+\qn{23}
+Five friends sit in a row. Ana is left of Ben. Ben is left of Cal. Dee is right of Cal. Eve is not next to Ana. Who is in the middle?
+
+\begin{enumerate}
+	\item Ana
+	\item Ben
+	\item Cal
+	\item Dee
+	\item Eve
+\end{enumerate}
+
+\qn{24}
+Find missing: 1, 4, 9, 16, 25, ?
+
+\begin{enumerate}
+	\item 30
+	\item 32
+	\item 36
+	\item 40
+	\item 49
+\end{enumerate}
+
+\qn{25}
+If $\triangle=3$ and $\square=5$, solve $2\triangle+\square= ?$
+
+\begin{enumerate}
+	\item 9
+	\item 10
+	\item 11
+	\item 12
+	\item 13
+\end{enumerate}
+
+\qn{26}
+Book pages numbered 1--150. How many times does digit 1 appear?
+
+\begin{enumerate}
+	\item 52
+	\item 53
+	\item 54
+	\item 55
+	\item 56
+\end{enumerate}
+
+\qn{27}
+Ratio of boys to girls is 7:5. There are 36 students. How many girls?
+
+\begin{enumerate}
+	\item 12
+	\item 14
+	\item 15
+	\item 16
+	\item 18
+\end{enumerate}
+
+\qn{28}
+Clock loses 3 minutes per hour. Set correctly at noon. Clock shows 4:00. Real time?
+
+\begin{enumerate}
+	\item 4:12
+	\item 4:15
+	\item 4:18
+	\item 4:20
+	\item 4:24
+\end{enumerate}
+
+\qn{29}
+Grid row sums to 20: 6, 9, ?
+
+\begin{enumerate}
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+	\item 7
+\end{enumerate}
+
+\qn{30}
+Sequence 1, 1, 2, 3, 5, 8, 13, ? (Fibonacci)
+
+\begin{enumerate}
+	\item 18
+	\item 19
+	\item 20
+	\item 21
+	\item 22
+\end{enumerate}
+
+\qn{31}
+Price rises 10\% then falls 10\%. Net change on \$100?
+
+\begin{enumerate}
+	\item $\$0$
+	\item $\$1$ loss
+	\item $\$1$ gain
+	\item $\$10$ loss
+	\item $\$10$ gain
+\end{enumerate}
+
+\qn{32}
+How many 3-digit numbers use only digits 1, 2, 3 with no repeats?
+
+\begin{enumerate}
+	\item 4
+	\item 5
+	\item 6
+	\item 7
+	\item 8
+\end{enumerate}
+
+\qn{33}
+Average of 4 tests is 78. Fifth test 92. New average?
+
+\begin{enumerate}
+	\item 80
+	\item 81
+	\item 82
+	\item 83
+	\item 84
+\end{enumerate}
+
+\qn{34}
+Shape has 5 triangles and 3 squares. Total sides visible?
+
+\begin{enumerate}
+	\item 22
+	\item 24
+	\item 26
+	\item 28
+	\item 30
+\end{enumerate}
+
+\qn{35}
+If $\star\times 6=42$ and $\star\times 8=56$, find $\star\times 9$.
+
+\begin{enumerate}
+	\item 63
+	\item 64
+	\item 65
+	\item 66
+	\item 67
+\end{enumerate}
+
+\qn{36}
+Digits 2, 4, 6 used once each. Largest even number?
+
+\begin{enumerate}
+	\item 642
+	\item 624
+	\item 462
+	\item 246
+	\item 264
+\end{enumerate}
+
+\qn{37}
+Pattern: Z1, Y2, X3, W4, ?
+
+\begin{enumerate}
+	\item V5
+	\item U5
+	\item V6
+	\item U6
+	\item T5
+\end{enumerate}
+
+\qn{38}
+Share \$180 in ratio 2:3:4. Largest share?
+
+\begin{enumerate}
+	\item \$40
+	\item \$60
+	\item \$80
+	\item \$90
+	\item \$100
+\end{enumerate}
+
+\qn{39}
+Missing grid centre if corners are 2, 8, 14, 20 and each row/column arithmetic.
+
+\begin{enumerate}
+	\item 10
+	\item 11
+	\item 12
+	\item 13
+	\item 14
+\end{enumerate}
+
+\qn{40}
+How many squares on a 4$\times$4 grid (all sizes)?
+
+\begin{enumerate}
+	\item 16
+	\item 20
+	\item 24
+	\item 28
+	\item 30
+\end{enumerate}
+
+\qn{41}
+If $A=1$\ldots$Z=26$, what is the letter-sum of \textbf{DOG}?
+
+\begin{enumerate}
+	\item 24
+	\item 25
+	\item 26
+	\item 27
+	\item 28
+\end{enumerate}
+
+\qn{42}
+Train 90 km/h for 20 min. Distance in km?
+
+\begin{enumerate}
+	\item 25
+	\item 28
+	\item 30
+	\item 32
+	\item 35
+\end{enumerate}
+
+\qn{43}
+Reverse 729 gives 927. Reverse 514 gives?
+
+\begin{enumerate}
+	\item 145
+	\item 415
+	\item 451
+	\item 541
+	\item 154
+\end{enumerate}
+
+\qn{44}
+Sum of first 10 odd numbers?
+
+\begin{enumerate}
+	\item 81
+	\item 90
+	\item 99
+	\item 100
+	\item 110
+\end{enumerate}
+
+\qn{45}
+If today is Wednesday, what day is it 100 days from now?
+
+\begin{enumerate}
+	\item Thursday
+	\item Friday
+	\item Saturday
+	\item Sunday
+	\item Monday
+\end{enumerate}
+
+\qn{46}
+Scale 1:25000. 4 cm on map = real metres?
+
+\begin{enumerate}
+	\item 100 m
+	\item 250 m
+	\item 500 m
+	\item 1000 m
+	\item 1250 m
+\end{enumerate}
+
+\qn{47}
+Digits of 2026 are added. Same for 2025. Difference?
+
+\begin{enumerate}
+	\item 0
+	\item 1
+	\item 2
+	\item 3
+	\item 4
+\end{enumerate}
+
+\qn{48}
+Fruit: 5 apples cost \$6, 3 pears cost \$4.50. Cost of 2 apples and 1 pear?
+
+\begin{enumerate}
+	\item \$3.90
+	\item \$4.00
+	\item \$4.10
+	\item \$4.20
+	\item \$4.50
+\end{enumerate}
+
+\qn{49}
+Binary 1011 in decimal?
+
+\begin{enumerate}
+	\item 9
+	\item 10
+	\item 11
+	\item 12
+	\item 13
+\end{enumerate}
+
+\qn{50}
+Logic: All bloops are razzies. Some razzies are flims. Which must be true?
+
+\begin{enumerate}
+	\item All flims are bloops
+	\item Some bloops may be flims
+	\item No bloops are flims
+	\item All razzies are bloops
+	\item Some flims are not razzies
+\end{enumerate}
+
+\ariseendsec{NUMERICAL REASONING SECTION}
+
+\fancyhead[R]{\small\textit{Section 3: Reading Comprehension}}
+\sectionbanner{SECTION 3: READING COMPREHENSION}
+\sectioninfo{35 minutes}{50 questions}{NOT permitted}
+\textbf{Instructions:} Read each passage carefully before answering. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+\vspace{0.2cm}
+\noindent\textbf{Read the following passage to answer Questions 1--13.}
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+When the maintenance door behind the drama storeroom stuck for the third time that term, Lina assumed another loose hinge. Instead, the handle turned with a soft click and revealed a narrow corridor lined with metal shelving. Dust motes hung in the beam of her phone torch like suspended punctuation. At the end sat a door marked \textit{Archive Room --- Staff Only}, though the sign looked older than the school itself.
+
+Inside, the air smelled of paper and dried glue. Rows of labelled boxes stretched from floor to ceiling: \textit{1987 Concert Programs}, \textit{Sports Day 1994}, \textit{Student Council Minutes}. Lina had volunteered for the history club precisely because she liked forgotten things --- the way objects held arguments people had stopped making aloud.
+
+On the central table lay an open folder titled \textit{Millennium Time Capsule Project}. A memo explained that in 2000 the school had invited Year~8 students to submit letters to their future selves. The capsule was meant to be opened in 2025. Someone had written in red pen: \textit{Opening postponed --- location under review.}
+
+Lina's pulse quickened. The club's teacher adviser, Mr Hale, had mentioned the capsule last week as a rumour. No one knew whether it had been buried, locked in a vault, or simply misplaced during building works. Here, apparently, was the paperwork --- but not the capsule itself.
+
+She photographed the memo and flipped through inventory lists. One page recorded a sealed copper cylinder, diameter 30\,cm, stored in \textit{Annex B} until relocation. A later entry, dated 2011, crossed out \textit{Annex B} and replaced it with a question mark.
+
+Footsteps echoed in the corridor. Lina snapped the folder shut. Mr Hale appeared, carrying a ladder. He did not seem surprised to find her. ``You found the reading room,'' he said, as if naming a library. When she showed him the memo, he exhaled slowly. ``We have been trying to locate that cylinder since before you were born.''
+
+He explained that the archive room was unofficial --- a gathering point for records during renovations. The school council now wanted to honour the original 2025 date with a public opening ceremony, but only if the capsule could be verified. Lina offered to cross-reference the inventory with old newsletters stored in Box~14.
+
+For two lunchtimes she worked quietly, matching names and dates. An article from the \textit{Gazette}, June 2000, described students sealing letters while a brass band played. A photo caption mentioned \textit{Annex courtyard}. Annex had been demolished in 2014 to build the science wing.
+
+``So it's under the science wing?'' Lina asked. Mr Hale shook his head. ``Ground-penetrating scans found nothing. Either the record is wrong or someone moved the capsule without updating the log.''
+
+On Friday, Lina noticed a discrepancy: the copper cylinder's serial number appeared twice, once in 2000 and again in a 2008 donation ledger for the town museum. She cycled to the museum after school. The curator, Ms Ortega, welcomed her with cautious enthusiasm. In a back room stood the cylinder, smaller than Lina imagined, green with patina but intact.
+
+``It arrived as an anonymous transfer,'' Ms Ortega said. ``We assumed it was theatre props.'' Lina showed the serial match. The curator agreed to loan it for the school ceremony if provenance could be documented.
+
+Mr Hale arranged a meeting with the principal. Lina presented her evidence: photos, inventory pages, the museum accession number. The principal listened, tapping a pen against her notebook. ``This is exactly the kind of persistence we hoped the history club would cultivate,'' she said. ``We will arrange a joint opening --- school and museum --- and credit your research.''
+
+On the day of the ceremony, Lina stood at the back of the hall while younger students read aloud letters written by teenagers who were now adults. Some laughed at outdated slang; others grew quiet hearing hopes that had come true --- or hadn't. The capsule was not magic. It did not solve mysteries by itself. But it proved that institutions forget unless someone chooses to remember.
+
+Afterward, Mr Hale handed Lina a new folder: \textit{Time Capsule 2026 --- Planning Notes}. ``Every generation loses things,'' he said. ``Your job is to decide what gets found next.'' She tucked it under her arm, already thinking about labels, dates, and the careful patience required to keep a promise across decades.
+\hfill\small\textit{The Archive Room} --- original ARise composition
+\end{tcolorbox}
+
+\qn{1}
+Lina first enters the archive area because
+
+\begin{enumerate}
+	\item She is sent by the principal
+	\item A stuck maintenance door leads her to it
+	\item She is looking for sports equipment
+	\item The museum curator invites her
+	\item She follows a map in a textbook
+\end{enumerate}
+
+\qn{2}
+The Millennium Time Capsule was originally planned to open in
+
+\begin{enumerate}
+	\item 2000
+	\item 2011
+	\item 2014
+	\item 2025
+	\item 2026
+\end{enumerate}
+
+\qn{3}
+Mr Hale's reaction when Lina shows the memo suggests he
+
+\begin{enumerate}
+	\item Already knew about the records but lacked proof
+	\item Does not believe the capsule exists
+	\item Wants to keep the discovery secret from students
+	\item Plans to cancel the history club
+	\item Blames Lina for trespassing
+\end{enumerate}
+
+\qn{4}
+The Annex courtyard is significant because
+
+\begin{enumerate}
+	\item It is where the capsule was built
+	\item It was demolished before scans could locate the cylinder
+	\item It contains the archive room
+	\item It is now the museum
+	\item It was never part of the school
+\end{enumerate}
+
+\qn{5}
+Lina's visit to the museum demonstrates
+
+\begin{enumerate}
+	\item She prefers museums to school
+	\item Independent research can solve institutional gaps
+	\item The capsule was destroyed
+	\item Mr Hale refused to help
+	\item The serial number was recorded incorrectly
+\end{enumerate}
+
+\qn{6}
+The curator initially thought the cylinder was
+
+\begin{enumerate}
+	\item A science experiment
+	\item Theatre props
+	\item Sports equipment
+	\item A donation from the principal
+	\item An empty container
+\end{enumerate}
+
+\qn{7}
+The principal's response to Lina's evidence is best described as
+
+\begin{enumerate}
+	\item Dismissive and angry
+	\item Proud and willing to act
+	\item Indifferent
+	\item Fearful of publicity
+	\item Sceptical about museums
+\end{enumerate}
+
+\qn{8}
+During the ceremony, letters are read by
+
+\begin{enumerate}
+	\item Adults who wrote them as teenagers
+	\item Lina alone
+	\item Mr Hale only
+	\item Museum staff
+	\item Current Year 12 students
+\end{enumerate}
+
+\qn{9}
+The passage suggests the capsule's value lies mainly in
+
+\begin{enumerate}
+	\item Financial worth of copper
+	\item Connecting past intentions with present community
+	\item Proving the school is older than the town
+	\item Winning a history competition
+	\item Replacing lost sports trophies
+\end{enumerate}
+
+\qn{10}
+The phrase ``suspended punctuation'' (paragraph 1) implies
+
+\begin{enumerate}
+	\item The corridor is poorly written
+	\item Dust particles resemble marks that pause a sentence
+	\item Lina finds a grammar textbook
+	\item The archive is underwater
+	\item Mr Hale edits documents there
+\end{enumerate}
+
+\qn{11}
+Lina's final attitude toward the new 2026 folder is
+
+\begin{enumerate}
+	\item Reluctant and bored
+	\item Ready to continue careful record-keeping
+	\item Angry that more work is assigned
+	\item Certain the task is impossible
+	\item Determined to leave the club
+\end{enumerate}
+
+\qn{12}
+Which title best summarises the passage?
+
+\begin{enumerate}
+	\item The Lost Sports Day
+	\item Finding What Institutions Forget
+	\item A Guide to Museum Law
+	\item The Demolition of Annex B
+	\item Letters Never Opened
+\end{enumerate}
+
+\qn{13}
+The overall tone of the ending is
+
+\begin{enumerate}
+	\item Hopeful and purposeful
+	\item Comic and light
+	\item Bitter and defeated
+	\item Frightening
+	\item Satirical
+\end{enumerate}
+
+\vspace{0.3cm}\noindent\textbf{Read the following poem to answer Questions 14--18.}
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]\small\setlength{\parskip}{0pt}
+\textit{Stand well back from the painted line,\\
+where yellow edge meets humming rail.\\
+The board ticks minutes into neon digits;\\
+a wind arrives that smells of steel.\hfill 1}\\[0.15cm]
+\textit{Commuters scroll through borrowed weather,\\
+thumb-storms over distant coasts,\\
+while here the platform holds its breath\\
+and counts the seconds no one posts.\hfill 2}\\[0.15cm]
+\textit{When headlights bloom beneath the bridge,\\
+the rails begin their silver song.\\
+I watch the gap as though it were\\
+a mouth that learns what comes along.\hfill 3}\\[0.15cm]
+\textit{Departure is a practiced mercy ---\\
+doors align, then cleave apart.\\
+The leaving train takes half my name\\
+and leaves the other on the platform's heart.\hfill 4}
+\hfill\small\textit{Platform Edge} --- original ARise composition\end{tcolorbox}
+\qn{14}
+In stanza 1, the platform environment feels
+
+\begin{enumerate}
+	\item Empty of technology
+	\item Industrial and expectant
+	\item Dangerously overcrowded
+	\item Abandoned overnight
+	\item Celebratory and loud
+\end{enumerate}
+
+\qn{15}
+``Thumb-storms'' (stanza 2) most likely refers to
+
+\begin{enumerate}
+	\item Damaged phones
+	\item People scrolling quickly on screens
+	\item Rain on the roof
+	\item Train delays
+	\item Angry messages
+\end{enumerate}
+
+\qn{16}
+The ``gap'' in stanza 3 is portrayed as
+
+\begin{enumerate}
+	\item A safety hazard only
+	\item Something alive and receptive
+	\item A printing error
+	\item A ticket machine
+	\item A historical monument
+\end{enumerate}
+
+\qn{17}
+``Departure is a practiced mercy'' suggests leaving can be
+
+\begin{enumerate}
+	\item Cruel and unavoidable
+	\item Skilled, routine, yet still painful
+	\item Illegal on this platform
+	\item Funny to observers
+	\item Always welcomed
+\end{enumerate}
+
+\qn{18}
+The poem's mood is best described as
+
+\begin{enumerate}
+	\item Reflective and restrained
+	\item Furious
+	\item Mocking
+	\item Chaotic
+	\item Triumphant
+\end{enumerate}
+
+\vspace{0.3cm}\noindent\textbf{Questions 19--22 refer to language and grammar.}
+\qn{19}
+Which sentence uses the correct homophone?
+
+\begin{enumerate}
+	\item The council will site the new library on Main Road.
+	\item Students should cite quietly in the exam hall.
+	\item She will sight her homework before dinner.
+	\item They will set the quote on the shelf.
+	\item The principal will sight the building code.
+\end{enumerate}
+
+\qn{20}
+Which line uses personification?
+
+\begin{enumerate}
+	\item The wind argued with the umbrellas.
+	\item The wind was like a shout.
+	\item The wind, a shout, tore the umbrellas.
+	\item The umbrellas shook in wind.
+	\item Wind speed reached 40 km/h.
+\end{enumerate}
+
+\qn{21}
+Which punctuation is correct?
+
+\begin{enumerate}
+	\item ``Finish the draft,'' said Ms Chen, ``before Friday.''
+	\item ``Finish the draft,'' said Ms Chen ``before Friday.''
+	\item ``Finish the draft'' said Ms Chen, ``before Friday.''
+	\item ``Finish the draft,'' Said Ms Chen, ``before Friday.''
+	\item Finish the draft, said Ms Chen before Friday.
+\end{enumerate}
+
+\qn{22}
+Which sentence has correct subject--verb agreement?
+
+\begin{enumerate}
+	\item The team of researchers are ready.
+	\item The team of researchers is ready.
+	\item The team of researchers were ready.
+	\item The team of researchers have been ready.
+	\item The team of researchers were being ready.
+\end{enumerate}
+
+\vspace{0.3cm}\noindent\textbf{Read the following passage to answer Questions 23--35.}
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]\small On a cloudless summer afternoon, central Melbourne can be five degrees hotter than its outer suburbs. Meteorologists call this the \textit{urban heat island} effect: cities trap warmth because asphalt, concrete, and rooftops absorb sunlight and release it slowly long after sunset. While a single degree might sound trivial, sustained heat increases hospital admissions, strains power grids, and makes outdoor work dangerous.
+
+Understanding why cities overheat helps planners cool them. Natural landscapes reflect more sunlight and evaporate water through vegetation, which uses energy and lowers air temperature. Built surfaces do the opposite. Dark roofs, wide roads, and glass towers can raise local temperatures dramatically. Even at night, heat released from walls and footpaths keeps bedrooms warmer than surrounding countryside.
+
+Engineers now design ``cool corridors'' --- networks of tree shade, reflective materials, and breezeways that guide air through dense blocks. Light-coloured roofing can cut peak roof temperatures by 20 degrees Celsius compared with black membranes. Some councils trial permeable pavements that allow rainwater to soak into soil rather than run off into drains, supporting street trees during drought.
+
+Water features play a surprising role. Parks with lakes or fountains cool adjacent streets through evaporation, though maintenance costs matter. Singapore integrates misting zones near bus stops. In parts of Spain, narrow medieval street grids are studied because they shade pedestrians and channel wind --- lessons modern grids sometimes ignore.
+
+Vegetation is the most visible strategy. Urban forest programs map canopy cover and prioritise planting in low-income areas that historically received fewer trees. A mature tree can evaporate hundreds of litres of water daily, functioning like a quiet air conditioner. However, roots need soil volume; planting in compacted verges fails without structural soil cells beneath pavements.
+
+Buildings themselves are changing. Green roofs --- layers of soil and plants atop offices --- insulate interiors and reduce stormwater runoff. High-performance windows limit heat entering apartments. Cross-ventilation, once standard before widespread air conditioning, is returning in sustainable designs that open facades to prevailing winds.
+
+Transport choices amplify heat. Petrol and diesel vehicles emit waste heat; congested roads become linear furnaces. Electrified public transport and cycling networks reduce both emissions and engine heat. Shade at tram stops is not comfort luxury but public health infrastructure during heatwaves.
+
+Cooling a city is never one intervention. Reflective paint without shade can glare uncomfortably. Trees without water die. Air conditioning lowers indoor temperatures but expels hot air outdoors, potentially worsening street-level heat unless systems are efficient. Successful plans combine data --- satellite thermal maps, pedestrian counts, energy use --- with community consultation so solutions fit how people actually live.
+
+Students walking home from school experience these choices directly: whether a route passes planted boulevards or sun-baked car parks, whether bus queues offer cover, whether sports courts use heat-reflecting surfaces. Urban cooling is therefore not only an engineering problem but a fairness question about whose streets remain bearable as summers grow longer.\hfill\small\textit{How Cities Cool Themselves} --- original ARise composition\end{tcolorbox}
+\qn{23}
+Urban areas can be hotter than suburbs mainly because
+
+\begin{enumerate}
+	\item There is less rainfall
+	\item Built surfaces absorb and retain heat
+	\item Mountains block wind
+	\item Schools use more power
+	\item People exercise more
+\end{enumerate}
+
+\qn{24}
+Vegetation cools air partly by
+
+\begin{enumerate}
+	\item Blocking all sunlight permanently
+	\item Evaporating water, using energy
+	\item Painting leaves white
+	\item Removing oxygen
+	\item Increasing traffic speed
+\end{enumerate}
+
+\qn{25}
+Light-coloured roofing is effective because it
+
+\begin{enumerate}
+	\item Absorbs more heat
+	\item Reflects more sunlight than dark roofing
+	\item Eliminates need for trees
+	\item Stops evaporation
+	\item Increases glare only
+\end{enumerate}
+
+\qn{26}
+The passage presents green roofs as
+
+\begin{enumerate}
+	\item Too expensive to ever use
+	\item Helpful for insulation and stormwater
+	\item Replacements for all parks
+	\item Dangerous in wind
+	\item Useful only in winter
+\end{enumerate}
+
+\qn{27}
+Air conditioning can worsen street heat when
+
+\begin{enumerate}
+	\item It is turned off
+	\item Hot air is expelled outdoors inefficiently
+	\item Buildings are painted white
+	\item Trees are planted nearby
+	\item Trams are electrified
+\end{enumerate}
+
+\qn{28}
+Medieval Spanish street grids are mentioned to show
+
+\begin{enumerate}
+	\item Old cities had no heat problems
+	\item Narrow layouts can shade and channel wind
+	\item Modern cities should copy castles
+	\item Tourism reduces temperature
+	\item Markets cool neighbourhoods
+\end{enumerate}
+
+\qn{29}
+The author implies urban cooling is a fairness issue because
+
+\begin{enumerate}
+	\item Only wealthy people use buses
+	\item Heat exposure differs by where people walk and wait
+	\item Country students are unaffected
+	\item Airports are always cool
+	\item Uniforms trap heat
+\end{enumerate}
+
+\qn{30}
+Permeable pavements help trees by
+
+\begin{enumerate}
+	\item Allowing water into soil
+	\item Heating the roots
+	\item Removing shade
+	\item Blocking roots with plastic
+	\item Stopping rainfall
+\end{enumerate}
+
+\qn{31}
+Which strategy is warned as insufficient alone?
+
+\begin{enumerate}
+	\item Community consultation
+	\item Reflective paint without shade
+	\item Planting in compacted soil
+	\item Electrified transport
+	\item Cross-ventilation
+\end{enumerate}
+
+\qn{32}
+Singapore's bus-stop misting is cited as an example of
+
+\begin{enumerate}
+	\item Water-based local cooling
+	\item Uniform policy
+	\item Indoor air conditioning
+	\item Road widening
+	\item Removing vegetation
+\end{enumerate}
+
+\qn{33}
+The passage's primary purpose is to
+
+\begin{enumerate}
+	\item Argue against all city living
+	\item Explain how cities overheat and ways to cool them
+	\item Describe one building project
+	\item Promote a single product
+	\item Criticise students
+\end{enumerate}
+
+\qn{34}
+Satellite thermal maps are mentioned as
+
+\begin{enumerate}
+	\item Entertainment tools
+	\item Data sources for planning
+	\item Ways to cool roofs directly
+	\item Student homework
+	\item Replacements for trees
+\end{enumerate}
+
+\qn{35}
+The tone of the passage is best described as
+
+\begin{enumerate}
+	\item Informative and balanced
+	\item Comic
+	\item Angry
+	\item Fictional and nostalgic
+	\item Sarcastic
+\end{enumerate}
+
+\vspace{0.3cm}\noindent\textbf{Read Passage A and Passage B to answer Questions 36--41.}
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]\small\textbf{Passage A --- Uniform Policy Memo}\par\vspace{0.2em}From: Principal's Office Memorandum
+
+Our uniform policy balances belonging with practicality. Standard items reduce visible income gaps and simplify morning routines. Families report lower clothing costs when expectations are clear. Sport and lab safety also improve when footwear and sleeves meet consistent rules.
+
+We review the policy annually with student representatives. Flexibility exists for religious garments and medical needs. The aim is not conformity for its own sake but a shared baseline that lets learning, not labels, dominate first impressions.\end{tcolorbox}
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]\small\textbf{Passage B --- Student Council Submission}\par\vspace{0.2em}From: Student Council Submission
+
+Many students accept uniforms in principle but question rigid enforcement. Detentions for incorrect sock colour drain pastoral time. Creative expression through clothing can build confidence. Several comparable schools allow branded items alongside core pieces, preserving identity without full abolition.
+
+We propose a trial: retain blazers for assemblies, permit plain coloured polos on other days, and redirect enforcement energy toward attendance and wellbeing programs. Survey data from 340 students shows 62\% support moderated flexibility.\end{tcolorbox}
+\qn{36}
+Both passages agree that uniforms
+
+\begin{enumerate}
+	\item Should be abolished immediately
+	\item Relate to student wellbeing or belonging
+	\item Are unrelated to learning
+	\item Cost families nothing
+	\item Are never reviewed
+\end{enumerate}
+
+\qn{37}
+Passage A emphasises
+
+\begin{enumerate}
+	\item Creative expression above all
+	\item Shared baseline and equity
+	\item Survey statistics
+	\item Sock-colour detentions
+	\item Museum partnerships
+\end{enumerate}
+
+\qn{38}
+Passage B proposes
+
+\begin{enumerate}
+	\item No uniforms ever
+	\item Moderated flexibility with retained blazers for assemblies
+	\item Identical policies to Passage A
+	\item Eliminating sport uniforms
+	\item Mandatory creative dress days
+\end{enumerate}
+
+\qn{39}
+Which issue does Passage B criticise more directly?
+
+\begin{enumerate}
+	\item Lab safety
+	\item Rigid enforcement over minor details
+	\item Religious garments
+	\item Annual reviews
+	\item Income gaps
+\end{enumerate}
+
+\qn{40}
+The 62\% figure in Passage B supports
+
+\begin{enumerate}
+	\item Complete abolition
+	\item Moderated flexibility
+	\item Stricter rules
+	\item Longer assemblies
+	\item Higher clothing costs
+\end{enumerate}
+
+\qn{41}
+Together the passages could best inform
+
+\begin{enumerate}
+	\item A balanced policy review
+	\item A creative writing task only
+	\item A mathematics test
+	\item A science experiment
+	\item A museum opening
+\end{enumerate}
+
+\vspace{0.3cm}\noindent\textbf{Read the following passage to answer Questions 42--47.}
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]\small Mara cut through the arcade to avoid the rain that was not yet falling. Under the glass roof, a busker tuned a guitar with patient fingers. His case lay open, not for coins primarily, but for a handwritten sign: \textit{Songs for swapped stories --- one tale, one chorus.}
+
+A boy in a school blazer offered a story about losing his dog and finding it at the wrong bus stop. The busker smiled, strummed a gentle riff, and improvised lyrics that made the boy grin despite himself. Mara lingered, sceptical. She had homework and a phone full of unanswered messages.
+
+When her turn came, she admitted she did not want a song; she wanted a distraction from an argument at home. The busker nodded as if that were a story too. He played something minor and resolving, a melody that did not fix anything but made space for it.
+
+Rain arrived in sheets on the glass. Commuters slowed. Mara realised the busker was not asking for performance --- he was trading attention for attention, a fair exchange in a city that rushed past faces. She dropped a folded note into the case anyway. He bowed without stopping the chord.
+
+Later, walking home under her umbrella, Mara hummed the refrain. It was not famous. It would not trend. Yet it carried the afternoon's honesty the way a bus carries strangers: briefly together, then released at separate stops.\hfill\small\textit{One Chorus} --- original ARise composition\end{tcolorbox}
+\qn{42}
+The busker's sign offers
+
+\begin{enumerate}
+	\item Free food
+	\item Songs in exchange for stories
+	\item Piano lessons
+	\item Bus tickets
+	\item Weather forecasts
+\end{enumerate}
+
+\qn{43}
+Mara initially stops because
+
+\begin{enumerate}
+	\item She recognises the song
+	\item She is sceptical but drawn in
+	\item She has no homework
+	\item The rain has already soaked her
+	\item The principal asked her to listen
+\end{enumerate}
+
+\qn{44}
+The busker treats Mara's admission as
+
+\begin{enumerate}
+	\item A story worth a melody
+	\item Too private to acknowledge
+	\item A reason to call security
+	\item An advertisement
+	\item A joke
+\end{enumerate}
+
+\qn{45}
+The glass roof is important because
+
+\begin{enumerate}
+	\item It amplifies the guitar
+	\item It keeps rain off while allowing the scene to continue
+	\item It blocks all sound
+	\item It is mentioned as unsafe
+	\item It hides the busker
+\end{enumerate}
+
+\qn{46}
+Mara's final feeling is best described as
+
+\begin{enumerate}
+	\item Unchanged irritation
+	\item Quiet carry-over of the moment
+	\item Anger at the busker
+	\item Desire to become famous
+	\item Confusion about the rain
+\end{enumerate}
+
+\qn{47}
+The passage's main theme is
+
+\begin{enumerate}
+	\item Cheating on homework
+	\item Human attention exchanged generously
+	\item The history of arcades
+	\item Why buses are late
+	\item Museum research
+\end{enumerate}
+
+\vspace{0.3cm}\noindent\textbf{Questions 48--50 refer to language and grammar.}
+\qn{48}
+Which word is spelled correctly?
+
+\begin{enumerate}
+	\item accomodate
+	\item accommodate
+	\item acommodate
+	\item accomodation
+	\item accommadate
+\end{enumerate}
+
+\qn{49}
+Which revision best reduces wordiness?
+
+\begin{enumerate}
+	\item Due to the fact that it was raining, we stayed.
+	\item Because it was raining, we stayed.
+	\item On account of rain being present, we stayed.
+	\item Seeing as how it was raining, we stayed.
+	\item The reason was because of rain, so we stayed.
+\end{enumerate}
+
+\qn{50}
+Which sentence is punctuated correctly?
+
+\begin{enumerate}
+	\item Students who arrive late, must sign in.
+	\item Students, who arrive late must sign in.
+	\item Students who arrive late must sign in.
+	\item Students who arrive late must, sign in.
+	\item Students who arrive late must sign, in.
+\end{enumerate}
+
+\ariseendsec{READING COMPREHENSION SECTION}
+
+\fancyhead[R]{\small\textit{Section 4: Verbal Reasoning}}
+\sectionbanner{SECTION 4: VERBAL REASONING}
+\sectioninfo{30 minutes}{60 questions}{NOT permitted}
+\textbf{Instructions:} Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+\vspace{0.2cm}
+
+\qn{1}
+\textbf{DOCTOR} is to \textbf{HOSPITAL} as \textbf{TEACHER} is to:
+
+\begin{enumerate}
+	\item school
+	\item hospital
+	\item library
+	\item office
+	\item kitchen
+\end{enumerate}
+
+\qn{2}
+Synonym for \textbf{BRISK}:
+
+\begin{enumerate}
+	\item slow
+	\item lively
+	\item heavy
+	\item silent
+	\item gloomy
+\end{enumerate}
+
+\qn{3}
+Antonym for \textbf{SCARCE}:
+
+\begin{enumerate}
+	\item rare
+	\item plentiful
+	\item thin
+	\item fragile
+	\item hidden
+\end{enumerate}
+
+\qn{4}
+\textbf{KEY} is to \textbf{LOCK} as \textbf{PASSWORD} is to:
+
+\begin{enumerate}
+	\item door
+	\item account
+	\item screen
+	\item letter
+	\item bank
+\end{enumerate}
+
+\qn{5}
+Odd one out:
+
+\begin{enumerate}
+	\item violin
+	\item cello
+	\item flute
+	\item viola
+	\item double bass
+\end{enumerate}
+
+\qn{6}
+Complete: IMPossible, IMmature, IM\_\_\_\_
+
+\begin{enumerate}
+	\item polite
+	\item mortal
+	\item perfect
+	\item patient
+	\item partial
+\end{enumerate}
+
+\qn{7}
+\textbf{AUTHOR} is to \textbf{BOOK} as \textbf{COMPOSER} is to:
+
+\begin{enumerate}
+	\item concert
+	\item symphony
+	\item audience
+	\item piano
+	\item theatre
+\end{enumerate}
+
+\qn{8}
+Most similar to \textbf{METICULOUS}:
+
+\begin{enumerate}
+	\item careless
+	\item precise
+	\item rapid
+	\item noisy
+	\item hostile
+\end{enumerate}
+
+\qn{9}
+If CLOUD is coded as DMPVE, how is STORM coded?
+
+\begin{enumerate}
+	\item TUSP N
+	\item TUSPN
+	\item TUQNO
+	\item TUPSN
+	\item TUSPO
+\end{enumerate}
+
+\qn{10}
+Sentence completion: Despite the \_\_\_\_ forecast, the picnic went ahead.
+
+\begin{enumerate}
+	\item stormy
+	\item promising
+	\item uncertain
+	\item severe
+	\item gloomy
+\end{enumerate}
+
+\qn{11}
+\textbf{HOT} is to \textbf{COLD} as \textbf{SHALLOW} is to:
+
+\begin{enumerate}
+	\item deep
+	\item wide
+	\item empty
+	\item dark
+	\item smooth
+\end{enumerate}
+
+\qn{12}
+Odd one out:
+
+\begin{enumerate}
+	\item rectangle
+	\item square
+	\item rhombus
+	\item triangle
+	\item parallelogram
+\end{enumerate}
+
+\qn{13}
+Synonym for \textbf{ALLEVIATE}:
+
+\begin{enumerate}
+	\item worsen
+	\item ease
+	\item ignore
+	\item collect
+	\item divide
+\end{enumerate}
+
+\qn{14}
+\textbf{PILOT} is to \textbf{COCKPIT} as \textbf{CAPTAIN} is to:
+
+\begin{enumerate}
+	\item ship
+	\item crew
+	\item harbour
+	\item map
+	\item sail
+\end{enumerate}
+
+\qn{15}
+Anagram of \textbf{LISTEN} that names a silent thing:
+
+\begin{enumerate}
+	\item enlist
+	\item silent
+	\item inlets
+	\item tinsel
+	\item elints
+\end{enumerate}
+
+\qn{16}
+Which word does not belong?
+
+\begin{enumerate}
+	\item benevolent
+	\item kind
+	\item cruel
+	\item compassionate
+	\item humane
+\end{enumerate}
+
+\qn{17}
+Complete analogy: \textbf{PAGE} is to \textbf{BOOK} as \textbf{STEP} is to \_\_\_\_
+
+\begin{enumerate}
+	\item door
+	\item stair
+	\item floor
+	\item wall
+	\item roof
+\end{enumerate}
+
+\qn{18}
+Antonym for \textbf{VERBOSE}:
+
+\begin{enumerate}
+	\item wordy
+	\item concise
+	\item loud
+	\item formal
+	\item lengthy
+\end{enumerate}
+
+\qn{19}
+If $A=1$, $B=2$\ldots$Z=26$, sum of \textbf{ARC}?
+
+\begin{enumerate}
+	\item 22
+	\item 24
+	\item 26
+	\item 28
+	\item 30
+\end{enumerate}
+
+\qn{20}
+\textbf{FRAGILE} is to \textbf{HANDLE CAREFULLY} as \textbf{PERISHABLE} is to:
+
+\begin{enumerate}
+	\item refrigerate
+	\item celebrate
+	\item ignore
+	\item display
+	\item freeze
+\end{enumerate}
+
+\qn{21}
+Word picture: \begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.28\textwidth]\centering\large\textbf{TOO}\\\textbf{LITTLE}\\\textbf{TIME}\end{tcolorbox} Which phrase?
+
+\begin{enumerate}
+	\item plenty of time
+	\item not enough time
+	\item exactly on time
+	\item time to spare
+	\item wasting time
+\end{enumerate}
+
+\qn{22}
+Sentence: The committee \_\_\_\_ its decision after lengthy debate.
+
+\begin{enumerate}
+	\item made
+	\item maked
+	\item have made
+	\item making
+	\item makes
+\end{enumerate}
+
+\qn{23}
+\textbf{OPTIMIST} is to \textbf{HOPEFUL} as \textbf{PESSIMIST} is to:
+
+\begin{enumerate}
+	\item cheerful
+	\item doubtful
+	\item silent
+	\item wealthy
+	\item active
+\end{enumerate}
+
+\qn{24}
+Odd one out:
+
+\begin{enumerate}
+	\item ocean
+	\item river
+	\item lake
+	\item desert
+	\item stream
+\end{enumerate}
+
+\qn{25}
+Code: $\heartsuit\,\square\,\triangle$ = ``Cats like milk.''; $\triangle\,\heartsuit$ = ``Milk is white.'' What is $\triangle$?
+
+\begin{enumerate}
+	\item Cats
+	\item Like
+	\item Milk
+	\item Is
+	\item White
+\end{enumerate}
+
+\qn{26}
+Synonym for \textbf{ABRUPT}:
+
+\begin{enumerate}
+	\item sudden
+	\item gentle
+	\item lengthy
+	\item polite
+	\item steady
+\end{enumerate}
+
+\qn{27}
+\textbf{SCULPTOR} is to \textbf{STATUE} as \textbf{POET} is to:
+
+\begin{enumerate}
+	\item paper
+	\item verse
+	\item voice
+	\item stage
+	\item ink
+\end{enumerate}
+
+\qn{28}
+Which pair is closest in meaning?
+
+\begin{enumerate}
+	\item begin / commence
+	\item begin / end
+	\item begin / stall
+	\item begin / ruin
+	\item begin / hide
+\end{enumerate}
+
+\qn{29}
+Rearrange the letters of \textbf{RESCUE} to name a verb meaning ``make safe''.
+
+\begin{enumerate}
+	\item secure
+	\item rescue
+	\item cereus
+	\item ceruse
+	\item recuse
+\end{enumerate}
+
+\qn{30}
+Complete: She is \_\_\_\_ than her older brother.
+
+\begin{enumerate}
+	\item tall
+	\item taller
+	\item tallest
+	\item more tall
+	\item most tall
+\end{enumerate}
+
+\qn{31}
+\textbf{QUESTION} is to \textbf{ANSWER} as \textbf{PROBLEM} is to:
+
+\begin{enumerate}
+	\item solution
+	\item mystery
+	\item delay
+	\item noise
+	\item argument
+\end{enumerate}
+
+\qn{32}
+Odd one out:
+
+\begin{enumerate}
+	\item microphone
+	\item thermometer
+	\item barometer
+	\item speedometer
+	\item odometer
+\end{enumerate}
+
+\qn{33}
+Antonym for \textbf{TRANSPARENT}:
+
+\begin{enumerate}
+	\item clear
+	\item opaque
+	\item obvious
+	\item open
+	\item bright
+\end{enumerate}
+
+\qn{34}
+\textbf{HARVEST} is to \textbf{AUTUMN} as \textbf{PLANTING} is to:
+
+\begin{enumerate}
+	\item spring
+	\item winter
+	\item summer
+	\item evening
+	\item harvest
+\end{enumerate}
+
+\qn{35}
+Bridge: \textbf{CON \_ \_ \_ ION}
+
+\begin{enumerate}
+	\item VEN
+	\item TRA
+	\item CRE
+	\item DUC
+	\item STR
+\end{enumerate}
+
+\qn{36}
+Most similar to \textbf{RESILIENT}:
+
+\begin{enumerate}
+	\item fragile
+	\item tough
+	\item lazy
+	\item noisy
+	\item bitter
+\end{enumerate}
+
+\qn{37}
+If NORTH becomes OPVUI, EAST becomes?
+
+\begin{enumerate}
+	\item FBTU
+	\item GCBU
+	\item GDTU
+	\item FBTV
+	\item GCTU
+\end{enumerate}
+
+\qn{38}
+Sentence logic: All poets read. Some readers write. Which must be true?
+
+\begin{enumerate}
+	\item All writers are poets
+	\item Some who read may write
+	\item No poets write
+	\item All readers are poets
+	\item Some poets never read
+\end{enumerate}
+
+\qn{39}
+\textbf{MINOR} is to \textbf{MAJOR} as \textbf{INFERIOR} is to:
+
+\begin{enumerate}
+	\item superior
+	\item equal
+	\item average
+	\item junior
+	\item outer
+\end{enumerate}
+
+\qn{40}
+Which word completes both: \_\_\_\_ mail and \_\_\_\_ pain?
+
+\begin{enumerate}
+	\item chain
+	\item post
+	\item back
+	\item air
+	\item stamp
+\end{enumerate}
+
+\qn{41}
+Synonym for \textbf{DILIGENT}:
+
+\begin{enumerate}
+	\item lazy
+	\item hardworking
+	\item careless
+	\item noisy
+	\item proud
+\end{enumerate}
+
+\qn{42}
+Ranking: Eva is faster than Finn. Finn is faster than Gia. Hal is slower than Gia. Who is fastest?
+
+\begin{enumerate}
+	\item Eva
+	\item Finn
+	\item Gia
+	\item Hal
+	\item Eva and Finn tie
+\end{enumerate}
+
+\qn{43}
+\textbf{CAMERA} is to \textbf{PHOTOGRAPH} as \textbf{TELESCOPE} is to:
+
+\begin{enumerate}
+	\item observation
+	\item star image
+	\item darkness
+	\item lens
+	\item orbit
+\end{enumerate}
+
+\qn{44}
+Odd one out:
+
+\begin{enumerate}
+	\item synonym
+	\item antonym
+	\item homonym
+	\item acronym
+	\item polygon
+\end{enumerate}
+
+\qn{45}
+Code puzzle: 2$\heartsuit$ = 10; 3$\heartsuit$ = 15; 5$\heartsuit$ = ?
+
+\begin{enumerate}
+	\item 20
+	\item 25
+	\item 30
+	\item 35
+	\item 40
+\end{enumerate}
+
+\qn{46}
+Complete: Neither the coach nor the players \_\_\_\_ ready.
+
+\begin{enumerate}
+	\item was
+	\item were
+	\item is
+	\item are
+	\item be
+\end{enumerate}
+
+\qn{47}
+\textbf{EXPAND} is to \textbf{CONTRACT} as \textbf{ASCEND} is to:
+
+\begin{enumerate}
+	\item climb
+	\item descend
+	\item rise
+	\item float
+	\item enter
+\end{enumerate}
+
+\qn{48}
+Anagram of \textbf{REACT} naming a stage worker:
+
+\begin{enumerate}
+	\item trace
+	\item caret
+	\item react
+	\item cater
+	\item crate
+\end{enumerate}
+
+\qn{49}
+Most opposite of \textbf{BREVITY}:
+
+\begin{enumerate}
+	\item shortness
+	\item lengthiness
+	\item clarity
+	\item silence
+	\item speed
+\end{enumerate}
+
+\qn{50}
+\textbf{ARCHITECT} is to \textbf{BLUEPRINT} as \textbf{CHEF} is to:
+
+\begin{enumerate}
+	\item kitchen
+	\item recipe
+	\item meal
+	\item restaurant
+	\item oven
+\end{enumerate}
+
+\qn{51}
+Which sentence is best?
+
+\begin{enumerate}
+	\item Me and him went to the debate.
+	\item Him and I went to the debate.
+	\item He and I went to the debate.
+	\item I and he went to the debate.
+	\item He and me went to the debate.
+\end{enumerate}
+
+\qn{52}
+Synonym for \textbf{FEASIBLE}:
+
+\begin{enumerate}
+	\item impossible
+	\item achievable
+	\item fragile
+	\item ancient
+	\item hostile
+\end{enumerate}
+
+\qn{53}
+Dictionary order: which comes first?
+
+\begin{enumerate}
+	\item bridge
+	\item bridle
+	\item brief
+	\item bright
+	\item bring
+\end{enumerate}
+
+\qn{54}
+\textbf{FILTER} is to \textbf{WATER} as \textbf{SIEVE} is to:
+
+\begin{enumerate}
+	\item flour
+	\item fire
+	\item sound
+	\item cloth
+	\item stone
+\end{enumerate}
+
+\qn{55}
+Alien: \textit{Tel mora} = ``I run''; \textit{Ven mora} = ``You run''; \textit{Tel sara} = ``I jump''. ``You jump''?
+
+\begin{enumerate}
+	\item Ven sara
+	\item Tel ven
+	\item Sara ven
+	\item Ven tel
+	\item Mora sara
+\end{enumerate}
+
+\qn{56}
+Antonym for \textbf{HASTY}:
+
+\begin{enumerate}
+	\item quick
+	\item deliberate
+	\item rapid
+	\item swift
+	\item sudden
+\end{enumerate}
+
+\qn{57}
+Complete analogy: \textbf{CIRCLE} is to \textbf{SPHERE} as \textbf{SQUARE} is to:
+
+\begin{enumerate}
+	\item cube
+	\item triangle
+	\item line
+	\item cone
+	\item pyramid
+\end{enumerate}
+
+\qn{58}
+Which does not fit?
+
+\begin{enumerate}
+	\item whisper
+	\item murmur
+	\item shout
+	\item mutter
+	\item mumble
+\end{enumerate}
+
+\qn{59}
+\textbf{GENEROUS} is to \textbf{STINGY} as \textbf{TRANSPARENT} is to:
+
+\begin{enumerate}
+	\item clear
+	\item secretive
+	\item open
+	\item honest
+	\item visible
+\end{enumerate}
+
+\qn{60}
+Make the best sentence from: \textit{innovation / drives / sustainable / modern / technology}. First letter of the \textbf{last} word?
+
+\begin{enumerate}
+	\item Y
+	\item N
+	\item G
+	\item T
+	\item E
+\end{enumerate}
+
+\ariseendsec{VERBAL REASONING SECTION}
+
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 5}}
+\fancyhead[R]{\small\textit{Section 5: Persuasive Writing}}
+\sectionbanner{SECTION 5: PERSUASIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+\begin{tcolorbox}[colback=white,colframe=ariseblack,arc=2mm,boxrule=1pt]
+\textbf{\large BACKGROUND INFORMATION}\\[0.2cm]
+\small
+Some education departments are debating a \textbf{four-day school week} for secondary students: students would attend school four days per week with \textbf{longer daily hours}, instead of five shorter days.
+
+Supporters argue that longer blocks allow deeper focus on complex subjects, reduce daily transitions that waste learning time, and give families an extra day for appointments, sport, part-time work or rest. Some rural schools note transport savings when buses run four days instead of five.
+
+Critics worry that longer days may reduce concentration, especially for younger adolescents, and that childcare costs could rise for families who work five days a week. Teachers' unions question whether lesson planning and marking would be squeezed, and whether sport, music and clubs would lose after-school time.
+
+Pilot schools report mixed results: improved attendance in some cases, but also complaints about fatigue in later periods. Researchers say outcomes depend on how timetables, breaks and homework are redesigned --- not on the change alone.
+\end{tcolorbox}
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+\centering\textbf{\large WRITING TASK}\\[0.2cm]
+\large\textit{``Secondary schools should adopt a four-day school week with longer daily hours.''}\\[0.2cm]
+\normalsize Write a persuasive piece \textbf{either for or against} this statement.
+\end{tcolorbox}
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+\item State your position clearly in your opening paragraph
+\item Support your argument with at least \textbf{two distinct reasons}
+\item Acknowledge and counter at least one opposing viewpoint
+\item Aim for \textbf{200--280 words}
+\end{itemize}
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+\ariseendsec{PERSUASIVE WRITING SECTION}
+\fancyhead[R]{\small\textit{Section 6: Creative Writing}}
+\sectionbanner{SECTION 6: CREATIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+\centering\textbf{\large WRITING TASK}\\[0.2cm]
+\large\textit{Write a story that begins with:}\\[0.2cm]
+\large\textit{``The photograph in the drawer showed a place I had never visited, but my grandmother swore I had.''}\\[0.2cm]
+\normalsize Continue the story in any direction you choose.
+\end{tcolorbox}
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+\item Begin with the exact opening sentence provided
+\item Use paragraphs and varied sentence lengths
+\item Aim for \textbf{200--280 words}
+\end{itemize}
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+\begin{center}
+\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=0.88\textwidth,arc=2mm,boxrule=1.5pt]
+\color{white}\centering\large\textbf{END OF EXAM SET 5}\\[0.15cm]
+\normalsize\textit{You have completed all six sections. Please review your work.}\\[0.1cm]
+\small\textit{ARise Tutoring Practice Exam Package\ \ |\ \ \textcopyright\ ARise Tutoring 2026}
+\end{tcolorbox}
+\end{center}
+\end{document}

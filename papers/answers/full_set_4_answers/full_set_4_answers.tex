@@ -1,0 +1,314 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{amsmath,amssymb}
+\usepackage{array,booktabs,longtable}
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+\definecolor{flagred}{RGB}{150,0,0}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+
+\newcommand{\anssec}[1]{%
+  \vspace{0.5cm}
+  \begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=\textwidth,arc=0mm,boxrule=0pt,top=4pt,bottom=4pt]
+    \color{white}\Large\textbf{#1}
+  \end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\openanstable}{%
+  \begin{longtable}{|>{\raggedright\arraybackslash}p{1.5cm}|>{\centering\arraybackslash}p{1.5cm}|>{\raggedright\arraybackslash}p{12.2cm}|}
+    \hline
+    \textbf{Question} & \textbf{Answer} & \textbf{Explanation} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{Question} & \textbf{Answer} & \textbf{Explanation} \\
+    \hline
+    \endhead
+    \hline
+    \endfoot
+    \hline
+    \endlastfoot
+}
+\newcommand{\closeanstable}{%
+  \end{longtable}
+}
+
+% Flag for flawed/ambiguous source questions (no reliable listed answer).
+\newcommand{\flag}[1]{{\small\textcolor{flagred}{\textbf{[TYPO]}\ #1}}}
+
+\begin{document}
+\thispagestyle{empty}
+\vspace*{0.5cm}
+\begin{center}
+{\Large\textbf{ARISE TUTORING}}\\[0.2cm]
+{\LARGE\textbf{ANSWER KEY --- EXAM SET 4}}\\[0.15cm]
+{\large Practice Exam Set 4}
+\end{center}
+\vspace{0.6cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1pt]
+This answer key lists the correct multiple-choice answers (A--E) for Sections 1--4, with a worked solution for every question. Sections 5--6 include guidance for reviewing your writing responses.
+\end{tcolorbox}
+\newpage
+\raggedright
+
+% ============================================================
+\anssec{Section 1: Mathematics}
+\openanstable
+Q1 & \textbf{C} & {\small Regular pentagon: $5\times9.2=46.0$\,cm.} \\ \hline
+Q2 & \textbf{C} & {\small $108\times\$35+72\times\$22=\$3780+\$1584=\$5364$.} \\ \hline
+Q3 & & \flag{Correct answer not listed. Arrival in Brisbane time $=$ Tue 8:45\,pm $+\,9\!:\!30 =$ Wed 6:15\,am; Honolulu $=-20$\,h $=$ \textbf{10:15\,am Tuesday}.} \\ \hline
+Q4 & \textbf{C} & {\small Non-sugar carb $=24-19=5$\,g; $5/24=20.8\%\approx21\%$.} \\ \hline
+Q5 & \textbf{D} & {\small Values: $7\sqrt2\approx9.90>\frac{17}{2}=8.5>\sqrt{72}\approx8.49>8.4>3\sqrt7\approx7.94$.} \\ \hline
+Q6 & \textbf{A} & {\small $(3x-4)(2x+5)=6x^2+15x-8x-20=6x^2+7x-20$.} \\ \hline
+Q7 & \textbf{C} & {\small Hourly gains $5,4,8,4,2$\,km; steepest is hours 2--3 ($8$\,km).} \\ \hline
+Q8 & \textbf{A} & {\small $x^2-9x+20=(x-4)(x-5)$.} \\ \hline
+Q9 & \textbf{B} & {\small Speed $=378/4.5=84$\,km/h; $210/84=2.5$\,h.} \\ \hline
+Q10 & \textbf{C} & {\small $3.6\times0.25=0.9$.} \\ \hline
+Q11 & & \flag{No mode exists --- all ten leaves $12,15,18,20,23,26,29,31,34,37$ are distinct, so ``median $-$ mode'' is undefined. (Median $=24.5$.)} \\ \hline
+Q12 & & \flag{No integer solution. $5(2x-3)=3x+14\Rightarrow10x-15=3x+14\Rightarrow7x=29\Rightarrow x=\tfrac{29}{7}\approx4.14$.} \\ \hline
+Q13 & \textbf{C} & {\small $2\tfrac{6}{10}+1\tfrac{7}{10}=3\tfrac{13}{10}=4\tfrac{3}{10}$.} \\ \hline
+Q14 & \textbf{C} & {\small $\sqrt{50}+\sqrt{18}-\sqrt8=5\sqrt2+3\sqrt2-2\sqrt2=6\sqrt2$.} \\ \hline
+Q15 & \textbf{C} & {\small $A=\pi r^2=\pi(7)^2=49\pi$\,cm$^2$.} \\ \hline
+Q16 & \textbf{A} & {\small $6x^2-13x-5=(2x-5)(3x+1)$.} \\ \hline
+Q17 & & \flag{Correct answer not listed. $d=\sqrt{(4-(-2))^2+(-7-5)^2}=\sqrt{36+144}=\sqrt{180}=\mathbf{6\sqrt5}\approx13.4$.} \\ \hline
+Q18 & \textbf{A} & {\small Slope $2$; $1=2(4)+c\Rightarrow c=-7$; $y=2x-7$.} \\ \hline
+Q19 & \textbf{B} & {\small BALLOON has 7 letters, two O's: $P=\tfrac{2}{7}$.} \\ \hline
+Q20 & \textbf{C} & {\small Gap rate $24-18=6$\,km/h; in $0.75$\,h $=4.5$\,km.} \\ \hline
+Q21 & & \flag{Correct answer not listed. $p\!:\,y=-2x+6$, $q\!:\,y=x+2$; $-2x+6=x+2\Rightarrow x=\tfrac43,\,y=\tfrac{10}{3}$, i.e. $(1.33,3.33)$.} \\ \hline
+Q22 & \textbf{C} & {\small $120\times1.25=150$; $150\times0.84=\$126$.} \\ \hline
+Q23 & \textbf{A} & {\small Outer $15\times9=135$; pool $12\times6=72$; border $=135-72=63$\,m$^2$.} \\ \hline
+Q24 & \textbf{A} & {\small Co-interior with the $118^\circ$: $x=180-118=62^\circ$.} \\ \hline
+Q25 & & \flag{Correct value not listed. $2p+s=14,\ p+3s=13\Rightarrow5s=12\Rightarrow s=\$2.40$.} \\ \hline
+Q26 & \textbf{C} & {\small $14/3.5=4$\,km per cm; $8\times4=32$\,km.} \\ \hline
+Q27 & \textbf{C} & {\small Total $23$\,km over $5$\,h $=4.6$\,km/h.} \\ \hline
+Q28 & \textbf{C} & {\small $V=3.14\times3^2\times5=141.3\approx141$\,m$^3$.} \\ \hline
+Q29 & \textbf{C} & {\small $A=\tfrac12(8+14)\times5=55$\,cm$^2$.} \\ \hline
+Q30 & \textbf{C} & {\small Pre-GST $=88/1.1=\$80$.} \\ \hline
+Q31 & \textbf{E} & {\small $18\div3+4\times(4)^2-5=6+64-5=65$.} \\ \hline
+Q32 & \textbf{C} & {\small $\sum fx=47$, $\sum f=24$; mean $=47/24\approx1.96\approx2.0$.} \\ \hline
+Q33 & \textbf{B} & {\small $12\times13=156$; sum $=12+13=25$.} \\ \hline
+Q34 & \textbf{D} & {\small Profit $=75$; $75/250=30\%$.} \\ \hline
+Q35 & & \flag{No whole-number solution. $2\times\$42=\$84$; $\$182-\$84=\$98$; $98/28=\mathbf{3.5}$ children (impossible).} \\ \hline
+\closeanstable
+
+% ============================================================
+\anssec{Section 2: Numerical Reasoning}
+\openanstable
+Q1 & \textbf{B} & {\small 3\,yr ago Tara was $18$; Kai $=\tfrac13(18)=6$, so now $6+3=9$.} \\ \hline
+Q2 & \textbf{B} & {\small $5\times12=60$ worker-hours; $60/8=7.5$\,h.} \\ \hline
+Q3 & \textbf{B} & {\small $\times2-1$: $17\times2-1=33$.} \\ \hline
+Q4 & \textbf{C} & {\small Rows $-6,-4,-2$; column $12,8,4$; missing $=4$.} \\ \hline
+Q5 & \textbf{C} & {\small Multiples of 3 or 5 in 1--20: $\{3,5,6,9,10,12,15,18,20\}=9$; $P=\tfrac{9}{20}$.} \\ \hline
+Q6 & \textbf{D} & {\small Order Eli$>$Amir$>$Ben$>$Chen$>$Dana; shortest $=$ Dana.} \\ \hline
+Q7 & \textbf{C} & {\small Triangular: $1,3,6,10,15$; Layer 5 $=15$.} \\ \hline
+Q8 & \textbf{A} & {\small Only vowel I $\to$ next consonant J; HYBRID $\to$ HYBRJD.} \\ \hline
+Q9 & \textbf{C} & {\small Each entry $=$ above $+5$; $14+5=19$.} \\ \hline
+Q10 & \textbf{C} & {\small May 1 to Jun 17 $=47$ days; $47\bmod7=5$; Fri$+5=$ Wednesday.} \\ \hline
+Q11 & \textbf{B} & {\small 3 packs $=\$43.20$ (18 books); $\$6.80$ left buys 2 singles; $18+2=20$.} \\ \hline
+Q12 & \textbf{C} & {\small $\times2+3$: $25\times2+3=53$ (then $53\times2+3=109$).} \\ \hline
+Q13 & \textbf{C} & {\small Sums $5\times14=70$ then $6\times16=96$; sixth $=26$.} \\ \hline
+Q14 & \textbf{C} & {\small $24=11+13\Rightarrow$ the block is $13$ (and $18=7+11$, $42=18+24$).} \\ \hline
+Q15 & & \flag{Correct count not listed. 6:00\,am to 8:40\,pm $=880$\,min; $880/40=22$ gaps $\Rightarrow\mathbf{23}$ ferries.} \\ \hline
+Q16 & & \flag{Total with combos not listed. Tickets $2(\$22)+2(\$16)=\$76$; $+4(\$9)=\mathbf{\$112}$.} \\ \hline
+Q17 & & \flag{Correct total not listed. Students $18\times(\$13-\$2)=\$198$; teachers $2\times\$16=\$32$; total $=\mathbf{\$230}$.} \\ \hline
+Q18 & \textbf{B} & {\small Row $10,13,16$ ($+3$); missing $=13$.} \\ \hline
+Q19 & \textbf{A} & {\small P=5,L=2,A=8,N=1; PLAN $=5281$.} \\ \hline
+Q20 & \textbf{D} & {\small $L=8(1.2)=9.6$, $W=5(1.2)=6$; $P=2(9.6+6)=31.2$\,m.} \\ \hline
+Q21 & \textbf{E} & {\small $d=6$, $t_1=5$; terms $5,11,17,23,29,35$; sum $=120$.} \\ \hline
+Q22 & & \flag{Capacity not listed. $\tfrac34-\tfrac25=\tfrac{7}{20}$ of $C=36\Rightarrow C=\tfrac{720}{7}\approx\mathbf{102.9}$\,L.} \\ \hline
+Q23 & \textbf{C} & {\small Divisible by 4 and 6 $\Rightarrow$ by 12; $108$ to $288$: $24-9+1=16$.} \\ \hline
+Q24 & \textbf{B} & {\small $\square=8,\triangle=4$; $\square\times\triangle=32$.} \\ \hline
+Q25 & & {\small Earliest departure 6:30\,am: arrive 7:25\,am, take 11:25\,am return (\,$>$3\,h later), back well before 4:30\,pm. \flag{Item is loosely worded --- all morning departures satisfy the rule, so ``earliest'' is trivially 6:30\,am.}} \\ \hline
+Q26 & & \flag{Difference not listed. Morning crossings $55+55+50=160$\,min; afternoon $55+50=105$\,min; difference $=\mathbf{55}$\,min.} \\ \hline
+Q27 & \textbf{B} & {\small $1.20\times0.75=0.90\Rightarrow10\%$ decrease.} \\ \hline
+Q28 & \textbf{B} & {\small Add $+4,+6,+8,+10,+12$: $20+10=30$ (then $+12=42$).} \\ \hline
+Q29 & \textbf{B} & {\small $6a^2=294\Rightarrow a^2=49\Rightarrow a=7$\,cm.} \\ \hline
+Q30 & \textbf{C} & {\small C gets $20\%$; $0.20\times240=48$.} \\ \hline
+Q31 & \textbf{C} & {\small Middle $=75/3=25$; numbers $23,25,27$; largest $27$.} \\ \hline
+Q32 & \textbf{A} & {\small $53\bmod4=1\Rightarrow$ 1st symbol $\star$.} \\ \hline
+Q33 & \textbf{A} & {\small Rate: 1 cat $=$ 1 mouse/3\,min; 3 cats catch 100 mice in 100\,min.} \\ \hline
+Q34 & \textbf{C} & {\small Doubling: $56\times2=112$.} \\ \hline
+Q35 & \textbf{D} & {\small $4x-15=41\Rightarrow4x=56\Rightarrow x=14$.} \\ \hline
+Q36 & \textbf{C} & {\small Per game: Reyes $2.0$, Morgan $2.0$, Ali $21/8=2.6$, Cho $1.8$; highest Ali.} \\ \hline
+Q37 & & \flag{Correct average not listed. New $=21+2(2\cdot2+1)=31$ points over $10$ games $=\mathbf{3.1}$.} \\ \hline
+Q38 & \textbf{A} & {\small Loses $4\times6=24$\,min over 6\,h; shows $3{:}00-0{:}24=2{:}36$\,pm.} \\ \hline
+Q39 & \textbf{D} & {\small $3!=6$ arrangements.} \\ \hline
+Q40 & & \flag{Correct area not listed. $l+w=27$, $l=2w+3\Rightarrow w=8,l=19$; area $=8\times19=\mathbf{152}$\,cm$^2$.} \\ \hline
+Q41 & & \flag{$R<B<G$ with $R<Y<G$ leaves Yellow either side of Blue, so the middle of the row is undetermined.} \\ \hline
+Q42 & \textbf{C} & {\small $450$ in $30$\,min $=900$/h; $\times2=1800$.} \\ \hline
+Q43 & \textbf{C} & {\small First $\div$ third $=$ second: $60/6=10$.} \\ \hline
+Q44 & \textbf{C} & {\small Green $=5$ parts $=24\Rightarrow1$ part $=4.8$; total $10$ parts $=48$.} \\ \hline
+Q45 & & \flag{All digits ($1,3,5,7$) are odd, so no even number is possible; largest number is $7531$.} \\ \hline
+Q46 & \textbf{E} & {\small $47+74=121$.} \\ \hline
+Q47 & \textbf{C} & {\small After 5 wk $=160$; halve thrice: $160\to80\to40\to20$\,cm at wk 2.} \\ \hline
+Q48 & \textbf{D} & {\small $a+b=11$, $a-b=3\Rightarrow a=7,b=4$; number $74$.} \\ \hline
+Q49 & \textbf{D} & {\small $3\times3$ grid: $9+4+1=14$ squares.} \\ \hline
+Q50 & \textbf{C} & {\small Cost $2(18)+3(12)=\$72$ over $5$\,kg $=\$14.40$/kg.} \\ \hline
+\closeanstable
+
+% ============================================================
+\anssec{Section 3: Reading Comprehension}
+\openanstable
+Q1 & \textbf{B} & {\small Entry 14: salted fish, six tins, supply boat turned back --- isolated, limited food.} \\ \hline
+Q2 & \textbf{A} & {\small Counting ropes ``older than reason'' $=$ an ingrained, automatic habit.} \\ \hline
+Q3 & \textbf{B} & {\small The patient gannet ``shamed'' him --- endurance contrasting his struggle.} \\ \hline
+Q4 & \textbf{A} & {\small ``Some objects arrive as messages'' --- he preserves it for an unknown owner.} \\ \hline
+Q5 & \textbf{B} & {\small The ``thinner'' beam mirrors his post-storm exhaustion/depletion.} \\ \hline
+Q6 & \textbf{B} & {\small He signals ``all functional'' instead of asking personal questions --- duty over feeling.} \\ \hline
+Q7 & \textbf{A} & {\small Loud storms pass; quiet loneliness ``lasts longer'' --- isolation is harder.} \\ \hline
+Q8 & \textbf{B} & {\small The four-word entry captured his role ``I wished I had written myself.''} \\ \hline
+Q9 & \textbf{B} & {\small Entry 15: the boat shed door is carried off --- direct structural damage.} \\ \hline
+Q10 & \textbf{B} & {\small Dated log entries tracing the storm and its aftermath.} \\ \hline
+Q11 & \textbf{B} & {\small The foreign container hints at a wider human world reaching the island.} \\ \hline
+Q12 & \textbf{B} & {\small Calm sea, teaching the assistant --- quietly hopeful, reflective tone.} \\ \hline
+Q13 & \textbf{B} & {\small ``Exhales'' personifies the train as a slow, weary living thing.} \\ \hline
+Q14 & \textbf{B} & {\small Fog softens hard cranes into delicate ``origami'' shapes.} \\ \hline
+Q15 & \textbf{B} & {\small Counting twice ``as though numbers might anchor her'' --- routine for stability.} \\ \hline
+Q16 & \textbf{B} & {\small The fading tail-lamp is the last visible link to what is leaving.} \\ \hline
+Q17 & \textbf{B} & {\small ``Unsent goodbyes'' $=$ unexpressed emotional farewells.} \\ \hline
+Q18 & \textbf{B} & {\small Fog, departure, ``unsent goodbyes'' --- a melancholy mood.} \\ \hline
+Q19 & \textbf{A} & {\small ``The wind howled'' gives human action to wind --- personification.} \\ \hline
+Q20 & \textbf{B} & {\small Correct dialogue punctuation, commas inside split quote.} \\ \hline
+Q21 & \textbf{B} & {\small Correct spelling: \emph{hypothesis}.} \\ \hline
+Q22 & \textbf{B} & {\small ``Neither\dots nor'' takes the nearer subject (captain) $\Rightarrow$ singular \emph{was}.} \\ \hline
+Q23 & \textbf{B} & {\small Para 1: melatonin released later, shifting alertness to evening.} \\ \hline
+Q24 & \textbf{B} & {\small Para 2: hippocampus is the ``temporary storage area''.} \\ \hline
+Q25 & \textbf{B} & {\small Para 2: sleep improves recall by $20$--$40\%$ vs staying awake.} \\ \hline
+Q26 & \textbf{B} & {\small Para 3: amygdala more reactive, prefrontal cortex less effective.} \\ \hline
+Q27 & \textbf{B} & {\small Para 4: better attendance, fewer accidents, higher test scores.} \\ \hline
+Q28 & \textbf{B} & {\small Para 5: limiting caffeine after mid-afternoon supports melatonin.} \\ \hline
+Q29 & \textbf{B} & {\small Para 6: the ``try harder'' advice ``misunderstands the biology'' --- skeptical.} \\ \hline
+Q30 & \textbf{B} & {\small ``Consolidates'' $=$ combines and strengthens (memories).} \\ \hline
+Q31 & \textbf{B} & {\small Whole text links sleep to learning and emotional balance in teens.} \\ \hline
+Q32 & \textbf{B} & {\small Para 5: napping helps temporarily but is not a full substitute.} \\ \hline
+Q33 & \textbf{B} & {\small Para 6: ``treat sleep as part of study rather than an opponent of it.''} \\ \hline
+Q34 & \textbf{B} & {\small Para 2: losing 1--2\,h/night across a week reduces attention.} \\ \hline
+Q35 & \textbf{B} & {\small Purpose is to explain the science of teen sleep and learning.} \\ \hline
+Q36 & \textbf{B} & {\small Passage A: allow phones with clear rules / responsible-use teaching.} \\ \hline
+Q37 & \textbf{B} & {\small Passage B: even brief notifications fracture attention and disrupt lessons.} \\ \hline
+Q38 & \textbf{B} & {\small Both treat how phones are managed (rules / locking away) as central.} \\ \hline
+Q39 & \textbf{B} & {\small ``Switching costs'' $=$ time/focus lost returning to a task.} \\ \hline
+Q40 & \textbf{A} & {\small Passage A: verifying a fact ``in seconds'' supports learning.} \\ \hline
+Q41 & \textbf{B} & {\small Passage B: locking phones ``protects learning time'', not distrust.} \\ \hline
+Q42 & \textbf{D} & {\small Core disagreement: does classroom phone access help or harm learning.} \\ \hline
+Q43 & \textbf{B} & {\small Para 1: approach Control 3 from the east where contours spread gently.} \\ \hline
+Q44 & \textbf{A} & {\small Para 2: his compass bearing ``drifted'' and he sank into the marsh.} \\ \hline
+Q45 & \textbf{A} & {\small ``Plan was smart; compass check wasn't frequent'' --- both plan and navigation matter.} \\ \hline
+Q46 & \textbf{B} & {\small He is already ``mapping tomorrow's race'' --- ready to learn and retry.} \\ \hline
+Q47 & \textbf{B} & {\small ``On cloud nine'' $=$ delighted/confident.} \\ \hline
+Q48 & \textbf{B} & {\small Antonym of \emph{scarce} $=$ \emph{abundant} (others are near-synonyms).} \\ \hline
+Q49 & \textbf{B} & {\small ``She loves chess; and she teaches\dots'' --- a semicolon should not precede \emph{and}.} \\ \hline
+Q50 & \textbf{B} & {\small ``Tenacious'' $=$ stubbornly persistent.} \\ \hline
+\closeanstable
+
+% ============================================================
+\anssec{Section 4: Verbal Reasoning}
+\openanstable
+Q1 & \textbf{B} & {\small Correct spelling: \emph{committee}.} \\ \hline
+Q2 & \textbf{B} & {\small ABUNDANT $\approx$ plentiful.} \\ \hline
+Q3 & \textbf{B} & {\small A compass shows north; a calendar shows the date.} \\ \hline
+Q4 & \textbf{B} & {\small Oak, maple, birch are trees; \emph{elm} fits.} \\ \hline
+Q5 & \textbf{E} & {\small Order: capacity, \textbf{capsule}, captain, captive, capture --- 2nd is capsule.} \\ \hline
+Q6 & \textbf{B} & {\small ``BANAN'' lacks letters for \emph{banana}; others anagram to fruit.} \\ \hline
+Q7 & \textbf{B} & {\small Bottom$\to$top: History, Science, Poetry, Fiction, Art; 2nd $=$ Science.} \\ \hline
+Q8 & \textbf{B} & {\small Resilient $=$ able to recover and persist.} \\ \hline
+Q9 & \textbf{B} & {\small Stacked words read ``once upon a time''.} \\ \hline
+Q10 & \textbf{B} & {\small MITIGATE $\approx$ reduce/lessen.} \\ \hline
+Q11 & \textbf{A} & {\small Plu $=$ big, Ven $=$ cat $\Rightarrow$ ``big cat'' $=$ Plu Ven.} \\ \hline
+Q12 & & \flag{Two valid antonym pairs exist: 1\,\&\,2 (ancient/modern) \emph{and} 3\,\&\,5 (fragile/sturdy).} \\ \hline
+Q13 & \textbf{B} & {\small Sensible first step: ask when she ate and offer a safe snack.} \\ \hline
+Q14 & & \flag{Malformed bridge word. No listed 3-letter string makes both ``DEPOS\_\_\_'' and ``\_\_\_CHY'' into words; item needs rewriting.} \\ \hline
+Q15 & \textbf{A} & {\small Mapping gives ``Children play quietly'' $=\square\,\circledast\,\diamondsuit$.} \\ \hline
+Q16 & \textbf{E} & {\small Hammer is not a musical instrument.} \\ \hline
+Q17 & \textbf{B} & {\small Fragile/sturdy are opposites; transparent/\emph{opaque}.} \\ \hline
+Q18 & \textbf{B} & {\small Affirming the consequent --- Ravi \emph{might} be in the club, not certain.} \\ \hline
+Q19 & \textbf{B} & {\small ``The scientists carefully recorded the data.''} \\ \hline
+Q20 & \textbf{B} & {\small Stacked words read ``man overboard''.} \\ \hline
+Q21 & \textbf{C} & {\small CANDID $=$ frank/honest; \emph{evasive} is the opposite.} \\ \hline
+Q22 & \textbf{B} & {\small An architect works from a blueprint; an author from a \emph{manuscript}.} \\ \hline
+Q23 & \textbf{B} & {\small A pedal drives a bicycle; a rudder steers a \emph{boat}.} \\ \hline
+Q24 & \textbf{A} & {\small Each letter $+1$: STORM $\to$ TUPSN.} \\ \hline
+Q25 & \textbf{C} & {\small Synonyms: rapid --- swift.} \\ \hline
+Q26 & & \flag{Item says ``five students'' but names only four (Priya$<$Jess$<$Omar$<$Quinn). The unplaced fifth makes the middle undetermined; likely a typo for ``four''.} \\ \hline
+Q27 & \textbf{B} & {\small Opposite of EXPAND $=$ shrink.} \\ \hline
+Q28 & \textbf{E} & {\small Spreadsheet is not a landform.} \\ \hline
+Q29 & \textbf{B} & {\small A teacher works in a classroom; a surgeon in an \emph{operating theatre}.} \\ \hline
+Q30 & \textbf{B} & {\small New, previously unmentioned details make the account \emph{contradictory}.} \\ \hline
+Q31 & \textbf{A} & {\small (1) Lee$<$Ana and (2) Ana$<$Sam give Lee$<$Sam.} \\ \hline
+Q32 & \textbf{C} & {\small Anagram of LISTEN meaning ``silent'' $=$ \emph{silent}.} \\ \hline
+Q33 & \textbf{B} & {\small Humid/dry are opposites; nocturnal/\emph{active by day}.} \\ \hline
+Q34 & \textbf{D} & {\small ``They're planning to submit the project tomorrow.'' (they're $=$ they are).} \\ \hline
+Q35 & & \flag{Phrased as ``which fits'' but is an odd-one-out: sprint/jog/marathon/gallop are movement; \emph{whisper} is the misfit.} \\ \hline
+Q36 & \textbf{A} & {\small $2^2+5\times3=4+15=19$.} \\ \hline
+Q37 & \textbf{B} & {\small METICULOUS $\approx$ thorough.} \\ \hline
+Q38 & \textbf{A} & {\small Innovation yields invention; exploration yields \emph{discovery}.} \\ \hline
+Q39 & \textbf{B} & {\small Correct spelling: \emph{accommodate}.} \\ \hline
+Q40 & \textbf{B} & {\small $+2$ days each: Mon, Wed, Fri, \emph{Sunday}.} \\ \hline
+Q41 & \textbf{A} & {\small Generous $=$ giving; stingy $=$ selfish.} \\ \hline
+Q42 & \textbf{C} & {\small ``Although the heavy rain continued, the match finished.''} \\ \hline
+Q43 & \textbf{D} & {\small \emph{Gram} measures mass; the others measure length or volume.} \\ \hline
+Q44 & \textbf{A} & {\small Permit $\approx$ allow; prohibit $\approx$ \emph{forbid}.} \\ \hline
+Q45 & \textbf{B} & {\small A chapter is part of a book; a scene part of a \emph{play}.} \\ \hline
+Q46 & \textbf{A} & {\small Sen $=$ you, dren $=$ sleep $\Rightarrow$ ``You sleep'' $=$ Sen dren.} \\ \hline
+Q47 & \textbf{B} & {\small Antonym of CONCEAL $=$ reveal.} \\ \hline
+Q48 & \textbf{D} & {\small $Z<Y<X<W$; shortest $=$ Route Z.} \\ \hline
+Q49 & \textbf{B} & {\small Calm/agitated are opposites; orderly/\emph{chaotic}.} \\ \hline
+Q50 & & \flag{Both ``Students must remain quiet in the library'' and ``The explorers carefully photographed the ancient ruins'' are fully sensible.} \\ \hline
+Q51 & \textbf{B} & {\small PRAGMATIC $\approx$ practical.} \\ \hline
+Q52 & \textbf{B} & {\small Curator/archivist/registrar are collection roles; \emph{cataloguer} fits.} \\ \hline
+Q53 & \textbf{A} & {\small (1) Nina$>$Tom and (3) Tom$>$Sam give Nina$>$Sam.} \\ \hline
+Q54 & \textbf{A} & {\small A filter separates water; a sieve separates \emph{flour}.} \\ \hline
+Q55 & \textbf{B} & {\small LETHARGIC $=$ sluggish; \emph{energetic} is not similar.} \\ \hline
+Q56 & & \flag{Malformed. None of CLU/VEN/TRA/CRE/DUC gives an exact ``CON\_\_\_ION'' word (each needs an extra T/S, e.g. con\textbf{clu}sion, con\textbf{ven}tion). Item is ambiguous.} \\ \hline
+Q57 & \textbf{E} & {\small Microphone is not a measuring (-meter) instrument.} \\ \hline
+Q58 & \textbf{A} & {\small A question seeks an answer; a problem seeks a \emph{solution}.} \\ \hline
+Q59 & \textbf{A} & {\small Indulgent $=$ lenient; austere $=$ strict.} \\ \hline
+Q60 & \textbf{A} & {\small ``Modern technology drives sustainable global innovation''; last word \emph{innovation} $\to$ I.} \\ \hline
+\closeanstable
+
+% ============================================================
+\anssec{Section 5: Persuasive Writing --- Review Guide}
+\textbf{Prompt:} ``All Year 8 and Year 9 students should complete compulsory community service hours each term.'' Write a persuasive piece either for or against this statement, using the background information and your own ideas.
+
+\textbf{A strong response should:}
+\begin{itemize}
+  \item State a clear for/against position in the opening paragraph
+  \item Provide at least two distinct reasons, each developed with an example or evidence (e.g. empathy and community connection, or time pressure and transport inequity)
+  \item Acknowledge and rebut at least one opposing viewpoint
+  \item Use persuasive techniques (rhetorical questions, appeals, emotive but controlled language) and a logical paragraph structure
+  \item Aim for 200--280 words with accurate grammar, spelling and punctuation
+\end{itemize}
+
+% ============================================================
+\anssec{Section 6: Creative Writing --- Review Guide}
+\textbf{Prompt:} Write a story beginning with: ``The last train of the night left without us, but the platform lights stayed on.'' Develop characters, setting and at least one moment of tension or surprise.
+
+\textbf{A strong response should:}
+\begin{itemize}
+  \item Begin with the exact opening sentence provided
+  \item Establish character and the night-time platform setting through specific, sensory detail
+  \item Build a clear narrative arc with at least one moment of tension or surprise
+  \item Use paragraphs and varied sentence lengths for pace and effect
+  \item Show originality and a controlled, satisfying ending
+  \item Aim for 200--280 words with accurate grammar, spelling and punctuation
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,304 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{amsmath,amssymb}
+\usepackage{array,booktabs,longtable}
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+\definecolor{flagred}{RGB}{150,0,0}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+
+\newcommand{\anssec}[1]{%
+  \vspace{0.5cm}
+  \begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=\textwidth,arc=0mm,boxrule=0pt,top=4pt,bottom=4pt]
+    \color{white}\Large\textbf{#1}
+  \end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\openanstable}{%
+  \begin{longtable}{|>{\raggedright\arraybackslash}p{1.5cm}|>{\centering\arraybackslash}p{1.5cm}|>{\raggedright\arraybackslash}p{12.2cm}|}
+    \hline
+    \textbf{Question} & \textbf{Answer} & \textbf{Explanation} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{Question} & \textbf{Answer} & \textbf{Explanation} \\
+    \hline
+    \endhead
+    \hline
+    \endfoot
+    \hline
+    \endlastfoot
+}
+\newcommand{\closeanstable}{%
+  \end{longtable}
+}
+
+% Flag for flawed/ambiguous source questions (no reliable listed answer).
+\newcommand{\flag}[1]{{\small\textcolor{flagred}{\textbf{[TYPO]}\ #1}}}
+
+\begin{document}
+\thispagestyle{empty}
+\vspace*{0.5cm}
+\begin{center}
+{\Large\textbf{ARISE TUTORING}}\\[0.2cm]
+{\LARGE\textbf{ANSWER KEY --- EXAM SET 3}}\\[0.15cm]
+{\large Practice Exam Set 3}
+\end{center}
+\vspace{0.6cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1pt]
+This answer key lists the correct multiple-choice answers (A--E) for Sections 1--4, with a worked solution for every question. Sections 5--6 include guidance for reviewing your writing responses.
+\end{tcolorbox}
+\newpage
+\raggedright
+\anssec{Section 1: Mathematics}
+\openanstable
+Q1 & \textbf{C} & {\small $2^3\cdot2^2\cdot2^4\cdot2^2=2^{3+2+4+2}=2^{11}$} \\ \hline
+Q2 & \textbf{B} & {\small Remaining $\frac35$; give away $\frac14$ of it, so left $=\frac35\times\frac34=\frac{9}{20}$} \\ \hline
+Q3 & \textbf{B} & {\small $80\times1.15\times0.80=\$73.60$} \\ \hline
+Q4 & \textbf{C} & {\small $7{:}45\,\text{am}+2.5\,\text{h}=10{:}15$ am} \\ \hline
+Q5 & \textbf{C} & {\small $2(3)^2-(3)(-2)+(-2)^2=18+6+4=28$} \\ \hline
+Q6 & \textbf{D} & {\small Parts $5+3=8$; $96\div8=12$; larger $=5\times12=60$} \\ \hline
+Q7 & \textbf{C} & {\small Changes $+7,-4,+13,-7$; largest increase is April} \\ \hline
+Q8 & \textbf{C} & {\small $\frac{9}{12}+\frac{10}{12}-\frac{6}{12}=\frac{13}{12}$} \\ \hline
+Q9 & \textbf{D} & {\small $\frac{13800-12000}{12000}=\frac{1800}{12000}=15\%$} \\ \hline
+Q10 & \textbf{C} & {\small $a=5,\ d=4$; $T_{10}=5+9(4)=41$} \\ \hline
+Q11 & \textbf{C} & {\small $3x-12=2x+7\Rightarrow x=19$} \\ \hline
+Q12 & \textbf{C} & {\small $x=180-38-71=71^\circ$} \\ \hline
+Q13 & \textbf{C} & {\small $4a+3o=17,\ 2a+5o=19\Rightarrow a=2,\ o=3$; $a+o=\$5$} \\ \hline
+Q14 & \textbf{D} & {\small $45+52+48+61+54=260$} \\ \hline
+Q15 & \textbf{C} & {\small $V=\pi r^2h=\pi(3)^2(10)=90\pi$\,cm$^3$} \\ \hline
+Q16 & \textbf{B} & {\small $550\div1.10=\$500$} \\ \hline
+Q17 & \textbf{C} & {\small $5x+10-3x+12=32\Rightarrow 2x=10\Rightarrow x=5$} \\ \hline
+Q18 & \textbf{C} & {\small Co-interior angles on parallel lines sum to $180^\circ$; $y=180-118=62^\circ$} \\ \hline
+Q19 & \textbf{D} & {\small Need $1800-240=1560$\,L; $1560\div12=130$\,min $=2$h$10$m; $3{:}20+2{:}10=5{:}30$ pm} \\ \hline
+Q20 & \textbf{C} & {\small $\frac38\times96=36$} \\ \hline
+Q21 & \textbf{D} & {\small $2+4+\cdots+24=12\times13=156$} \\ \hline
+Q22 & \textbf{B} & {\small Midpoint $\left(\frac{2+8}{2},\frac{5+9}{2}\right)=(5,7)$} \\ \hline
+Q23 & \textbf{C} & {\small Other $=(100-40-25)\%=35\%$ of $420=147$} \\ \hline
+Q24 & \textbf{C} & {\small $\frac12(10+6)\times4=32$\,cm$^2$} \\ \hline
+Q25 & \textbf{C} & {\small Closing speed $150$\,km/h; $270\div150=1.8$\,h $=1$h$48$m; meet $10{:}48$ am} \\ \hline
+Q26 & \textbf{D} & {\small $(x+3)+(x-3)=2x$; at $x=7$, $=14$} \\ \hline
+Q27 & \textbf{D} & {\small $8\times25\,000=200\,000$\,cm $=2$\,km} \\ \hline
+Q28 & \textbf{C} & {\small Mean $=260\div5=52$} \\ \hline
+Q29 & \textbf{C} & {\small $d=\sqrt{12^2+5^2}=\sqrt{169}=13$\,cm} \\ \hline
+Q30 & \textbf{B} & {\small $120\times0.75\times0.90=\$81$} \\ \hline
+Q31 & \textbf{C} & {\small $\frac56\times\frac32=\frac{15}{12}=\frac54$} \\ \hline
+Q32 & \textbf{B} & {\small Integers $23,24$; product $=552$} \\ \hline
+Q33 & \textbf{C} & {\small $2(4\!\cdot\!5+4\!\cdot\!6+5\!\cdot\!6)=2(20+24+30)=148$\,cm$^2$} \\ \hline
+Q34 & \textbf{C} & {\small Profit $\frac{300-240}{240}=\frac{60}{240}=25\%$} \\ \hline
+Q35 & \textbf{C} & {\small $12a+8(240-a)=2320\Rightarrow 4a=400\Rightarrow a=100$} \\ \hline
+\closeanstable
+\anssec{Section 2: Numerical Reasoning}
+\openanstable
+Q1 & \textbf{C} & {\small $5\times2+3\times3=10+9=19$ pieces} \\ \hline
+Q2 & \textbf{D} & {\small Each column decreases by $9$ going down; $24-9=15$} \\ \hline
+Q3 & \textbf{C} & {\small Profit $\$0.60$ each; $540\div0.60=900$} \\ \hline
+Q4 & \textbf{C} & {\small $\times3$ each term; $12\times3=36$} \\ \hline
+Q5 & \textbf{A} & {\small Geelong has the highest occupied sale price ($\$580\,000$)} \\ \hline
+Q6 & \textbf{C} & {\small Highest $\$1750$, lowest $\$1300$; $1750:1300=35:26$} \\ \hline
+Q7 & \textbf{C} & {\small $\frac{3\times4\times5}{3+4+5}=\frac{60}{12}=5$} \\ \hline
+Q8 & \textbf{C} & {\small $220\times5\times8=8800$\,g $=8.8$\,kg} \\ \hline
+Q9 & \textbf{D} & {\small Each row sums to $24$; $7+9+?=24\Rightarrow?=8$} \\ \hline
+Q10 & \textbf{A} & {\small $P{=}6,L{=}2,A{=}4,N{=}1,T{=}7$, so PLANT $=62417$} \\ \hline
+Q11 & \textbf{C} & {\small Ten numbers sum $90$; $90+12+14+16+x=14\times11=154\Rightarrow x=22$} \\ \hline
+Q12 & \textbf{C} & {\small First $\div$ third $=$ middle; $48\div6=8$} \\ \hline
+Q13 & \textbf{C} & {\small Perimeter $5.4+4.1+3.5=13.0$\,km; $\times5=65.0$\,km} \\ \hline
+Q14 & \textbf{E} & {\small Contour grid (tiers $16/14/12$): $\bullet=14$, $\blacksquare=16$, $\blacktriangle=12$, $\diamondsuit=16$; sum $=58$} \\ \hline
+Q15 & & \flag{$5+7t=96-4t\Rightarrow 11t=91\Rightarrow t=91/11\approx8.27$\,min (non-integer); level $\approx62.9$, not exactly $63$.} \\ \hline
+Q16 & \textbf{B} & {\small $d=7$, so terms $-12,-5,2,9,16,23,30$; sum $=63$} \\ \hline
+Q17 & \textbf{C} & {\small Perfect squares; missing $=7^2=49$} \\ \hline
+Q18 & \textbf{E} & {\small Tram leaves $10{:}15$ actual; leave home $9{:}47$ actual; fast clock reads $9{:}52$} \\ \hline
+Q19 & & \flag{Leading $8$ is inconsistent with differences $5,6,7,8$; the $+1$ diff rule gives $?=11$, but the sequence is over-determined.} \\ \hline
+Q20 & & \flag{No clean grid rule yields a listed value; lower-right $=12+7=19$ is the best partial reading.} \\ \hline
+Q21 & \textbf{D} & {\small $9417-3626=5791$, so $\heartsuit=7$} \\ \hline
+Q22 & \textbf{B} & {\small $3x{+}1{=}13\Rightarrow x{=}4$: $4\times20$c $+\,8\times10$c $+\,\$1=0.80+0.80+1.00=\$2.60$} \\ \hline
+Q23 & \textbf{D} & {\small Differences $16,28,56,112$; $111+112=223$} \\ \hline
+Q24 & \textbf{A} & {\small $960\div80=\$12$ per unit at every order size} \\ \hline
+Q25 & \textbf{B} & {\small Each paying unit pays $\$12+\$3=\$15$, so $I=15P$} \\ \hline
+Q26 & & \flag{$\blacktriangleright+\circ=6$, $\blacktriangleright-\circ=2$ gives $\blacktriangleright=4$, $\circ=2$, but $\blacktriangleright\times\circ=8\neq17$; no integer solution.} \\ \hline
+Q27 & \textbf{A} & {\small Numbers $+4,+5,+6,+7\to28$; letters $J,N,S\to Y$: ``Y and 28''} \\ \hline
+Q28 & \textbf{E} & {\small Shared letters D,O,T; $6$ of the $8$ cards qualify $=\frac34$} \\ \hline
+Q29 & \textbf{C} & {\small Missing cells $18,19,20,26$ sum to $83$} \\ \hline
+Q30 & & \flag{4-wide pyramid: apex $=64$ when summed upward, not listed; sum of base $=32$.} \\ \hline
+Q31 & \textbf{C} & {\small $24,26,28,30$; largest $=30$} \\ \hline
+Q32 & \textbf{C} & {\small Bottom row $=$ top squared; $8^2=64$} \\ \hline
+Q33 & \textbf{C} & {\small $292\div4+1=74$ poles} \\ \hline
+Q34 & \textbf{C} & {\small $40\times1.55=\$62$} \\ \hline
+Q35 & \textbf{E} & {\small $a_n=a_{n-1}^2+1$: $677^2+1=458\,330$} \\ \hline
+Q36 & \textbf{C} & {\small $48\div0.95^3\approx56$\,sec} \\ \hline
+Q37 & \textbf{C} & {\small Only chess $10$, only robotics $8$, both $8$ $=26$; neither $=40-26=14$} \\ \hline
+Q38 & \textbf{A} & {\small $63$ is the only multiple of $3$} \\ \hline
+Q39 & & \flag{No single rule fits all three triangles consistently; $*=9$ under the partial reading shown in the examples.} \\ \hline
+Q40 & \textbf{A} & {\small Row 2: $?=17$ (between $15$ and $19$); row 1: $*=27$ ($+4$ from $23$)} \\ \hline
+Q41 & \textbf{A} & {\small ``icy'' $=2+4+4=10$, the lowest total} \\ \hline
+Q42 & \textbf{A} & {\small Each step doubles; $*=96$, $?=96$, $\#=96$} \\ \hline
+Q43 & & \flag{Printed sequence ($35,49,63$) contradicts ``centre $\times$ position''; by the stated rule $7\times2=14$.} \\ \hline
+Q44 & \textbf{B} & {\small $1+4+9+16+25+36=91$} \\ \hline
+Q45 & \textbf{C} & {\small Reading $5$\,h of a $15$\,h non-sleeping day $=\frac{5}{15}=\frac13$} \\ \hline
+Q46 & & \flag{Interleaved odd/even terms do not form one clean pattern; missing term $=25$ under the $+3$ odd-position subsequence.} \\ \hline
+Q47 & \textbf{D} & {\small Top $=$ product of bases; $12\times13=156$} \\ \hline
+Q48 & \textbf{C} & {\small $8n+6n=14n=154\Rightarrow n=11$ of each} \\ \hline
+Q49 & & \flag{Column-1 rule is unclear; each row $\times4$ gives $?=80$ and $\#=5$.} \\ \hline
+Q50 & & \flag{$b+4c=11$ with $\$5$, $\$2$, $\$1$ coins: $c=1$ or $c=2$ both work.} \\ \hline
+\closeanstable
+\anssec{Section 3: Reading Comprehension}
+\openanstable
+Q1 & \textbf{B} & {\small Para 1: Marius ``mended clocks for half the county'' across many timepiece types.} \\ \hline
+Q2 & \textbf{B} & {\small Para 2: she said ``something on the bench was unfinished.''} \\ \hline
+Q3 & \textbf{A} & {\small The chronometer is a client repair ``due December'', linking her to his obligations.} \\ \hline
+Q4 & \textbf{A} & {\small Precise results come from careful, sustained effort.} \\ \hline
+Q5 & \textbf{B} & {\small Mastery of his craft cannot be reached in three weeks.} \\ \hline
+Q6 & \textbf{D} & {\small Para 5: a ``dull scrape'' twice, then a steady tick --- hard at first, then effective.} \\ \hline
+Q7 & \textbf{A} & {\small ``Sailed by the stars'' shows he values, and will wait for, careful work.} \\ \hline
+Q8 & \textbf{B} & {\small Metaphorical ``hinge'': his craft connected generations, not literal doors.} \\ \hline
+Q9 & \textbf{B} & {\small The visitors show his quiet influence on many ordinary lives.} \\ \hline
+Q10 & \textbf{B} & {\small She wants a visible reminder of the standard she is trying to meet.} \\ \hline
+Q11 & \textbf{C} & {\small The ``bright chill that makes metal gleam'' creates a clear, quietly hopeful mood.} \\ \hline
+Q12 & \textbf{C} & {\small Final para: she begins accepting both loss and her own emerging capability.} \\ \hline
+Q13 & \textbf{C} & {\small Portrays a young person carrying a craft forward under loss and a deadline.} \\ \hline
+Q14 & \textbf{B} & {\small ``Holding its breath'' = stillness at dawn, not breathlessness or crowding.} \\ \hline
+Q15 & \textbf{B} & {\small Cold tea and folded timetable imply someone expected is absent.} \\ \hline
+Q16 & \textbf{A} & {\small ``Single current'' stresses uninterrupted collective movement.} \\ \hline
+Q17 & \textbf{A} & {\small The father no longer makes the remembered journey.} \\ \hline
+Q18 & \textbf{A} & {\small Urban routines continue despite personal loss.} \\ \hline
+Q19 & \textbf{B} & {\small Theme: memory, absence, and the persistence of place after loss.} \\ \hline
+Q20 & \textbf{B} & {\small ``Holding its breath'' gives the house human action = personification; D is simile-like.} \\ \hline
+Q21 & \textbf{C} & {\small Comma inside quote, full stop after attribution, capital start to the new sentence.} \\ \hline
+Q22 & \textbf{A} & {\small Correct spellings: consensus, millennium, occurrence.} \\ \hline
+Q23 & \textbf{A} & {\small Collective ``team \dots is'' takes the singular verb.} \\ \hline
+Q24 & \textbf{B} & {\small Defined as plastic fragments smaller than five millimetres.} \\ \hline
+Q25 & \textbf{B} & {\small They ``pass easily through filtration systems''.} \\ \hline
+Q26 & \textbf{B} & {\small Particles can be ``mistaken for food''.} \\ \hline
+Q27 & \textbf{B} & {\small Compost, mulch, and irrigation water carry particles to land.} \\ \hline
+Q28 & \textbf{B} & {\small Earthworms show microplastics may harm organisms that keep soil healthy.} \\ \hline
+Q29 & \textbf{C} & {\small Some surveys found more particles in bottled than in treated tap water.} \\ \hline
+Q30 & \textbf{A} & {\small ``Leach'' = escape gradually into the surrounding material.} \\ \hline
+Q31 & \textbf{A} & {\small Airborne particles can be inhaled once they become part of dust.} \\ \hline
+Q32 & \textbf{B} & {\small They fragment into smaller pieces while staying chemically plastic.} \\ \hline
+Q33 & \textbf{E} & {\small Replacing all soil with sand is not mentioned.} \\ \hline
+Q34 & \textbf{A} & {\small Tension: individual choices vs.\ systems beyond consumer control.} \\ \hline
+Q35 & \textbf{A} & {\small The ``mirror'' shows durable materials outlasting their brief uses.} \\ \hline
+Q36 & \textbf{B} & {\small Explains how microplastics spread, why they persist, and possible responses.} \\ \hline
+Q37 & \textbf{B} & {\small Quiet hour can subtly improve interaction despite her initial scepticism.} \\ \hline
+Q38 & \textbf{A} & {\small Soft speech afterwards shows a lingering effect beyond the scheduled time.} \\ \hline
+Q39 & \textbf{A} & {\small Both quiet hour and bells are structured routines that shape school life.} \\ \hline
+Q40 & \textbf{B} & {\small It treats necessary work noise as disrespect and overlooks practical constraints.} \\ \hline
+Q41 & \textbf{B} & {\small Tomás stresses staff whose work does not fit one uniform policy.} \\ \hline
+Q42 & \textbf{A} & {\small Both value calm environments for learning and wellbeing.} \\ \hline
+Q43 & \textbf{B} & {\small ``The Costs and Benefits of Imposing Quiet in Schools'' suits both views.} \\ \hline
+Q44 & \textbf{B} & {\small He first sees country life as unwelcome hardship (``an elaborate prank'').} \\ \hline
+Q45 & \textbf{B} & {\small Practical skills learned through difficulty are retained.} \\ \hline
+Q46 & \textbf{A} & {\small The open door shows shelter matters more than security.} \\ \hline
+Q47 & \textbf{A} & {\small His name on the can signals he now belongs to the place and its customs.} \\ \hline
+Q48 & \textbf{B} & {\small ``Burn the midnight oil'' = to work late into the night.} \\ \hline
+Q49 & \textbf{C} & {\small Opposite of frugal (thrifty) is extravagant.} \\ \hline
+Q50 & \textbf{B} & {\small Only B misuses a semicolon after a dependent ``Because'' clause.} \\ \hline
+\closeanstable
+\anssec{Section 4: Verbal Reasoning}
+\openanstable
+Q1 & \textbf{A} & {\small Amenable $=$ compliant.} \\ \hline
+Q2 & \textbf{A} & {\small HEAD over HEELS, stacked $=$ ``head over heels''.} \\ \hline
+Q3 & \textbf{A} & {\small Synonym pair; sluggish $=$ lethargic.} \\ \hline
+Q4 & \textbf{B} & {\small Mentor/tutor/coach are all a kind of guide.} \\ \hline
+Q5 & \textbf{C} & {\small Order: perceive, perennial, perimeter, perish, persist; third $=$ perimeter.} \\ \hline
+Q6 & \textbf{C} & {\small CLANO has no instrument anagram (others: flute, violin, piano, organ).} \\ \hline
+Q7 & \textbf{B} & {\small Forest $>$ Sunset $>$ Meadow $>$ River; easiest $=$ River Bend.} \\ \hline
+Q8 & \textbf{B} & {\small Candid $=$ honest.} \\ \hline
+Q9 & \textbf{B} & {\small Alleviate $=$ mitigate (ease).} \\ \hline
+Q10 & \textbf{A} & {\small Word-for-word: ``Fish eat birds'' $=$ Pol Met Ker.} \\ \hline
+Q11 & \textbf{A} & {\small Respite and reprieve both mean a pause/relief.} \\ \hline
+Q12 & \textbf{B} & {\small Check the student's wellbeing first by contacting family.} \\ \hline
+Q13 & \textbf{C} & {\small All mean to beg earnestly $\to$ plead.} \\ \hline
+Q14 & & \flag{Florps and wexels are disjoint premises, so no option is strictly ``must be true''; item is ambiguous.} \\ \hline
+Q15 & \textbf{E} & {\small ``time''$+$``head'' is not a compound (others: sunlight, daylight, afternoon, workday).} \\ \hline
+Q16 & \textbf{C} & {\small ``Whales fly through the desert'' makes the least sense.} \\ \hline
+Q17 & \textbf{B} & {\small ``Let the cat out of the bag'' $=$ reveal a secret accidentally.} \\ \hline
+Q18 & \textbf{C} & {\small Removing one E from ESTRANGE leaves STRANGE.} \\ \hline
+Q19 & \textbf{D} & {\small ``o'' $\to$ dog, following, around.} \\ \hline
+Q20 & \textbf{D} & {\small placate$=$appease and extol$=$praise (both A and C).} \\ \hline
+Q21 & \textbf{C} & {\small Opposite of impede $=$ facilitate.} \\ \hline
+Q22 & \textbf{A} & {\small 1 \& 3: Leo $>$ Finn $>$ Maya.} \\ \hline
+Q23 & \textbf{C} & {\small A conduit carries water; a wire carries electricity.} \\ \hline
+Q24 & \textbf{D} & {\small Benjamin and Evelyn avoid waistcoats; Daniel is the unstated wearer.} \\ \hline
+Q25 & \textbf{D} & {\small $\circledast$ is the only new symbol in ``Children watch monkeys'' $=$ watch.} \\ \hline
+Q26 & \textbf{C} & {\small ``Looms'' $=$ weaving machines and ``appears ominously''.} \\ \hline
+Q27 & \textbf{C} & {\small A choice cannot exist without options.} \\ \hline
+Q28 & \textbf{A} & {\small Criticise is not like cajole (persuade, flatter, coax, wheedle).} \\ \hline
+Q29 & \textbf{E} & {\small Straddle is a way of sitting; bounding is a way of leaping.} \\ \hline
+Q30 & \textbf{B} & {\small ``ump'' $\to$ triumph, umpire, jumper.} \\ \hline
+Q31 & \textbf{C} & {\small Usurper $=$ supplanter.} \\ \hline
+Q32 & \textbf{A} & {\small KITTENS reversed $=$ SNETTIK.} \\ \hline
+Q33 & \textbf{C} & {\small Dull is the opposite of sharp/keen/acute.} \\ \hline
+Q34 & \textbf{C} & {\small 2 \& 5: Mr Langford bought the Grevesian (Bravoran) collection.} \\ \hline
+Q35 & \textbf{A} & {\small ``Reckless \dots ignored storm warnings'' shows the narrator assigns blame.} \\ \hline
+Q36 & \textbf{A} & {\small NOGFLIES are both MIDIES and HUMMOLS, so ``No HUMMOLS are MIDIES'' is false.} \\ \hline
+Q37 & & \flag{Alien-language mapping is internally inconsistent; ``cx'' reads as a comparison.} \\ \hline
+Q38 & \textbf{B} & {\small Vacillate $=$ waver.} \\ \hline
+Q39 & \textbf{E} & {\small Rebus resolves to ``price''.} \\ \hline
+Q40 & \textbf{D} & {\small Susceptible $=$ vulnerable.} \\ \hline
+Q41 & \textbf{A} & {\small Accord$=$harmony; polemic$=$controversy.} \\ \hline
+Q42 & \textbf{C} & {\small Opposite of erroneous $=$ accurate.} \\ \hline
+Q43 & \textbf{D} & {\small Netball and badminton are indoor court sports.} \\ \hline
+Q44 & \textbf{A} & {\small ULJBITANOI $\to$ JUBILATION, an emotion.} \\ \hline
+Q45 & & \flag{By the every-fourth-letter rule, combineD is correct, which is not among the options.} \\ \hline
+Q46 & \textbf{C} & {\small Dissatisfied/pleased are opposites; curious/indifferent.} \\ \hline
+Q47 & \textbf{A} & {\small ``\dots during the hotter months of the year.'' Last word ``year'' $\to$ Y.} \\ \hline
+Q48 & \textbf{B} & {\small Gregarious $=$ sociable.} \\ \hline
+Q49 & \textbf{A} & {\small ``I'' over ``STAND'' $=$ ``I understand''.} \\ \hline
+Q50 & \textbf{C} & {\small Apprehensive $=$ anxious.} \\ \hline
+Q51 & \textbf{B} & {\small Ascend$=$rise; plummet$=$fall.} \\ \hline
+Q52 & \textbf{B} & {\small Architect/surveyor/engineer are all a kind of planner.} \\ \hline
+Q53 & \textbf{A} & {\small 1 \& 3: Nina $>$ Tom $>$ Sam.} \\ \hline
+Q54 & \textbf{C} & {\small A reservoir holds water; a library holds books.} \\ \hline
+Q55 & \textbf{C} & {\small Evasive is not like candid (frank, honest, sincere, forthright).} \\ \hline
+Q56 & \textbf{A} & {\small ``The universe contains billions of galaxies.''} \\ \hline
+Q57 & \textbf{B} & {\small Microphone is the only sound device; the others are viewed or looked through.} \\ \hline
+Q58 & \textbf{B} & {\small Chaos/order are opposites; ignorance/knowledge.} \\ \hline
+Q59 & \textbf{A} & {\small Indulgent$=$lenient; austere$=$strict.} \\ \hline
+Q60 & \textbf{A} & {\small ``Modern technology drives sustainable global innovation.'' Last word $\to$ I.} \\ \hline
+\closeanstable
+
+\anssec{Section 5: Persuasive Writing --- Review Guide}
+\textbf{Prompt:} Replace homework with supervised independent learning at school.
+
+\textbf{A strong response should:}
+\begin{itemize}
+  \item State a clear \textbf{for} or \textbf{against} position in the opening
+  \item Provide at least \textbf{two distinct reasons} with examples
+  \item Acknowledge and counter at least \textbf{one opposing viewpoint}
+  \item Use persuasive techniques (rhetorical questions, examples, emotive or authoritative tone)
+  \item Show logical structure: introduction, body, conclusion
+  \item Aim for 200--280 words with controlled grammar and spelling
+\end{itemize}
+
+\anssec{Section 6: Creative Writing --- Review Guide}
+\textbf{Prompt:} Hidden door at school leading to an unexpected hallway.
+
+\textbf{A strong response should:}
+\begin{itemize}
+  \item Open with an engaging hook; maintain narrative momentum
+  \item Use descriptive language for setting and character
+  \item Show a clear narrative arc (even if open-ended)
+  \item Demonstrate originality and relevance to the prompt
+  \item Aim for 200--280 words with varied sentences and accurate punctuation
+\end{itemize}
+
+\end{document}

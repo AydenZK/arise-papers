@@ -1,0 +1,2433 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{array,colortbl,booktabs,tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multicol}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usetikzlibrary{calc,arrows.meta,angles,quotes,intersections}
+
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{label=\textbf{\Alph*.}, leftmargin=1.5cm, itemsep=2pt}
+
+\newcommand{\sectionbanner}[1]{%
+	\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,
+		width=\textwidth,arc=0mm,boxrule=0pt,top=5pt,bottom=5pt]
+		\color{white}\Large\textbf{#1}
+\end{tcolorbox}}
+
+\newcommand{\sectioninfo}[3]{%
+	\begin{tcolorbox}[colback=lightgray,colframe=medgray,
+		width=\textwidth,boxrule=0.5pt,top=3pt,bottom=3pt]
+		\textbf{Time:} #1\quad|\quad\textbf{Questions:} #2\quad|\quad\textbf{Calculators:} #3
+	\end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\hqn}[1]{\needspace{20\baselineskip}\vspace{0.8em}\noindent\textbf{\textit{Question #1}}\par\vspace{0.25em}}
+\newcommand{\qn}[1]{\needspace{12\baselineskip}\vspace{0.55em}\noindent\textbf{Question #1}\par\vspace{0.1em}}
+
+\newcommand{\ariseendsec}[1]{%
+	\vspace{0.4cm}
+	\begin{center}
+		\colorbox{lightgray}{\makebox[0.92\textwidth]{\textbf{END OF #1}}}\\[0.15cm]
+		\small\textit{Check your work, then proceed to the next section.}
+	\end{center}\newpage}
+
+\newcommand{\planbox}{\begin{tcolorbox}[colback=white,colframe=medgray,
+		arc=1mm,boxrule=0.5pt,title=\textbf{Planning Space (not assessed)}]
+		\vspace{3.8cm}\end{tcolorbox}\vspace{0.3cm}}
+
+\newcommand{\writinglines}[1][16]{%
+	\foreach \i in {1,...,#1}{\noindent\rule{\textwidth}{0.3pt}\\[0.52cm]}}
+
+\begin{document}
+
+	% ============================================================
+	%  COVER PAGE
+	% ============================================================
+	\thispagestyle{empty}
+	\vspace*{1cm}
+	\begin{center}
+		{\Large\textbf{ARISE TUTORING}}\\[0.3cm]
+		{\Huge\textbf{YEAR 8 \& 9 SHS PRACTICE EXAM}}\\[0.9cm]
+		\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,width=0.70\textwidth,arc=2mm,boxrule=1.5pt]
+			\centering
+			{\Large\textbf{EXAM SET 4}}\\[0.2cm]
+			\large Complete Practice Examination
+		\end{tcolorbox}
+		\vspace{0.7cm}
+		\begin{minipage}{0.86\textwidth}\centering\normalsize
+			\begin{tabular}{r@{\quad}l}
+				\textbf{Section 1: Mathematics}           & 30 min $|$ 35 questions\\[3pt]
+				\textbf{Section 2: Numerical Reasoning}   & 30 min $|$ 50 questions\\[3pt]
+				\textbf{Section 3: Reading Comprehension} & 35 min $|$ 50 questions\\[3pt]
+				\textbf{Section 4: Verbal Reasoning}      & 30 min $|$ 60 questions\\[3pt]
+				\textbf{Section 5: Persuasive Writing}    & 20 min $|$ 1 extended task\\[3pt]
+				\textbf{Section 6: Creative Writing}      & 20 min $|$ 1 extended task\\[6pt]
+			\end{tabular}\\[0.4cm]
+			\textbf{Total Time: 2 hours 45 minutes}
+		\end{minipage}
+		\vspace{0.7cm}
+
+		\begin{tcolorbox}[colback=white,colframe=ariseblack,width=0.86\textwidth,arc=2mm,boxrule=1pt]
+			\centering\textbf{IMPORTANT INFORMATION}\\[0.2cm]
+			\begin{itemize}[leftmargin=1.4cm,itemsep=1pt]
+				\item Complete each section under strict timed conditions
+				\item Calculators are \textbf{NOT} permitted in any section
+				\item Five options (A--E) per question; no penalty for incorrect answers
+				\item Attempt every question; you may write on this paper
+			\end{itemize}
+		\end{tcolorbox}
+		\vspace{0.7cm}
+		\textbf{Student Name:}\;\underline{\hspace{7cm}}\quad\textbf{Date:}\;\underline{\hspace{3cm}}
+	\end{center}
+	\vfill
+	\begin{center}
+		\fbox{\parbox{0.86\textwidth}{\centering\small
+				\textbf{DISCLAIMER \& COPYRIGHT}\\[0.1cm]
+				This material is the copyrighted property of ARise Tutoring. For personal student use only.
+				Unauthorised reproduction or distribution is strictly prohibited.}}
+	\end{center}
+	\newpage
+
+\raggedright
+% ============================================================
+%  SECTION 1: MATHEMATICS
+% ============================================================
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 4}}
+\fancyhead[R]{\small\textit{Section 1: Mathematics}}
+\sectionbanner{SECTION 1: MATHEMATICS}
+\sectioninfo{30 minutes}{35 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+You may write on this paper. No calculators permitted.
+
+\vspace{0.3cm}
+
+\qn{1}
+A regular pentagon has sides of length 9.2\,cm.
+What is its perimeter?
+
+\begin{enumerate}
+	\item 36.8\,cm
+	\item 41.4\,cm
+	\item 46.0\,cm
+	\item 50.6\,cm
+	\item 55.2\,cm
+\end{enumerate}
+
+\qn{2}
+A community theatre sells tickets for a school production.
+\begin{itemize}[leftmargin=1.5cm,itemsep=1pt]
+	\item The theatre has 180 seats and every seat is sold.
+	\item Adult tickets cost \$35; student tickets cost \$22.
+	\item For this performance, 108 adult tickets and 72 student tickets were sold.
+\end{itemize}
+What is the total ticket revenue?
+
+\begin{enumerate}
+	\item \$4\,860
+	\item \$5\,112
+	\item \$5\,364
+	\item \$5\,544
+	\item \$5\,760
+\end{enumerate}
+
+\qn{3}
+Priya flies from Brisbane to Honolulu. She departs Brisbane at 8:45\,pm on Tuesday. The flight takes 9 hours and 30 minutes. Honolulu is 20 hours \emph{behind} Brisbane local time.
+What is the local time in Honolulu when Priya arrives?
+
+\begin{enumerate}
+	\item 2:15\,am Wednesday
+	\item 6:15\,pm Monday
+	\item 10:15\,pm Monday
+	\item 1:15\,am Tuesday
+	\item 4:15\,pm Monday
+\end{enumerate}
+
+\qn{4}
+A cereal bar wrapper states that one 50\,g serving contains 24\,g total carbohydrate, of which 19\,g is sugar.
+What percentage of the carbohydrate in one serving is \textbf{not} sugar? (Give your answer to the nearest whole percent.)
+
+\begin{enumerate}
+	\item 10\%
+	\item 15\%
+	\item 21\%
+	\item 24\%
+	\item 38\%
+\end{enumerate}
+
+\qn{5}
+Which list shows the following values in \textbf{descending} order?
+\[
+\sqrt{72},\quad 8.4,\quad 7\sqrt{2},\quad \dfrac{17}{2},\quad 3\sqrt{7}
+\]
+
+\begin{enumerate}
+	\item $8.4 > \dfrac{17}{2} > 7\sqrt{2} > 3\sqrt{7} > \sqrt{72}$
+	\item $\dfrac{17}{2} > 7\sqrt{2} > 8.4 > \sqrt{72} > 3\sqrt{7}$
+	\item $\dfrac{17}{2} > 7\sqrt{2} > \sqrt{72} > 8.4 > 3\sqrt{7}$
+	\item $7\sqrt{2} > \dfrac{17}{2} > \sqrt{72} > 8.4 > 3\sqrt{7}$
+	\item $8.4 > 7\sqrt{2} > \dfrac{17}{2} > 3\sqrt{7} > \sqrt{72}$
+\end{enumerate}
+
+\qn{6}
+Expand and simplify $(3x-4)(2x+5)$.
+
+\begin{enumerate}
+	\item $6x^2+7x-20$
+	\item $6x^2+23x-20$
+	\item $6x^2+7x+20$
+	\item $5x^2+7x-20$
+	\item $6x^2-7x-20$
+\end{enumerate}
+
+\hqn{7}
+Morgan records her distance from the trailhead during a hike. The graph shows her position at each whole hour.
+
+\begin{center}
+	\begin{tikzpicture}
+		\begin{axis}[
+			width=8.5cm, height=5.5cm,
+			xlabel={Time (hours)},
+			ylabel={Distance from trailhead (km)},
+			xmin=0, xmax=5.5, ymin=0, ymax=24,
+			xtick={0,1,2,3,4,5},
+			ytick={0,4,8,12,16,20,24},
+			grid=both,
+			minor grid style={line width=.1pt, draw=gray!25},
+			major grid style={line width=.2pt, draw=gray!50},
+			axis lines=left,
+			tick label style={font=\small},
+			label style={font=\small},
+			]
+			\addplot[mark=square*, mark size=2pt, color=black, thick] coordinates {
+				(0,0)(1,5)(2,9)(3,17)(4,21)(5,23)
+			};
+		\end{axis}
+	\end{tikzpicture}
+\end{center}
+
+Assume the graph consists of straight-line segments between each pair of recorded times.
+Between which two consecutive hours was Morgan walking \textbf{fastest}?
+
+\begin{enumerate}
+	\item 0 and 1 hour
+	\item 1 and 2 hours
+	\item 2 and 3 hours
+	\item 3 and 4 hours
+	\item 4 and 5 hours
+\end{enumerate}
+
+\qn{8}
+Factorise fully: $x^2-9x+20$.
+
+\begin{enumerate}
+	\item $(x-4)(x-5)$
+	\item $(x+4)(x+5)$
+	\item $(x-2)(x-10)$
+	\item $(x+2)(x+10)$
+	\item $(x-1)(x-20)$
+\end{enumerate}
+
+\qn{9}
+A passenger train travels 378\,km in 4.5 hours at constant speed.
+How long will the train take to travel a further 210\,km at the same speed?
+
+\begin{enumerate}
+	\item 2.0 hours
+	\item 2.5 hours
+	\item 2.8 hours
+	\item 3.0 hours
+	\item 3.5 hours
+\end{enumerate}
+
+\qn{10}
+Calculate $3.6 \times 0.25$.
+
+\begin{enumerate}
+	\item 0.09
+	\item 0.72
+	\item 0.90
+	\item 9.0
+	\item 90
+\end{enumerate}
+
+\qn{11}
+The stem-and-leaf plot below shows the number of laps swum by members of a squad (stems = tens, leaves = units).
+
+\begin{center}
+\begin{tabular}{r|l}
+	\textbf{Stem} & \textbf{Leaf} \\
+	\hline
+	1 & 2\ 5\ 8 \\
+	2 & 0\ 3\ 6\ 9 \\
+	3 & 1\ 4\ 7 \\
+\end{tabular}
+\end{center}
+
+What is the difference between the median and the mode of this data set?
+
+\begin{enumerate}
+	\item 0
+	\item 1
+	\item 2
+	\item 3
+	\item 4
+\end{enumerate}
+
+\qn{12}
+Solve for $x$:\quad $5(2x-3)=3x+14$.
+
+\begin{enumerate}
+	\item $x=3$
+	\item $x=4$
+	\item $x=5$
+	\item $x=6$
+	\item $x=7$
+\end{enumerate}
+
+\qn{13}
+Evaluate $2\dfrac{3}{5}+1\dfrac{7}{10}$. Give your answer as a mixed number in simplest form.
+
+\begin{enumerate}
+	\item $3\dfrac{1}{2}$
+	\item $4\dfrac{1}{10}$
+	\item $4\dfrac{3}{10}$
+	\item $4\dfrac{1}{2}$
+	\item $4\dfrac{7}{10}$
+\end{enumerate}
+
+\qn{14}
+Simplify $\sqrt{50}+\sqrt{18}-\sqrt{8}$.
+
+\begin{enumerate}
+	\item $4\sqrt{2}$
+	\item $5\sqrt{2}$
+	\item $6\sqrt{2}$
+	\item $7\sqrt{2}$
+	\item $8\sqrt{2}$
+\end{enumerate}
+
+\qn{15}
+Find the exact area of a circle with radius 7\,cm.
+
+\begin{enumerate}
+	\item $14\pi$\,cm$^2$
+	\item $28\pi$\,cm$^2$
+	\item $49\pi$\,cm$^2$
+	\item $98\pi$\,cm$^2$
+	\item $154\pi$\,cm$^2$
+\end{enumerate}
+
+\qn{16}
+Factorise fully: $6x^2-13x-5$.
+
+\begin{enumerate}
+	\item $(2x-5)(3x+1)$
+	\item $(2x+5)(3x-1)$
+	\item $(6x-1)(x+5)$
+	\item $(6x+1)(x-5)$
+	\item $(3x-5)(2x+1)$
+\end{enumerate}
+
+\qn{17}
+Find the exact distance between the points $A(-2,5)$ and $B(4,-7)$.
+
+\begin{enumerate}
+	\item $6\sqrt{2}$
+	\item $6\sqrt{3}$
+	\item $4\sqrt{10}$
+	\item $2\sqrt{13}$
+	\item $12$
+\end{enumerate}
+
+\hqn{18}
+Line $L$ has equation $y=2x-3$. Find the equation of the line parallel to $L$ that passes through the point $(4,1)$.
+
+\begin{enumerate}
+	\item $y=2x-7$
+	\item $y=2x+7$
+	\item $y=\dfrac{1}{2}x+1$
+	\item $y=-2x+9$
+	\item $y=2x-1$
+\end{enumerate}
+
+\qn{19}
+A letter is chosen at random from the word \textbf{BALLOON}.
+What is the probability that the letter is an \textbf{O}?
+
+\begin{enumerate}
+	\item $\dfrac{1}{7}$
+	\item $\dfrac{2}{7}$
+	\item $\dfrac{3}{7}$
+	\item $\dfrac{4}{7}$
+	\item $\dfrac{1}{2}$
+\end{enumerate}
+
+\qn{20}
+Two cyclists leave the same town at the same time. Cyclist~A travels at 18\,km/h and Cyclist~B travels at 24\,km/h in the same direction.
+After 45 minutes, how many kilometres \textbf{ahead} is Cyclist~B?
+
+\begin{enumerate}
+	\item 3.5\,km
+	\item 4.0\,km
+	\item 4.5\,km
+	\item 5.0\,km
+	\item 6.0\,km
+\end{enumerate}
+
+\hqn{21}
+The diagram shows two straight lines on coordinate axes. Line~$p$ passes through $(0,6)$ and $(3,0)$. Line~$q$ passes through $(0,2)$ and $(4,6)$.
+
+\begin{center}
+	\begin{tikzpicture}[scale=0.85]
+		\draw[thick,->] (-0.5,0)--(5.5,0) node[right] {$x$};
+		\draw[thick,->] (0,-0.5)--(0,7.5) node[above] {$y$};
+		\draw[thick] (0,6)--(3,0) node[below right] {$p$};
+		\draw[thick] (0,2)--(4,6) node[above right] {$q$};
+		\foreach \x in {1,2,3,4,5} \draw (\x,0.08)--(\x,-0.08) node[below,font=\scriptsize]{\x};
+		\foreach \y in {1,2,3,4,5,6,7} \draw (0.08,\y)--(-0.08,\y) node[left,font=\scriptsize]{\y};
+	\end{tikzpicture}
+\end{center}
+
+What are the coordinates of the point where lines $p$ and $q$ intersect?
+
+\begin{enumerate}
+	\item $(1,4)$
+	\item $(1.5,3)$
+	\item $(2,2)$
+	\item $(2.5,1.5)$
+	\item $(3,0)$
+\end{enumerate}
+
+\qn{22}
+A skateboard priced at \$120 is marked up by 25\%, then sold at a 16\% discount on the marked price.
+What is the final selling price?
+
+\begin{enumerate}
+	\item \$120.00
+	\item \$123.00
+	\item \$126.00
+	\item \$129.00
+	\item \$132.00
+\end{enumerate}
+
+\qn{23}
+A rectangular swimming pool measuring 12\,m by 6\,m is surrounded by a uniform concrete border 1.5\,m wide on all sides.
+What is the area of the concrete border only?
+
+\begin{enumerate}
+	\item 63\,m$^2$
+	\item 72\,m$^2$
+	\item 81\,m$^2$
+	\item 90\,m$^2$
+	\item 99\,m$^2$
+\end{enumerate}
+
+\hqn{24}
+In the diagram, lines $AB$ and $CD$ are parallel. Transversal $EF$ crosses both lines as shown.
+
+\begin{center}
+	\begin{tikzpicture}[scale=0.95]
+		\coordinate (E) at (0.5,-0.5);
+		\coordinate (F) at (5.5,3.5);
+		\draw[thick, name path=AB] (-0.5,2.5)--(6.5,2.5);
+		\draw[thick, name path=CD] (-0.5,0.5)--(6.5,0.5);
+		\draw[thick, name path=EF] (E)--(F);
+		\path[name intersections={of=AB and EF, by=Ttop}];
+		\path[name intersections={of=CD and EF, by=Tbot}];
+		\coordinate (TtopA) at ($(Ttop)+(1,0)$);
+		\coordinate (TtopE) at ($(Ttop)!0.6!(E)$);
+		\coordinate (TbotA) at ($(Tbot)+(1,0)$);
+		\coordinate (TbotF) at ($(Tbot)!0.6!(F)$);
+		\node[above] at (2.5,2.5) {$AB$};
+		\node[below] at (2.5,0.5) {$CD$};
+		\pic[draw,thick,"$118^\circ$" {font=\scriptsize,xshift=1pt},angle radius=0.45cm]{angle=TtopA--Ttop--TtopE};
+		\pic[draw,thick,"$x$" {font=\scriptsize},angle radius=0.45cm]{angle=TbotA--Tbot--TbotF};
+	\end{tikzpicture}
+\end{center}
+
+Find the value of $x$.
+
+\begin{enumerate}
+	\item $62^\circ$
+	\item $72^\circ$
+	\item $118^\circ$
+	\item $128^\circ$
+	\item $142^\circ$
+\end{enumerate}
+
+\qn{25}
+At a school canteen, two pies and one sandwich cost \$14. One pie and three sandwiches cost \$13.
+What is the cost of one sandwich?
+
+\begin{enumerate}
+	\item \$2.50
+	\item \$3.00
+	\item \$3.50
+	\item \$4.00
+	\item \$4.50
+\end{enumerate}
+
+\qn{26}
+On a map, 3.5\,cm represents 14\,km.
+What real distance is represented by 8\,cm on the same map?
+
+\begin{enumerate}
+	\item 28\,km
+	\item 30\,km
+	\item 32\,km
+	\item 34\,km
+	\item 36\,km
+\end{enumerate}
+
+\hqn{27}
+Use Morgan's hike graph from Question~7. Assume she walked at constant speed on each segment and did not rest.
+What was her \textbf{average speed} for the entire hike from 0 to 5 hours?
+
+\begin{enumerate}
+	\item 4.2\,km/h
+	\item 4.4\,km/h
+	\item 4.6\,km/h
+	\item 4.8\,km/h
+	\item 5.0\,km/h
+\end{enumerate}
+
+\qn{28}
+A cylindrical water tank has radius 3\,m and height 5\,m. Use $\pi=3.14$.
+What is the volume of the tank, to the nearest whole cubic metre?
+
+\begin{enumerate}
+	\item 94\,m$^3$
+	\item 113\,m$^3$
+	\item 141\,m$^3$
+	\item 157\,m$^3$
+	\item 188\,m$^3$
+\end{enumerate}
+
+\hqn{29}
+The diagram shows trapezium $PQRS$ with $PQ \parallel RS$, $PQ=8$\,cm, $RS=14$\,cm, and the perpendicular height from $PQ$ to $RS$ is 5\,cm.
+
+\begin{center}
+	\begin{tikzpicture}[scale=0.75]
+		\coordinate (P) at (0,3);
+		\coordinate (Q) at (8,3);
+		\coordinate (R) at (14,0);
+		\coordinate (S) at (0,0);
+		\draw[thick] (P)--(Q)--(R)--(S)--cycle;
+		\draw[dashed] (P)--(S);
+		\node[above] at (4,3) {$PQ=8$};
+		\node[below] at (7,0) {$RS=14$};
+		\node[left] at (0,1.5) {5};
+		\node[above left] at (P) {$P$};
+		\node[above right] at (Q) {$Q$};
+		\node[below right] at (R) {$R$};
+		\node[below left] at (S) {$S$};
+	\end{tikzpicture}
+\end{center}
+
+What is the area of trapezium $PQRS$?
+
+\begin{enumerate}
+	\item 45\,cm$^2$
+	\item 50\,cm$^2$
+	\item 55\,cm$^2$
+	\item 60\,cm$^2$
+	\item 70\,cm$^2$
+\end{enumerate}
+
+\qn{30}
+A desk lamp is sold for \$88 including 10\% GST. What was the price before GST was added?
+
+\begin{enumerate}
+	\item \$77.00
+	\item \$79.20
+	\item \$80.00
+	\item \$82.00
+	\item \$84.00
+\end{enumerate}
+
+\qn{31}
+Evaluate $18 \div 3 + 4 \times (6 - 2)^2 - 5$.
+
+\begin{enumerate}
+	\item 57
+	\item 59
+	\item 61
+	\item 63
+	\item 65
+\end{enumerate}
+
+\qn{32}
+The frequency table shows how many books each student in a class read last term.
+
+\begin{center}
+\begin{tabular}{|c|c|}
+	\hline
+	\textbf{Books read} & \textbf{Frequency} \\
+	\hline
+	0 & 3 \\
+	1 & 5 \\
+	2 & 8 \\
+	3 & 6 \\
+	4 & 2 \\
+	\hline
+\end{tabular}
+\end{center}
+
+What is the mean number of books read per student?
+
+\begin{enumerate}
+	\item 1.6
+	\item 1.8
+	\item 2.0
+	\item 2.2
+	\item 2.4
+\end{enumerate}
+
+\qn{33}
+The product of two consecutive integers is 156.
+What is the sum of the two integers?
+
+\begin{enumerate}
+	\item 23
+	\item 25
+	\item 27
+	\item 29
+	\item 31
+\end{enumerate}
+
+\qn{34}
+A retailer buys goods for \$250 and sells them for \$325.
+What is the profit as a percentage of the \textbf{cost price}?
+
+\begin{enumerate}
+	\item 20\%
+	\item 25\%
+	\item 28\%
+	\item 30\%
+	\item 35\%
+\end{enumerate}
+
+\qn{35}
+A theme-park day pass costs \$42 for adults and \$28 for children. A family buys passes for 2 adults and several children and pays \$182 in total.
+How many children received passes?
+
+\begin{enumerate}
+	\item 2
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+\end{enumerate}
+
+\ariseendsec{MATHEMATICS SECTION}
+% ============================================================
+%  SECTION 2: NUMERICAL REASONING
+% ============================================================
+\fancyhead[R]{\small\textit{Section 2: Numerical Reasoning}}
+\sectionbanner{SECTION 2: NUMERICAL REASONING}
+\sectioninfo{30 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} Answer all 50 questions. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\vspace{0.2cm}
+
+\qn{1}
+Tara is now 21 years old. Three years ago, her brother Kai was one-third of Tara's age at that time.
+How old is Kai now?
+
+\begin{enumerate}
+	\item 8 years
+	\item 9 years
+	\item 10 years
+	\item 11 years
+	\item 12 years
+\end{enumerate}
+
+\qn{2}
+Five workers can paint a fence in 12 hours. Assuming each worker paints at the same rate, how long would it take 8 workers to paint the same fence?
+
+\begin{enumerate}
+	\item 6 hours
+	\item 7.5 hours
+	\item 8 hours
+	\item 9 hours
+	\item 10 hours
+\end{enumerate}
+
+\qn{3}
+Find the missing number in the sequence:\quad $3,\ 5,\ 9,\ 17,\ \mathbf{?}$
+(Each term after the first is found by doubling the previous term and subtracting 1.)
+
+\begin{enumerate}
+	\item 31
+	\item 33
+	\item 35
+	\item 37
+	\item 39
+\end{enumerate}
+
+\qn{4}
+The numbers in the grid follow a pattern. Find the missing value.\\[0.2cm]
+\begin{tabular}{|c|c|c|}
+	\hline 24 & 18 & 12 \\\hline
+	16 & 12 & 8 \\\hline
+	8 & 6 & \textbf{?} \\\hline
+\end{tabular}
+(Each row decreases by the same amount left to right; each column decreases by the same amount top to bottom.)
+
+\begin{enumerate}
+	\item 2
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+\end{enumerate}
+
+\qn{5}
+Cards numbered 1 to 20 are placed in a box. One card is drawn at random.
+What is the probability that the number is a multiple of 3 or 5?
+
+\begin{enumerate}
+	\item $\dfrac{7}{20}$
+	\item $\dfrac{2}{5}$
+	\item $\dfrac{9}{20}$
+	\item $\dfrac{11}{20}$
+	\item $\dfrac{3}{5}$
+\end{enumerate}
+
+\qn{6}
+Four students stand in a line for a photo. Amir is taller than Ben. Chen is shorter than Ben but taller than Dana. Eli is taller than Amir.
+Who is the \textbf{shortest}?
+
+\begin{enumerate}
+	\item Amir
+	\item Ben
+	\item Chen
+	\item Dana
+	\item Eli
+\end{enumerate}
+
+\qn{7}
+A domino pyramid is built in layers. Layer~1 has 1 domino, Layer~2 has 3 dominos, Layer~3 has 6 dominos.
+If the pattern continues (Layer~4 adds 4 more than Layer~3, Layer~5 adds 5 more than Layer~4), how many dominos are in Layer~5?
+
+\begin{enumerate}
+	\item 10
+	\item 12
+	\item 15
+	\item 18
+	\item 21
+\end{enumerate}
+
+\qn{8}
+In a code, each letter keeps its position but vowels are replaced by the next consonant in the alphabet (A$\to$B, E$\to$F, etc.; Y unchanged). Consonants stay the same.
+What is the code for \textbf{HYBRID}?
+
+\begin{enumerate}
+	\item HYBRJD
+	\item HYCSJD
+	\item HYBRKD
+	\item HYCSID
+	\item HYBRCD
+\end{enumerate}
+
+\qn{9}
+Find the missing number in the bottom row of the grid.\\[0.15cm]
+\begin{tabular}{|c|c|c|c|c|}
+	\hline 2 & 5 & 8 & 11 & 14 \\\hline
+	7 & 10 & 13 & 16 & \textbf{?} \\\hline
+	12 & 15 & 18 & 21 & 24 \\\hline
+\end{tabular}
+(Each number equals the number directly above it plus 5.)
+
+\begin{enumerate}
+	\item 17
+	\item 18
+	\item 19
+	\item 20
+	\item 21
+\end{enumerate}
+
+\qn{10}
+If 1 May 2026 is a Friday, on what day of the week will 17 June 2026 fall?
+
+\begin{enumerate}
+	\item Monday
+	\item Tuesday
+	\item Wednesday
+	\item Thursday
+	\item Friday
+\end{enumerate}
+
+\qn{11}
+A shop sells notebooks in packs of 6 for \$14.40 or singly for \$2.80.
+What is the maximum number of notebooks you can buy with \$50 if you buy as many packs as possible first?
+
+\begin{enumerate}
+	\item 18
+	\item 20
+	\item 21
+	\item 22
+	\item 24
+\end{enumerate}
+
+\qn{12}
+What is the missing number?\quad $4\quad 11\quad 25\quad \mathbf{?}\quad 109$
+(Each term is double the previous term plus 3.)
+
+\begin{enumerate}
+	\item 47
+	\item 51
+	\item 53
+	\item 57
+	\item 61
+\end{enumerate}
+
+\qn{13}
+The average of five numbers is 14. When a sixth number is added, the average becomes 16.
+What is the sixth number?
+
+\begin{enumerate}
+	\item 22
+	\item 24
+	\item 26
+	\item 28
+	\item 30
+\end{enumerate}
+
+\qn{14}
+In a number pyramid, each block equals the sum of the two blocks directly below it.\\[0.15cm]
+\begin{center}
+\begin{tabular}{ccc}
+	& \framebox{42} & \\\hline
+	\framebox{18} & & \framebox{24} \\\hline
+	\framebox{7} & \framebox{11} & \framebox{13} \\\hline
+\end{tabular}
+\end{center}
+What number should replace the block showing 13?
+
+\begin{enumerate}
+	\item 11
+	\item 12
+	\item 13
+	\item 14
+	\item 15
+\end{enumerate}
+
+\qn{15}
+A ferry leaves every 40 minutes from 6:00\,am. The last ferry departs at 8:40\,pm.
+How many ferries depart in total that day?
+
+\begin{enumerate}
+	\item 24
+	\item 25
+	\item 26
+	\item 27
+	\item 28
+\end{enumerate}
+
+\noindent\textbf{Use the table below to answer Questions 16 and 17.}\\[0.15cm]
+Cinema ticket prices (per person):\\[0.1cm]
+\begin{tabular}{|l|c|c|c|}
+	\hline
+	\textbf{Session type} & \textbf{Child} & \textbf{Student} & \textbf{Adult} \\\hline
+	Weekday matinee & \$11 & \$13 & \$16 \\\hline
+	Weekday evening & \$14 & \$16 & \$19 \\\hline
+	Weekend & \$16 & \$18 & \$22 \\\hline
+	\hline
+\end{tabular}
+
+\qn{16}
+A family of 2 adults and 2 children attends a weekend session. They also buy 4 combo deals at \$9 each (popcorn and drink).
+What is the total cost?
+
+\begin{enumerate}
+	\item \$68
+	\item \$72
+	\item \$76
+	\item \$80
+	\item \$84
+\end{enumerate}
+
+\qn{17}
+A school group of 18 students and 2 teachers attends a weekday matinee. The cinema offers a group discount of \$2 off each student ticket.
+What is the total ticket cost before any combo deals?
+
+\begin{enumerate}
+	\item \$234
+	\item \$238
+	\item \$242
+	\item \$246
+	\item \$250
+\end{enumerate}
+
+\qn{18}
+Find the missing number in the grid.\\[0.15cm]
+\begin{tabular}{|c|c|c|}
+	\hline 5 & 8 & 11 \\\hline
+	10 & \textbf{?} & 16 \\\hline
+	15 & 18 & 21 \\\hline
+\end{tabular}
+(Each row and column increases by 3.)
+
+\begin{enumerate}
+	\item 12
+	\item 13
+	\item 14
+	\item 15
+	\item 16
+\end{enumerate}
+
+\qn{19}
+If the code for PLANT is 52814 and the code for LANE is 2814, what is the code for PLAN?
+
+\begin{enumerate}
+	\item 5281
+	\item 5218
+	\item 5812
+	\item 2518
+	\item 8125
+\end{enumerate}
+
+\qn{20}
+A rectangular garden is divided into equal square plots. The length fits 8 plots and the width fits 5 plots.
+If each plot is 1.2\,m wide, what is the perimeter of the whole garden?
+
+\begin{enumerate}
+	\item 24.0\,m
+	\item 26.4\,m
+	\item 28.8\,m
+	\item 31.2\,m
+	\item 33.6\,m
+\end{enumerate}
+
+\qn{21}
+The 2nd, 3rd and 4th terms of an arithmetic sequence are 11, 17 and 23.
+What is the sum of the first six terms?
+
+\begin{enumerate}
+	\item 96
+	\item 102
+	\item 108
+	\item 114
+	\item 120
+\end{enumerate}
+
+\qn{22}
+A tank is $\dfrac{2}{5}$ full. After 36 litres are added, it is $\dfrac{3}{4}$ full.
+What is the full capacity of the tank?
+
+\begin{enumerate}
+	\item 72 litres
+	\item 80 litres
+	\item 90 litres
+	\item 96 litres
+	\item 108 litres
+\end{enumerate}
+
+\qn{23}
+How many whole numbers between 100 and 300 are divisible by both 4 and 6?
+
+\begin{enumerate}
+	\item 14
+	\item 15
+	\item 16
+	\item 17
+	\item 18
+\end{enumerate}
+
+\qn{24}
+Symbols replace digits: $\square + \triangle = 12$, $\square - \triangle = 4$.
+What is $\square \times \triangle$?
+
+\begin{enumerate}
+	\item 28
+	\item 32
+	\item 35
+	\item 36
+	\item 40
+\end{enumerate}
+
+\noindent\textbf{Use the timetable below to answer Questions 25 and 26.}\\[0.15cm]
+Ferry crossings between Bayport and Island Cove (all times local):\\[0.1cm]
+\begin{tabular}{|c|c|c|}
+	\hline
+	\textbf{Departure} & \textbf{Crossing time} & \textbf{Arrival} \\\hline
+	6:30\,am & 55 min & 7:25\,am \\\hline
+	8:00\,am & 55 min & 8:55\,am \\\hline
+	10:15\,am & 50 min & 11:05\,am \\\hline
+	1:00\,pm & 55 min & 1:55\,pm \\\hline
+	4:30\,pm & 50 min & 5:20\,pm \\\hline
+	\hline
+\end{tabular}
+
+\qn{25}
+A tourist wants at least 3 hours on the island between arrival and the next return ferry (return timetable mirrors departures from the island 20 minutes after each Bayport arrival).
+Which is the \textbf{earliest} Bayport departure that allows a return by 4:30\,pm?
+
+\begin{enumerate}
+	\item 6:30\,am
+	\item 8:00\,am
+	\item 10:15\,am
+	\item 1:00\,pm
+	\item 4:30\,pm
+\end{enumerate}
+
+\qn{26}
+How much longer is the total crossing time for the three morning ferries (before noon) than for the two afternoon ferries?
+
+\begin{enumerate}
+	\item 0 minutes
+	\item 5 minutes
+	\item 10 minutes
+	\item 15 minutes
+	\item 20 minutes
+\end{enumerate}
+
+\qn{27}
+A shop increases all prices by 20\%, then runs a sale with 25\% off the new prices.
+What is the overall percentage change from the original prices?
+
+\begin{enumerate}
+	\item 5\% decrease
+	\item 10\% decrease
+	\item No change
+	\item 5\% increase
+	\item 10\% increase
+\end{enumerate}
+
+\qn{28}
+Find the missing number:\quad $2\quad 6\quad 12\quad 20\quad \mathbf{?}\quad 42$
+(Each term adds consecutive even numbers: $+4,+6,+8,\ldots$)
+
+\begin{enumerate}
+	\item 28
+	\item 30
+	\item 32
+	\item 34
+	\item 36
+\end{enumerate}
+
+\qn{29}
+A cube has surface area 294\,cm$^2$. What is the length of one edge?
+
+\begin{enumerate}
+	\item 6\,cm
+	\item 7\,cm
+	\item 8\,cm
+	\item 9\,cm
+	\item 10\,cm
+\end{enumerate}
+
+\qn{30}
+In a class election, candidate A receives 45\% of the votes, candidate B receives 35\%, and candidate C receives the rest. There are 240 votes cast.
+How many votes did candidate C receive?
+
+\begin{enumerate}
+	\item 36
+	\item 42
+	\item 48
+	\item 54
+	\item 60
+\end{enumerate}
+
+\qn{31}
+The sum of three consecutive odd numbers is 75.
+What is the largest of the three numbers?
+
+\begin{enumerate}
+	\item 23
+	\item 25
+	\item 27
+	\item 29
+	\item 31
+\end{enumerate}
+
+\qn{32}
+A pattern repeats every 4 symbols: $\star\,\square\,\triangle\,\diamondsuit\,\star\,\square\,\ldots$
+What is the 53rd symbol?
+
+\begin{enumerate}
+	\item $\star$
+	\item $\square$
+	\item $\triangle$
+	\item $\diamondsuit$
+	\item Cannot be determined
+\end{enumerate}
+
+\qn{33}
+If 3 cats catch 3 mice in 3 minutes, how many cats are needed to catch 100 mice in 100 minutes? (Assume each cat catches at a constant rate.)
+
+\begin{enumerate}
+	\item 3
+	\item 10
+	\item 30
+	\item 33
+	\item 100
+\end{enumerate}
+
+\qn{34}
+What is the missing number in the series?\quad $7\quad 14\quad 28\quad 56\quad \mathbf{?}$
+
+\begin{enumerate}
+	\item 84
+	\item 98
+	\item 112
+	\item 128
+	\item 140
+\end{enumerate}
+
+\qn{35}
+A number is multiplied by 4, then 15 is subtracted. The result is 41.
+What was the original number?
+
+\begin{enumerate}
+	\item 11
+	\item 12
+	\item 13
+	\item 14
+	\item 15
+\end{enumerate}
+
+\noindent\textbf{Use the sports statistics table below to answer Questions 36 and 37.}\\[0.15cm]
+\begin{tabular}{|l|c|c|c|c|}
+	\hline
+	\textbf{Player} & \textbf{Games} & \textbf{Goals} & \textbf{Assists} & \textbf{Points}\\\hline
+	Reyes & 10 & 8 & 4 & 20 \\\hline
+	Morgan & 10 & 6 & 8 & 20 \\\hline
+	Ali & 8 & 9 & 3 & 21 \\\hline
+	Cho & 9 & 5 & 6 & 16 \\\hline
+	\hline
+\end{tabular}
+(Points = $2\times$Goals + Assists)
+
+\qn{36}
+Which player has the highest average points per game?
+
+\begin{enumerate}
+	\item Reyes
+	\item Morgan
+	\item Ali
+	\item Cho
+	\item Reyes and Morgan (tie)
+\end{enumerate}
+
+\qn{37}
+If Ali plays 2 more games and scores 2 goals with 1 assist in each, what will Ali's new average points per game be (rounded to one decimal)?
+
+\begin{enumerate}
+	\item 2.4
+	\item 2.5
+	\item 2.6
+	\item 2.7
+	\item 2.8
+\end{enumerate}
+
+\qn{38}
+A clock loses 4 minutes every hour. It is set correctly at 9:00\,am.
+What time will the clock show when the actual time is 3:00\,pm?
+
+\begin{enumerate}
+	\item 2:36\,pm
+	\item 2:40\,pm
+	\item 2:44\,pm
+	\item 2:48\,pm
+	\item 2:52\,pm
+\end{enumerate}
+
+\qn{39}
+How many different 3-digit numbers can be formed using the digits 2, 4 and 6 if each digit is used exactly once?
+
+\begin{enumerate}
+	\item 3
+	\item 4
+	\item 5
+	\item 6
+	\item 9
+\end{enumerate}
+
+\qn{40}
+The perimeter of a rectangle is 54\,cm. Its length is 3\,cm more than twice its width.
+What is the area of the rectangle?
+
+\begin{enumerate}
+	\item 153\,cm$^2$
+	\item 162\,cm$^2$
+	\item 171\,cm$^2$
+	\item 180\,cm$^2$
+	\item 189\,cm$^2$
+\end{enumerate}
+
+\qn{41}
+In a logic grid, Red is left of Blue; Green is right of Blue; Yellow is between Red and Green.
+Which colour is in the \textbf{middle} position?
+
+\begin{enumerate}
+	\item Red
+	\item Blue
+	\item Green
+	\item Yellow
+	\item Cannot be determined
+\end{enumerate}
+
+\qn{42}
+A machine produces 450 items in 30 minutes. How many items will it produce in 2 hours at the same rate?
+
+\begin{enumerate}
+	\item 900
+	\item 1350
+	\item 1800
+	\item 2250
+	\item 2700
+\end{enumerate}
+
+\qn{43}
+Find the missing value:\quad $[36,\,6,\,6]\quad[48,\,8,\,6]\quad[60,\,?,\,6]$
+
+\begin{enumerate}
+	\item 8
+	\item 9
+	\item 10
+	\item 11
+	\item 12
+\end{enumerate}
+
+\qn{44}
+A bag contains red, blue and green counters in the ratio $2:3:5$. There are 24 green counters.
+How many counters are in the bag altogether?
+
+\begin{enumerate}
+	\item 36
+	\item 42
+	\item 48
+	\item 54
+	\item 60
+\end{enumerate}
+
+\qn{45}
+The digits 1, 3, 5 and 7 are arranged to make the largest possible even number (each digit used once).
+What is that number?
+
+\begin{enumerate}
+	\item 7531
+	\item 7351
+	\item 5317
+	\item 3517
+	\item 1753
+\end{enumerate}
+
+\qn{46}
+If $\bullet=4$ and $\blacksquare=7$, find $\bullet\blacksquare + \blacksquare\bullet$ where juxtaposition means concatenation of digits.
+
+\begin{enumerate}
+	\item 99
+	\item 101
+	\item 111
+	\item 118
+	\item 121
+\end{enumerate}
+
+\qn{47}
+A plant doubles its height every week. After 5 weeks it is 160\,cm tall.
+How tall was it after 2 weeks?
+
+\begin{enumerate}
+	\item 10\,cm
+	\item 15\,cm
+	\item 20\,cm
+	\item 25\,cm
+	\item 30\,cm
+\end{enumerate}
+
+\qn{48}
+The sum of the digits of a two-digit number is 11. The number exceeds the reverse of its digits by 27.
+What is the number?
+
+\begin{enumerate}
+	\item 47
+	\item 56
+	\item 65
+	\item 74
+	\item 83
+\end{enumerate}
+
+\qn{49}
+How many squares (of any size) are on a standard $3\times 3$ grid of unit squares?
+
+\begin{enumerate}
+	\item 9
+	\item 10
+	\item 12
+	\item 14
+	\item 16
+\end{enumerate}
+
+\qn{50}
+A shopkeeper mixes 2\,kg of nuts costing \$18/kg with 3\,kg of nuts costing \$12/kg.
+What is the cost per kilogram of the mixture?
+
+\begin{enumerate}
+	\item \$13.20
+	\item \$14.00
+	\item \$14.40
+	\item \$15.00
+	\item \$15.60
+\end{enumerate}
+
+\ariseendsec{NUMERICAL REASONING SECTION}
+% ============================================================
+%  SECTION 3: READING COMPREHENSION
+% ============================================================
+\fancyhead[R]{\small\textit{Section 3: Reading Comprehension}}
+\sectionbanner{SECTION 3: READING COMPREHENSION}
+\sectioninfo{35 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} Read each passage carefully before answering. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\vspace{0.2cm}
+
+\noindent\textbf{Read the following passage to answer Questions 1--12.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	Entry 14 --- 3 November
+
+	The gale arrived before midnight, though the barometer had been honest about it since Tuesday. I secured the lantern room, checked the diesel twice, and wrote to no one because there was no one left on the island who read my letters. The last supply boat had turned back at the reef mouth, leaving me with salted fish, six tins of peaches, and the company of a radio that spoke mostly static.
+
+	Entry 15 --- 4 November
+
+	Waves climbed the outer stairs as if testing their weight. I slept in forty-minute intervals, waking to the same question: is the light still turning? It was. The mechanism groaned but obeyed. In the morning I found the boat shed door gone --- not broken, simply absent, carried off like a loose hat. I counted the mooring ropes anyway, a habit older than reason.
+
+	Entry 16 --- 5 November
+
+	The storm did not pause so much as gather strength from its own echo. I saw a gannet ride a single crest for nearly a minute before the wind erased it. That bird's patience shamed me. I boiled water for tea and spilled half of it reaching for the logbook. The ink ran, but the words remained readable: \textit{Visibility nil. Horn operational. Keeper well.}
+
+	Entry 17 --- 6 November
+
+	A container washed into the cove --- blue, barnacled, stamped with a language I could not place. Inside: plastic chairs, still strapped together, and a child's raincoat folded as carefully as church linen. I left the raincoat on the rock shelf above the tide line. Some objects arrive as messages; I did not yet know what this one meant.
+
+	Entry 18 --- 7 November
+
+	The wind dropped at dawn without announcement. Silence pressed on the island harder than noise had. I walked the perimeter path, stepping over kelp ropes and shattered shell. The lens was intact. The glass had a salt crust I cleaned with fresh water I could scarcely spare. When the light fired at dusk, the beam looked thinner, as though the storm had borrowed part of it and not returned the debt.
+
+	Entry 19 --- 8 November
+
+	A fishing vessel appeared on the horizon at noon --- the first hull in eleven days. I flagged from the gallery. They answered with two short blasts. I wanted to ask whether the mainland had sent word, whether my replacement was waiting in the harbour town, whether the peaches on the mainland tasted different. Instead I signed that all was functional. Pride, or perhaps profession, made the gesture automatic.
+
+	Entry 20 --- 9 November
+
+	They brought mail, diesel, and a new assistant who looked too young for the loneliness of the job. He asked whether storms frightened me. I told him storms are loud; loneliness is quiet, and quiet lasts longer. He laughed, unsure if I was joking. I showed him how to polish the lens without leaving fingerprints that become fire at the wrong angle.
+
+	Entry 21 --- 10 November
+
+	That night we watched a freighter pass far outside the reef, steady as a thought you can hold. The assistant wrote his first entry. I read over his shoulder: \textit{Light good. Sea calm. Keeper teaching.} He had summarised a decade in four words I wished I had written myself.
+
+	\hfill\small\textit{Keeper's Log --- Cape Meridan} --- original ARise composition
+\end{tcolorbox}
+
+\qn{1}
+The keeper's supply situation during the storm is best described as:
+\begin{enumerate}
+	\item Comfortable, with plenty of fresh food delivered daily
+	\item Isolated, with limited food and no recent deliveries
+	\item Dangerous, because the diesel has completely run out
+	\item Unimportant, because the storm lasts only one day
+	\item Unknown, because the keeper stops writing in the log
+\end{enumerate}
+
+\qn{2}
+The phrase ``a habit older than reason'' (Entry 15) suggests the keeper:
+\begin{enumerate}
+	\item Performs some actions automatically through long experience
+	\item Has forgotten why he became a lighthouse keeper
+	\item No longer believes counting ropes is useful
+	\item Is too frightened to think clearly during storms
+	\item Plans to leave the island as soon as possible
+\end{enumerate}
+
+\qn{3}
+In Entry 16, the gannet mainly serves as:
+\begin{enumerate}
+	\item Proof that the storm is ending
+	\item A symbol of endurance that contrasts with the keeper's struggle
+	\item A warning that birds are nesting on the stairs
+	\item Comic relief in an otherwise serious log
+	\item Evidence that the keeper watches television for weather reports
+\end{enumerate}
+
+\qn{4}
+Why does the keeper leave the raincoat on the rock shelf?
+\begin{enumerate}
+	\item He believes it may belong to someone who needs it returned
+	\item He intends to sell the container's contents
+	\item The raincoat is too damaged to keep
+	\item Regulations require lost items to be displayed publicly
+	\item He has no room inside the lighthouse
+\end{enumerate}
+
+\qn{5}
+The description of the light beam as ``thinner'' (Entry 18) most likely reflects:
+\begin{enumerate}
+	\item Permanent damage that will end the keeper's career
+	\item The keeper's physical exhaustion and sense of depletion after the storm
+	\item A scientific error in the logbook
+	\item The assistant's poor maintenance skills
+	\item A decision to save diesel by dimming the beam
+\end{enumerate}
+
+\qn{6}
+When the fishing vessel arrives, the keeper's response shows:
+\begin{enumerate}
+	\item Anger that visitors interrupted his solitude
+	\item Professional duty overriding personal questions and loneliness
+	\item Confusion about how to operate the horn
+	\item Fear that he will be replaced immediately
+	\item Disinterest in communicating with other people
+\end{enumerate}
+
+\qn{7}
+The keeper's statement that ``loneliness is quiet, and quiet lasts longer'' implies:
+\begin{enumerate}
+	\item Storms are easier to endure than emotional isolation
+	\item The assistant should not speak during storms
+	\item Quiet weather is dangerous for shipping
+	\item The keeper prefers storms to calm seas
+	\item Loud noises damage the lighthouse lens
+\end{enumerate}
+
+\qn{8}
+The assistant's first log entry affects the keeper because it:
+\begin{enumerate}
+	\item Criticises the keeper's methods
+	\item Captures the keeper's role in a way he admires but had not expressed
+	\item Reports a mechanical failure in the lantern
+	\item Replaces the keeper's own entries
+	\item Proves the assistant has prior experience
+\end{enumerate}
+
+\qn{9}
+Which entry most clearly shows the storm's physical impact on the island's structures?
+\begin{enumerate}
+	\item Entry 14
+	\item Entry 15
+	\item Entry 19
+	\item Entry 21
+	\item Entry 20
+\end{enumerate}
+
+\qn{10}
+The overall structure of the passage is best described as:
+\begin{enumerate}
+	\item A single continuous action scene without reflection
+	\item A series of dated entries tracing a crisis and its aftermath
+	\item A letter to the mainland requesting supplies
+	\item A technical manual for lighthouse maintenance
+	\item A conversation between two keepers only
+\end{enumerate}
+
+\qn{11}
+The container in Entry 17 is significant mainly because it:
+\begin{enumerate}
+	\item Provides essential food for the keeper
+	\item Introduces a mysterious human connection to the wider world
+	\item Damages the reef and blocks shipping
+	\item Contains replacement parts for the lantern
+	\item Proves the storm was unusually mild
+\end{enumerate}
+
+\qn{12}
+The tone of the final entry (21) is best described as:
+\begin{enumerate}
+	\item Bitter and resentful
+	\item Quietly hopeful and reflective
+	\item Panicked and urgent
+	\item Humorous and mocking
+	\item Indifferent and bored
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following poem to answer Questions 13--18.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	\setlength{\parskip}{0pt}
+	\textit{The evening train exhales along the harbour line,\\
+		its windows filmed with breath and salt and fading light.\\
+		Fog folds the cranes into grey origami; gulls\\
+		appear and vanish like punctuation in the mist.\hfill 4}\\[0.15cm]
+	\textit{A woman on the platform counts her tickets twice,\\
+		then once again, as though numbers might anchor her.\\
+		The guard's whistle shrills --- a thin bright needle ---\\
+		and suddenly the carriages slide into the blur.\hfill 8}\\[0.15cm]
+	\textit{She does not board. She watches till the red tail-lamp\\
+		drifts into fog the way a thought dissolves in sleep.\\
+		The harbour keeps its cargo of unsent goodbyes;\\
+		the night, impartial, settles over rail and rope.\hfill 12}
+	
+	\hfill\small\textit{Harbour Line, 9:47\,pm} --- original ARise composition
+\end{tcolorbox}
+
+\qn{13}
+The opening image of the train ``exhales'' suggests the train is:
+\begin{enumerate}
+	\item Broken down and releasing steam
+	\item Moving slowly and wearily, almost like a living creature
+	\item Carrying medical supplies to the harbour
+	\item Empty of passengers
+	\item Arriving early
+\end{enumerate}
+
+\qn{14}
+The metaphor ``Fog folds the cranes into grey origami'' emphasises:
+\begin{enumerate}
+	\item The industrial danger of the harbour
+	\item How fog transforms sharp structures into delicate, simplified shapes
+	\item That cranes are made of paper
+	\item The woman's skill at origami
+	\item A children's game on the platform
+\end{enumerate}
+
+\qn{15}
+The woman counts her tickets repeatedly because she:
+\begin{enumerate}
+	\item Suspects the guard of cheating her
+	\item Hopes routine will give her stability at a moment of uncertainty
+	\item Plans to sell the tickets to other passengers
+	\item Cannot read the numbers on the tickets
+	\item Is required to do so by railway regulations
+\end{enumerate}
+
+\qn{16}
+The ``red tail-lamp'' in the final stanza most strongly symbolises:
+\begin{enumerate}
+	\item A warning of engine failure
+	\item The last visible connection to something departing
+	\item The woman's anger
+	\item A signal to board the train
+	\item Sunrise over the harbour
+\end{enumerate}
+
+\qn{17}
+The phrase ``cargo of unsent goodbyes'' implies the harbour:
+\begin{enumerate}
+	\item Stores physical packages that were never collected
+	\item Holds emotional experiences that were never fully expressed
+	\item Is primarily a freight port with no passenger service
+	\item Rejects messages from the mainland
+	\item Closes during foggy weather
+\end{enumerate}
+
+\qn{18}
+Which word best describes the mood of the poem?
+\begin{enumerate}
+	\item Triumphant
+	\item Melancholy
+	\item Furious
+	\item Playful
+	\item Sarcastic
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Questions 19--22: Language, grammar and vocabulary.}
+
+\qn{19}
+Which sentence uses \textbf{personification}?
+\begin{enumerate}
+	\item The wind howled through the broken window.
+	\item The committee will meet on Thursday.
+	\item She measured 165 centimetres tall.
+	\item The recipe calls for two eggs.
+	\item Brisbane is north of Melbourne.
+\end{enumerate}
+
+\qn{20}
+Which option correctly punctuates the dialogue?
+\begin{enumerate}
+	\item ``Hurry up'' called Maya we don't have much time.
+	\item ``Hurry up,'' called Maya, ``we don't have much time.''
+	\item ``Hurry up, called Maya, we don't have much time''.
+	\item ``Hurry up'', called Maya ``we don't have much time.''
+	\item Hurry up, ``called Maya, we don't have much time.''
+\end{enumerate}
+
+\qn{21}
+Choose the correctly spelled word to complete the sentence:\\
+``The archaeologist's \_\_\_\_\_ was confirmed when the artefact dated to the Bronze Age.''
+\begin{enumerate}
+	\item hypothosis
+	\item hypothesis
+	\item hypotheis
+	\item hypthesis
+	\item hypothetis
+\end{enumerate}
+
+\qn{22}
+Which sentence is grammatically correct?
+\begin{enumerate}
+	\item Neither the coaches nor the captain were willing to postpone the match.
+	\item Neither the coaches nor the captain was willing to postpone the match.
+	\item Neither the coaches or the captain was willing to postpone the match.
+	\item Neither the coaches nor the captain was willing to postponing the match.
+	\item Neither the coaches nor the captain are willing to postpone the match.
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 23--35.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	Adolescence is a period of rapid brain development, yet many schools still schedule classes as though sleep were a luxury rather than a biological requirement. During the teenage years, the hormone melatonin --- which helps regulate sleep --- is released later at night than in children or adults. As a result, many adolescents naturally feel alert in the evening and struggle to fall asleep before 11:00\,pm, even when they are physically tired.
+
+	Sleep is not merely ``rest''; it is active maintenance. During deep sleep, the brain consolidates memories, transferring information from the hippocampus (a temporary storage area) to the cortex, where long-term knowledge is organised. Studies of students learning vocabulary or mathematical procedures show that a night of adequate sleep can improve recall by 20--40\% compared with the same interval spent awake. Conversely, even modest sleep restriction --- losing one to two hours per night across a school week --- is linked to poorer attention, slower reaction times, and reduced creativity.
+
+	Emotional regulation also depends on sleep. The amygdala, which processes threat and strong emotion, becomes more reactive when people are sleep-deprived, while the prefrontal cortex, responsible for calm reasoning, works less effectively. For teenagers navigating social pressure and academic stress, this imbalance can mean sharper mood swings and impulsive decisions after poor sleep.
+
+	Unfortunately, early school start times often collide with adolescent sleep biology. Research in districts that delayed starts by 45--60 minutes reported improvements in attendance, reduced car accidents involving teen drivers, and better performance on standardised tests --- not because students studied more in the morning, but because they arrived more alert.
+
+	Practical strategies can help even when policy change is slow. Keeping a consistent bedtime on weekdays, limiting caffeine after mid-afternoon, and reducing screen brightness in the evening all support melatonin release. Napping can help temporarily, but it is not a complete substitute for a full night's sleep because deep sleep cycles take time to unfold.
+
+	Critics sometimes argue that teenagers should simply ``try harder'' to sleep earlier. Neuroscience suggests this advice misunderstands the biology involved. A more useful approach combines reasonable schedules with skills students can control: planning homework earlier in the evening, using brief outdoor activity after school to reinforce natural rhythms, and treating sleep as part of study rather than an opponent of it.
+
+	\hfill\small\textit{Sleep, Memory and Learning in Adolescence} --- original ARise composition
+\end{tcolorbox}
+
+\qn{23}
+According to the passage, adolescent melatonin release differs from adults mainly because it:
+\begin{enumerate}
+	\item Stops completely during puberty
+	\item Occurs later at night, shifting natural alertness toward evening
+	\item Happens only during afternoon naps
+	\item Is unaffected by screen use
+	\item Causes immediate sleepiness at 7:00\,pm
+\end{enumerate}
+
+\qn{24}
+The hippocampus is described as:
+\begin{enumerate}
+	\item The area where long-term knowledge is permanently stored
+	\item A temporary storage area involved in memory consolidation
+	\item The part of the brain that releases melatonin
+	\item A hormone that regulates emotion
+	\item A district policy on school start times
+\end{enumerate}
+
+\qn{25}
+Research cited in the passage links adequate sleep to:
+\begin{enumerate}
+	\item Lower melatonin production permanently
+	\item Improved memory recall compared with staying awake
+	\item Reduced need for any homework
+	\item Elimination of social pressure
+	\item Shorter school days
+\end{enumerate}
+
+\qn{26}
+Sleep deprivation affects emotional regulation by:
+\begin{enumerate}
+	\item Strengthening the prefrontal cortex while calming the amygdala
+	\item Making the amygdala more reactive and weakening calm reasoning
+	\item Removing all emotional responses
+	\item Increasing creativity in all teenagers
+	\item Replacing deep sleep with dreaming only
+\end{enumerate}
+
+\qn{27}
+Districts that delayed school start times observed:
+\begin{enumerate}
+	\item Worse attendance because students stayed up later
+	\item Improved attendance and alertness among other benefits
+	\item No change in academic performance
+	\item Increased caffeine use only
+	\item Elimination of the need for homework planning
+\end{enumerate}
+
+\qn{28}
+Which strategy does the passage recommend for supporting melatonin release?
+\begin{enumerate}
+	\item Drinking coffee in the evening
+	\item Limiting caffeine after mid-afternoon
+	\item Studying in bed until midnight
+	\item Replacing weekday sleep with weekend catch-up only
+	\item Removing all outdoor activity
+\end{enumerate}
+
+\qn{29}
+The author's attitude toward the advice that teenagers should ``try harder'' to sleep earlier is:
+\begin{enumerate}
+	\item Fully supportive
+	\item Skeptical, because it ignores adolescent biology
+	\item Indifferent
+	\item Amused and mocking
+	\item Uncertain and neutral
+\end{enumerate}
+
+\qn{30}
+The word \textbf{consolidates} in paragraph 2 most nearly means:
+\begin{enumerate}
+	\item destroys
+	\item combines and strengthens
+	\item copies illegally
+	\item postpones indefinitely
+	\item simplifies to one word
+\end{enumerate}
+
+\qn{31}
+Which title best summarises the passage?
+\begin{enumerate}
+	\item Why Teenagers Should Avoid All Technology
+	\item How Sleep Supports Learning and Emotional Balance in Adolescence
+	\item The History of School Start Times in Victoria
+	\item Comparing Adult and Child Nutrition
+	\item A Guide to Building Better Classrooms
+\end{enumerate}
+
+\qn{32}
+Napping is described as:
+\begin{enumerate}
+	\item A complete replacement for night sleep
+	\item Helpful temporarily but not a full substitute for nightly deep sleep
+	\item Harmful in all circumstances
+	\item Unrelated to memory
+	\item Required by law in some districts
+\end{enumerate}
+
+\qn{33}
+The passage suggests treating sleep as:
+\begin{enumerate}
+	\item An opponent of serious study
+	\item Part of effective study rather than separate from it
+	\item Important only on weekends
+	\item A luxury for high achievers only
+	\item Unrelated to emotional regulation
+\end{enumerate}
+
+\qn{34}
+Which statement is supported by the passage?
+\begin{enumerate}
+	\item All teenagers fall asleep easily at 8:00\,pm.
+	\item Modest sleep loss across a week can reduce attention.
+	\item Deep sleep occurs instantly when the head touches the pillow.
+	\item Delaying school starts always reduces homework loads.
+	\item Melatonin is released earlier in teenagers than in adults.
+\end{enumerate}
+
+\qn{35}
+The author's overall purpose is primarily to:
+\begin{enumerate}
+	\item Entertain readers with fictional stories about dreams
+	\item Explain scientific links between adolescent sleep and learning
+	\item Advertise a commercial sleep product
+	\item Argue that schools should abolish all testing
+	\item Describe the structure of the hippocampus for surgeons
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following two passages to answer Questions 36--42.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	\textbf{Passage A --- Student essay (extract)}\\
+	Mobile phones should be allowed in classrooms when teachers set clear rules. Phones are now tools for research, translation, and organising assignments. Banning them completely treats students like infants and ignores how the world works outside school. If a class is discussing current events, a student can verify a fact in seconds rather than guessing. Schools should teach responsible use --- including when to silence devices --- instead of pretending phones do not exist.
+
+	\textbf{Passage B --- Teacher essay (extract)}\\
+	Even brief phone notifications fracture attention. Research on ``switching costs'' shows that returning to a task after checking a message takes minutes, not seconds, and many students never fully recover the thread of a lesson. Allowing phones also increases subtle social pressure: if one student watches a video, others lose focus too. Locking phones away during class is not about distrust; it protects learning time that cannot be replayed once the bell rings.
+\end{tcolorbox}
+
+\qn{36}
+Passage A primarily argues that phones should be:
+\begin{enumerate}
+	\item Banned at all times including outside school
+	\item Allowed with structured guidance on responsible use
+	\item Used only for gaming during breaks
+	\item Replaced entirely by printed textbooks
+	\item Given only to senior students
+\end{enumerate}
+
+\qn{37}
+Passage B's main concern is that phones:
+\begin{enumerate}
+	\item Are too expensive for families
+	\item Damage attention and disrupt lessons even briefly
+	\item Cannot access educational websites
+	\item Are required for every homework task
+	\item Improve group work in all subjects
+\end{enumerate}
+
+\qn{38}
+Both passages would most likely agree that:
+\begin{enumerate}
+	\item Phones have no effect on classroom behaviour
+	\item How phones are managed in class matters
+	\item Students never use phones for research
+	\item Teachers should never set rules about devices
+	\item Learning time is unimportant
+\end{enumerate}
+
+\qn{39}
+The ``switching costs'' mentioned in Passage B refer to:
+\begin{enumerate}
+	\item Financial fees for phone plans
+	\item Time and focus lost when moving between tasks
+	\item Physical damage to phone screens
+	\item Changing classrooms between periods
+	\item Translating words into other languages
+\end{enumerate}
+
+\qn{40}
+Which statement would Passage A's author most likely support?
+\begin{enumerate}
+	\item Fact-checking during discussion can support learning
+	\item Notifications during lessons have no impact
+	\item Phones should be hidden in lockers at all times
+	\item Teachers should not discuss current events
+	\item Research tools are irrelevant to modern jobs
+\end{enumerate}
+
+\qn{41}
+Passage B describes locking phones away as:
+\begin{enumerate}
+	\item A punishment based on distrust of all teenagers
+	\item A way to protect limited learning time
+	\item Unnecessary because students self-regulate perfectly
+	\item Illegal under education policy
+	\item Useful only during examinations
+\end{enumerate}
+
+\qn{42}
+The two passages differ most strongly on whether:
+\begin{enumerate}
+	\item Phones exist in modern society
+	\item Students should complete homework
+	\item Teachers work during the school day
+	\item Classroom phone access helps or harms learning
+	\item Schools have bells between periods
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 43--46.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+	\small
+	Noah checked his map twice before the mass start, tracing the route with a gloved finger. Control 3 sat on a ridge above a marsh --- easy to overshoot if you followed the obvious track. He planned to approach from the east, where the contour lines spread gently.
+
+	At Control 2 he met Priya, who had taken the direct path and was breathing hard. ``The marsh is boggy,'' she warned. Noah nodded but kept to his plan. Twenty minutes later his compass bearing drifted --- a classic error when tired --- and he descended into reeds that swallowed his shins. The control flag was nowhere visible.
+
+	By the time he relocated to the ridge, the leaders had vanished. Noah finished outside the time limit, mud streaked to his knees. Priya, who had walked the longer safe route after the marsh, placed third. At the finish she said, ``Your plan was smart; your compass check wasn't frequent enough.'' Noah laughed, embarrassed but already mapping tomorrow's race in his head.
+
+	\hfill\small\textit{Control 3} --- original ARise composition
+\end{tcolorbox}
+
+\qn{43}
+Noah's initial plan was to reach Control 3 by:
+\begin{enumerate}
+	\item Following the direct path through the marsh
+	\item Approaching from the east along gentler contours
+	\item Copying Priya's route exactly
+	\item Skipping Control 2 entirely
+	\item Waiting for the leaders to guide him
+\end{enumerate}
+
+\qn{44}
+Noah fails to find Control 3 mainly because:
+\begin{enumerate}
+	\item He loses accuracy on his compass bearing and ends up in the marsh
+	\item His map is torn and unreadable
+	\item Priya removes the control flag
+	\item The race is cancelled due to weather
+	\item He chooses not to use a compass at all
+\end{enumerate}
+
+\qn{45}
+Priya's final comment suggests that:
+\begin{enumerate}
+	\item Planning matters, but careful navigation during the course is equally important
+	\item Noah should never use a compass
+	\item The direct path is always best
+	\item Orienteering rewards speed over strategy
+	\item Noah won the race despite being late
+\end{enumerate}
+
+\qn{46}
+The ending implies Noah is:
+\begin{enumerate}
+	\item Quitting orienteering forever
+	\item Willing to learn from the mistake and try again
+	\item Angry at Priya for warning him
+	\item Unaware that he made an error
+	\item Refusing to speak to other competitors
+\end{enumerate}
+
+\vspace{0.3cm}
+\noindent\textbf{Questions 47--50: Language, grammar and vocabulary.}
+
+\qn{47}
+Which idiom best completes the sentence?\\
+``After weeks of practice, Mia finally felt \_\_\_\_\_ about the piano recital.''
+\begin{enumerate}
+	\item under the weather
+	\item on cloud nine
+	\item caught red-handed
+	\item pulling her leg
+	\item barking up the wrong tree
+\end{enumerate}
+
+\qn{48}
+Which word is the best antonym for \textbf{SCARCE}?
+\begin{enumerate}
+	\item rare
+	\item abundant
+	\item limited
+	\item minimal
+	\item sparse
+\end{enumerate}
+
+\qn{49}
+Which sentence uses a semicolon \textbf{incorrectly}?
+\begin{enumerate}
+	\item The storm passed; the road was still blocked.
+	\item She loves chess; and she teaches beginners on Saturdays.
+	\item Bring a raincoat; the forecast mentions showers.
+	\item The experiment failed; we repeated it with new equipment.
+	\item Three teams entered; only one reached the final.
+\end{enumerate}
+
+\qn{50}
+The word \textbf{tenacious} most nearly means:
+\begin{enumerate}
+	\item weak and uncertain
+	\item stubbornly persistent
+	\item extremely noisy
+	\item temporarily confused
+	\item overly polite
+\end{enumerate}
+
+\ariseendsec{READING COMPREHENSION SECTION}
+% ============================================================
+%  SECTION 4: VERBAL REASONING
+% ============================================================
+\fancyhead[R]{\small\textit{Section 4: Verbal Reasoning}}
+\sectionbanner{SECTION 4: VERBAL REASONING}
+\sectioninfo{30 minutes}{60 questions}{NOT permitted}
+
+\textbf{Instructions:} Answer all 60 questions. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\vspace{0.2cm}
+
+\qn{1}
+Which sentence uses the correct spelling?
+\begin{enumerate}
+	\item The comitee will announce the results tomorrow.
+	\item The committee will announce the results tomorrow.
+	\item The commitee will announce the results tomorrow.
+	\item The comittee will announce the results tomorrow.
+	\item The committe will announce the results tomorrow.
+\end{enumerate}
+
+\qn{2}
+Most similar in meaning to \textbf{ABUNDANT}?
+\begin{enumerate}
+	\item scarce\item plentiful\item fragile\item hollow\item vacant
+\end{enumerate}
+
+\qn{3}
+\textbf{COMPASS} is to \textbf{NORTH} as \textbf{CALENDAR} is to:
+\begin{enumerate}
+	\item clock\item date\item season\item week\item time
+\end{enumerate}
+
+\qn{4}
+\begin{tabular}{|c|c|c|}
+	\hline oak & maple & birch \\\hline
+\end{tabular}\\[0.1cm]
+Which word best fits as a fourth?
+\begin{enumerate}
+	\item hammer\item elm\item concrete\item pencil\item river
+\end{enumerate}
+
+\qn{5}
+Which word would come \textbf{second} in dictionary order?\\
+\textit{capture, capsule, captain, captive, capacity}
+\begin{enumerate}
+	\item capacity\item captive\item captain\item capture\item capsule
+\end{enumerate}
+
+\qn{6}
+Which option, when rearranged, does \textbf{not} make a type of fruit?\\
+\textit{PEACH, BANAN, STRWABERRY, GRAPE, MANGO}
+\begin{enumerate}
+	\item PEACH\item BANAN\item STRWABERRY\item GRAPE\item MANGO
+\end{enumerate}
+
+\qn{7}
+Five books are stacked from bottom to top. History is below Science. Poetry is above Science but below Fiction. Art is at the very top.
+Which book is \textbf{second from the bottom}?
+\begin{enumerate}
+	\item History\item Science\item Poetry\item Fiction\item Art
+\end{enumerate}
+
+\qn{8}
+What is the meaning of \textbf{RESILIENT} in this sentence?\\
+\textit{``Despite several setbacks, the team remained resilient and kept training.''}
+\begin{enumerate}
+	\item easily defeated\item able to recover and persist\item unwilling to try\item confused about rules\item angry at coaches
+\end{enumerate}
+
+\qn{9}
+Word picture puzzle:\\[0.1cm]
+\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.32\textwidth]
+	\centering\large\textbf{ONCE}\\\textbf{UPON}\\\textbf{A}\\\textbf{TIME}
+\end{tcolorbox}
+Which phrase does this puzzle represent?
+\begin{enumerate}
+	\item once in a blue moon\item once upon a time\item time after time\item all at once\item for the time being
+\end{enumerate}
+
+\qn{10}
+Most similar in meaning to \textbf{MITIGATE}?
+\begin{enumerate}
+	\item worsen\item reduce\item ignore\item celebrate\item duplicate
+\end{enumerate}
+
+\qn{11}
+Alien language code: \textit{Tor} = dog; \textit{Ven} = cat; \textit{Plu Tor} = big dog; \textit{Plu Ven} = big cat.\\
+What is ``big cat''?
+\begin{enumerate}
+	\item Plu Ven\item Ven Tor\item Tor Plu\item Ven Plu\item Plu Tor Ven
+\end{enumerate}
+
+\qn{12}
+Which two words in the list have \textbf{opposite} meanings?\\
+1.\ ancient\quad 2.\ modern\quad 3.\ fragile\quad 4.\ recent\quad 5.\ sturdy
+\begin{enumerate}
+	\item 1 and 2\item 3 and 5\item 2 and 4\item 1 and 4\item 3 and 4
+\end{enumerate}
+
+\qn{13}
+A school nurse notices a student dizzy after skipping lunch. What should she do \textbf{first}?
+\begin{enumerate}
+	\item Send the student home without speaking to anyone\item Ask when the student last ate and offer a safe snack if policy allows\item Schedule a full medical scan immediately\item Ignore it because dizziness is normal\item Contact the media about cafeteria food
+\end{enumerate}
+
+\qn{14}
+Complete the bridge word:\\
+DEPOS \_ \_ \_ CHY
+\begin{enumerate}
+	\item ITI\item ITY\item ATI\item OTN\item URE
+\end{enumerate}
+
+\qn{15}
+Symbol code (each symbol stands for one word):\\
+$\circledcirc\;\heartsuit\;\triangle$ = ``Birds sing loudly.''\\
+$\square\;\circledast\;\diamondsuit$ = ``Children play quietly.''\\
+What is ``Children play quietly''?
+\begin{enumerate}
+	\item $\square\;\circledast\;\diamondsuit$\item $\circledast\;\square\;\triangle$\item $\square\;\heartsuit\;\diamondsuit$\item $\circledcirc\;\square\;\diamondsuit$\item $\square\;\circledast\;\heartsuit$
+\end{enumerate}
+
+\qn{16}
+Odd one out:
+\begin{enumerate}
+	\item violin\item trumpet\item clarinet\item cello\item hammer
+\end{enumerate}
+
+\qn{17}
+\textbf{FRAGILE} is to \textbf{STURDY} as \textbf{TRANSPARENT} is to:
+\begin{enumerate}
+	\item clear\item opaque\item hollow\item visible\item bright
+\end{enumerate}
+
+\qn{18}
+Which sentence is a valid conclusion from these two statements?\\
+All members of the chess club practise on Wednesdays.\\
+Ravi practises on Wednesdays.
+\begin{enumerate}
+	\item Ravi must be in the chess club.\item Ravi might be in the chess club, but this is not certain.\item Ravi never attends chess club.\item Ravi cannot play chess.\item Chess club meets only once a year.
+\end{enumerate}
+
+\qn{19}
+Unjumble to form a sensible sentence:\\
+\textit{scientists / the / carefully / data / recorded}
+\begin{enumerate}
+	\item Recorded scientists the carefully data.\item The scientists carefully recorded the data.\item The data scientists recorded carefully.\item Carefully the data scientists recorded.\item Scientists recorded the carefully data.
+\end{enumerate}
+
+\qn{20}
+Word picture puzzle:\\[0.1cm]
+\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.28\textwidth]
+	\centering\large\textbf{MAN}\\\textbf{OVER}\\\textbf{BOARD}
+\end{tcolorbox}
+Which phrase does this represent?
+\begin{enumerate}
+	\item board meeting\item man overboard\item over the moon\item board games\item over and out
+\end{enumerate}
+
+\qn{21}
+Not similar in meaning to \textbf{CANDID}?
+\begin{enumerate}
+	\item frank\item blunt\item evasive\item honest\item direct
+\end{enumerate}
+
+\qn{22}
+\textbf{ARCHITECT} is to \textbf{BLUEPRINT} as \textbf{AUTHOR} is to:
+\begin{enumerate}
+	\item library\item manuscript\item publisher\item pen\item chapter
+\end{enumerate}
+
+\qn{23}
+Which word completes the analogy?\\
+\textbf{PEDAL} is to \textbf{BICYCLE} as \textbf{RUDDER} is to \_\_\_\_.
+\begin{enumerate}
+	\item road\item boat\item wheel\item engine\item anchor
+\end{enumerate}
+
+\qn{24}
+If CLOUD is coded as DMPVE (each letter shifted forward one), how is STORM coded?
+\begin{enumerate}
+	\item TUPSN\item TUPSO\item TUPSM\item TUPRN\item TUPSP
+\end{enumerate}
+
+\qn{25}
+Which pair of words are synonyms?
+\begin{enumerate}
+	\item brief --- lengthy\item ancient --- modern\item rapid --- swift\item silent --- noisy\item expand --- shrink
+\end{enumerate}
+
+\qn{26}
+Five students sit in a row. Jess sits left of Omar. Omar sits left of Quinn. Quinn sits right of Priya. Priya sits left of Jess.
+Who sits in the \textbf{middle}?
+\begin{enumerate}
+	\item Priya\item Jess\item Omar\item Quinn\item Cannot be determined
+\end{enumerate}
+
+\qn{27}
+Most opposite in meaning to \textbf{EXPAND}?
+\begin{enumerate}
+	\item grow\item shrink\item widen\item stretch\item inflate
+\end{enumerate}
+
+\qn{28}
+Which word does \textbf{not} belong?
+\begin{enumerate}
+	\item glacier\item desert\item volcano\item canyon\item spreadsheet
+\end{enumerate}
+
+\qn{29}
+\textbf{TEACHER} is to \textbf{CLASSROOM} as \textbf{SURGEON} is to:
+\begin{enumerate}
+	\item stethoscope\item operating theatre\item medicine\item hospital cafeteria\item ambulance
+\end{enumerate}
+
+\qn{30}
+Choose the word that best completes the sentence:\\
+``The witness gave a \_\_\_\_\_ account, including details she had not mentioned before.''
+\begin{enumerate}
+	\item consistent\item contradictory\item silent\item invisible\item permanent
+\end{enumerate}
+
+\qn{31}
+Which two statements \textbf{together} prove that Lee finished before Sam?\\
+1.\ Lee finished before Ana.\quad 2.\ Sam finished after Ana.\\
+3.\ Ana finished before Lee.\quad 4.\ Sam finished before Ana.
+\begin{enumerate}
+	\item 1 and 2\item 2 and 3\item 3 and 4\item 1 and 4\item 2 and 4
+\end{enumerate}
+
+\qn{32}
+Anagram of \textbf{LISTEN} that means the same as ``silent'' (one word):
+\begin{enumerate}
+	\item tinsel\item enlist\item silent\item listen\item inlets
+\end{enumerate}
+
+\qn{33}
+\textbf{HUMID} is to \textbf{DRY} as \textbf{NOCTURNAL} is to:
+\begin{enumerate}
+	\item active at night\item active by day\item sleeping\item loud\item seasonal
+\end{enumerate}
+
+\qn{34}
+Which sentence uses \textbf{their/there/they're} correctly?
+\begin{enumerate}
+	\item Their going to the library after school.\item There excited about the excursion.\item They're books are on the desk.\item They're planning to submit the project tomorrow.\item The dog wagged it's tail over their.
+\end{enumerate}
+
+\qn{35}
+Word classification --- which word fits with the others?
+\begin{enumerate}
+	\item sprint\item jog\item marathon\item gallop\item whisper
+\end{enumerate}
+
+\qn{36}
+If $\bigstar=2$, $\square=5$, $\triangle=3$, find $\bigstar^2 + \square \times \triangle$.
+\begin{enumerate}
+	\item 19\item 21\item 23\item 25\item 27
+\end{enumerate}
+
+\qn{37}
+Most similar in meaning to \textbf{METICULOUS}?
+\begin{enumerate}
+	\item careless\item thorough\item rapid\item casual\item vague
+\end{enumerate}
+
+\qn{38}
+\textbf{INNOVATION} is to \textbf{INVENTION} as \textbf{EXPLORATION} is to:
+\begin{enumerate}
+	\item discovery\item map\item journey\item question\item laboratory
+\end{enumerate}
+
+\qn{39}
+Which word is spelled correctly?
+\begin{enumerate}
+	\item accomodate\item accommodate\item acommodate\item accomodation\item accommadate
+\end{enumerate}
+
+\qn{40}
+Complete the sequence of words:\\
+Monday, Wednesday, Friday, \_\_\_\_?
+\begin{enumerate}
+	\item Saturday\item Sunday\item Tuesday\item Thursday\item Monday
+\end{enumerate}
+
+\qn{41}
+\textbf{GENEROUS} is to \_\_\_\_ as \textbf{STINGY} is to \_\_\_\_.
+\begin{enumerate}
+	\item giving --- selfish\item rich --- poor\item kind --- cruel\item open --- closed\item loud --- quiet
+\end{enumerate}
+
+\qn{42}
+Which option forms the most logical sentence?\\
+\textit{although / finished / the / rain / match / continued / heavy / the}
+\begin{enumerate}
+	\item Although the rain continued the heavy match finished.\item The match continued although the heavy rain finished.\item Although the heavy rain continued, the match finished.\item The heavy although rain continued the match finished.\item Rain although the heavy continued the finished match.
+\end{enumerate}
+
+\qn{43}
+Odd one out:
+\begin{enumerate}
+	\item kilometre\item centimetre\item millilitre\item gram\item litre
+\end{enumerate}
+
+\qn{44}
+\textbf{PERMIT} is to \textbf{ALLOW} as \textbf{PROHIBIT} is to:
+\begin{enumerate}
+	\item forbid\item suggest\item encourage\item forget\item borrow
+\end{enumerate}
+
+\qn{45}
+Which word completes the analogy?\\
+\textbf{CHAPTER} is to \textbf{BOOK} as \textbf{SCENE} is to \_\_\_\_.
+\begin{enumerate}
+	\item actor\item play\item stage\item audience\item costume
+\end{enumerate}
+
+\qn{46}
+Alien language: \textit{Kla mora} = ``I eat''; \textit{Sen mora} = ``You eat''; \textit{Kla dren} = ``I sleep''.\\
+What is ``You sleep''?
+\begin{enumerate}
+	\item Sen dren\item Kla sen\item Dren sen\item Sen kla\item Mora dren
+\end{enumerate}
+
+\qn{47}
+Which word is the best antonym for \textbf{CONCEAL}?
+\begin{enumerate}
+	\item hide\item reveal\item cover\item bury\item shrink
+\end{enumerate}
+
+\qn{48}
+Ranking: Route X is longer than Route Y. Route Z is shorter than Route Y. Route W is longer than Route X.
+Which route is \textbf{shortest}?
+\begin{enumerate}
+	\item Route W\item Route X\item Route Y\item Route Z\item Routes Y and Z tie
+\end{enumerate}
+
+\qn{49}
+\textbf{CALM} is to \textbf{AGITATED} as \textbf{ORDERLY} is to:
+\begin{enumerate}
+	\item neat\item chaotic\item silent\item polite\item organised
+\end{enumerate}
+
+\qn{50}
+Which unjumbled sentence makes the \textbf{most} sense?\\
+A:\,library/quiet/the/in/remain/students/must\\
+B:\,purple/elephants/square/dance/the\\
+C:\,backwards/water/up/hill/flows\\
+D:\,fish/the/sky/swim/in/birds\\
+E:\,ancient/the/ruins/explorers/photographed/carefully
+\begin{enumerate}
+	\item A\item B\item C\item D\item E
+\end{enumerate}
+
+\qn{51}
+Most similar in meaning to \textbf{PRAGMATIC}?
+\begin{enumerate}
+	\item unrealistic\item practical\item emotional\item imaginary\item hostile
+\end{enumerate}
+
+\qn{52}
+\begin{tabular}{|c|c|c|}
+	\hline curator & archivist & registrar \\\hline
+\end{tabular}\\[0.1cm]
+Which word fits best as a fourth?
+\begin{enumerate}
+	\item gardener\item cataloguer\item athlete\item driver\item baker
+\end{enumerate}
+
+\qn{53}
+Which two statements prove Nina earns more than Sam?\\
+1.\ Nina earns more than Tom.\quad 2.\ Sam earns less than Uma.\\
+3.\ Tom earns more than Sam.\quad 4.\ Uma earns less than Tom.
+\begin{enumerate}
+	\item 1 and 3\item 2 and 4\item 3 and 4\item 1 and 4\item 1 and 2
+\end{enumerate}
+
+\qn{54}
+\textbf{FILTER} is to \textbf{WATER} as \textbf{SIEVE} is to:
+\begin{enumerate}
+	\item flour\item liquid\item air\item sand\item fire
+\end{enumerate}
+
+\qn{55}
+Not similar in meaning to \textbf{LETHARGIC}?
+\begin{enumerate}
+	\item sluggish\item energetic\item tired\item drowsy\item inactive
+\end{enumerate}
+
+\qn{56}
+Bridge word: \textbf{CON \_ \_ \_ ION}
+\begin{enumerate}
+	\item CLU\item VEN\item TRA\item CRE\item DUC
+\end{enumerate}
+
+\qn{57}
+Odd one out:
+\begin{enumerate}
+	\item thermometer\item barometer\item speedometer\item odometer\item microphone
+\end{enumerate}
+
+\qn{58}
+\textbf{QUESTION} is to \textbf{ANSWER} as \textbf{PROBLEM} is to:
+\begin{enumerate}
+	\item solution\item mystery\item error\item delay\item argument
+\end{enumerate}
+
+\qn{59}
+\textbf{INDULGENT} is to \_\_\_\_ as \textbf{AUSTERE} is to \_\_\_\_.
+\begin{enumerate}
+	\item lenient --- strict\item kind --- cruel\item rich --- poor\item warm --- cold\item generous --- stingy
+\end{enumerate}
+
+\qn{60}
+Make the best sentence from:\\
+\textit{technology/modern/sustainable/global/drives/innovation}\\
+What is the first letter of the \textbf{last} word in the best sentence?
+\begin{enumerate}
+	\item I\item D\item T\item M\item G
+\end{enumerate}
+
+\ariseendsec{VERBAL REASONING SECTION}
+% ============================================================
+%  SECTION 5: PERSUASIVE WRITING
+% ============================================================
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 4}}
+\fancyhead[R]{\small\textit{Section 5: Persuasive Writing}}
+\sectionbanner{SECTION 5: PERSUASIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=white,colframe=ariseblack,arc=2mm,boxrule=1pt]
+	\textbf{\large BACKGROUND INFORMATION}\\[0.2cm]
+	\small
+	Several Australian secondary schools are considering whether Year~8 and Year~9 students should complete a set number of \textbf{compulsory community service hours} each term --- for example, volunteering at food banks, assisting at local sporting clubs, or helping with environmental clean-ups organised through the school.
+
+	Supporters argue that structured service builds empathy, connects students with their local community, and develops responsibility beyond academic grades. They note that many students already volunteer informally and that a modest requirement could ensure all students experience the benefits.
+
+	Critics worry that compulsory service may feel insincere, add pressure for students who already balance sport, part-time work and homework, and unfairly burden families without transport options. Some suggest optional programs with strong school support would achieve the same goals without a mandate.
+
+	Pilot programs in a few regions report mixed outcomes: increased student awareness of local needs in some schools, but also complaints about scheduling and supervision when requirements were introduced quickly without consultation.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+	\centering\textbf{\large WRITING TASK}\\[0.2cm]
+	\large\textit{``All Year~8 and Year~9 students should complete compulsory community service hours each term.''}\\[0.2cm]
+	\normalsize Write a persuasive piece \textbf{either for or against} this statement.\\
+	Use the background information and your own ideas to support your argument.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+	\item State your position clearly in your opening paragraph
+	\item Support your argument with at least \textbf{two distinct reasons}
+	\item Acknowledge and counter at least one opposing viewpoint
+	\item Aim for \textbf{200--280 words}
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\ariseendsec{PERSUASIVE WRITING SECTION}
+
+% ============================================================
+%  SECTION 6: CREATIVE WRITING
+% ============================================================
+\fancyhead[R]{\small\textit{Section 6: Creative Writing}}
+\sectionbanner{SECTION 6: CREATIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+	\centering\textbf{\large WRITING TASK}\\[0.2cm]
+	\large\textit{Write a story that begins with:}\\[0.2cm]
+	\large\textit{``The last train of the night left without us, but the platform lights stayed on.''}\\[0.2cm]
+	\normalsize Continue the story in any direction you choose.\\
+	Develop characters, setting and at least one moment of tension or surprise.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+	\item Begin with the exact opening sentence provided
+	\item Use paragraphs and varied sentence lengths
+	\item Aim for \textbf{200--280 words}
+	\item You may write in first or third person
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\begin{center}
+	\begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=0.88\textwidth,arc=2mm,boxrule=1.5pt]
+		\color{white}\centering\large\textbf{END OF EXAM SET 4}\\[0.15cm]
+		\normalsize\textit{You have completed all six sections. Please review your work.}\\[0.1cm]
+		\small\textit{ARise Tutoring Practice Exam Package\ \ |\ \ \textcopyright\ ARise Tutoring 2026}
+	\end{tcolorbox}
+\end{center}
+
+\end{document}

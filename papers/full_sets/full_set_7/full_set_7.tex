@@ -1,0 +1,604 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{array,colortbl,booktabs,tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multicol}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usetikzlibrary{calc,arrows.meta,angles,quotes,intersections}
+
+\definecolor{arisegray}{RGB}{70,70,70}
+\definecolor{lightgray}{RGB}{240,240,240}
+\definecolor{medgray}{RGB}{180,180,180}
+\definecolor{ariseblack}{RGB}{15,15,15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{Page \thepage}
+\fancyfoot[R]{\textcopyright\ ARise Tutoring 2026}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{label=\textbf{\Alph*.}, leftmargin=1.5cm, itemsep=2pt}
+
+\newcommand{\sectionbanner}[1]{%
+  \begin{tcolorbox}[colback=arisegray,colframe=ariseblack,
+    width=\textwidth,arc=0mm,boxrule=0pt,top=5pt,bottom=5pt]
+    \color{white}\Large\textbf{#1}
+  \end{tcolorbox}}
+
+\newcommand{\sectioninfo}[3]{%
+  \begin{tcolorbox}[colback=lightgray,colframe=medgray,
+    width=\textwidth,boxrule=0.5pt,top=3pt,bottom=3pt]
+    \textbf{Time:} #1\quad|\quad\textbf{Questions:} #2\quad|\quad\textbf{Calculators:} #3
+  \end{tcolorbox}\vspace{0.25cm}}
+
+\newcommand{\hqn}[1]{\needspace{20\baselineskip}\vspace{0.8em}\noindent\textbf{\textit{Question #1}}\par\vspace{0.25em}}
+\newcommand{\qn}[1]{\needspace{12\baselineskip}\vspace{0.55em}\noindent\textbf{Question #1}\par\vspace{0.1em}}
+
+\newcommand{\ariseendsec}[1]{%
+  \vspace{0.4cm}
+  \begin{center}
+    \colorbox{lightgray}{\makebox[0.92\textwidth]{\textbf{END OF #1}}}\\[0.15cm]
+    \small\textit{Check your work, then proceed to the next section.}
+  \end{center}\newpage}
+
+\newcommand{\planbox}{\begin{tcolorbox}[colback=white,colframe=medgray,
+    arc=1mm,boxrule=0.5pt,title=\textbf{Planning Space (not assessed)}]
+    \vspace{3.8cm}\end{tcolorbox}\vspace{0.3cm}}
+
+\newcommand{\writinglines}[1][16]{%
+  \foreach \i in {1,...,#1}{\noindent\rule{\textwidth}{0.3pt}\\[0.52cm]}}
+
+\newcommand{\mcq}[7]{\qn{#1}#2\par\begin{enumerate}\item #3\item #4\item #5\item #6\item #7\end{enumerate}}
+\newcommand{\hmcq}[7]{\hqn{#1}#2\par\begin{enumerate}\item #3\item #4\item #5\item #6\item #7\end{enumerate}}
+
+\begin{document}
+
+\thispagestyle{empty}
+\vspace*{1cm}
+\begin{center}
+  {\Large\textbf{ARISE TUTORING}}\\[0.3cm]
+  {\Huge\textbf{YEAR 8 \& 9 SHS PRACTICE EXAM}}\\[0.9cm]
+  \begin{tcolorbox}[colback=lightgray,colframe=ariseblack,width=0.70\textwidth,arc=2mm,boxrule=1.5pt]
+    \centering
+    {\Large\textbf{EXAM SET 7}}\\[0.2cm]
+    \large Complete Practice Examination
+  \end{tcolorbox}
+  \vspace{0.7cm}
+  \begin{minipage}{0.86\textwidth}\centering\normalsize
+    \begin{tabular}{r@{\quad}l}
+      \textbf{Section 1: Mathematics} & 30 min $|$ 35 questions\\[3pt]
+      \textbf{Section 2: Numerical Reasoning} & 30 min $|$ 50 questions\\[3pt]
+      \textbf{Section 3: Reading Comprehension} & 35 min $|$ 50 questions\\[3pt]
+      \textbf{Section 4: Verbal Reasoning} & 30 min $|$ 60 questions\\[3pt]
+      \textbf{Section 5: Persuasive Writing} & 20 min $|$ 1 extended task\\[3pt]
+      \textbf{Section 6: Creative Writing} & 20 min $|$ 1 extended task\\[6pt]
+    \end{tabular}\\[0.4cm]
+    \textbf{Total Time: 2 hours 45 minutes}
+  \end{minipage}
+  \vspace{0.7cm}
+  \begin{tcolorbox}[colback=white,colframe=ariseblack,width=0.86\textwidth,arc=2mm,boxrule=1pt]
+    \centering\textbf{IMPORTANT INFORMATION}\\[0.2cm]
+    \begin{itemize}[leftmargin=1.4cm,itemsep=1pt]
+      \item Complete each section under strict timed conditions.
+      \item Calculators are \textbf{NOT} permitted in any section.
+      \item Five options (A--E) are provided for every multiple-choice question.
+      \item There is no penalty for incorrect answers, so attempt every question.
+      \item You may write on this paper for working and planning.
+    \end{itemize}
+  \end{tcolorbox}
+  \vspace{0.7cm}
+  \textbf{Student Name:}\;\underline{\hspace{7cm}}\quad\textbf{Date:}\;\underline{\hspace{3cm}}
+\end{center}
+\vfill
+\begin{center}
+  \fbox{\parbox{0.86\textwidth}{\centering\small
+  \textbf{DISCLAIMER \& COPYRIGHT}\\[0.1cm]
+  This material is the copyrighted property of ARise Tutoring. For personal student use only.
+  Unauthorised reproduction or distribution is strictly prohibited.}}
+\end{center}
+\newpage
+
+\raggedright
+
+\fancyhead[L]{\small\textit{ARise Year 8 \& 9 --- SHS Practice Exam \ |\ Exam Set 7}}
+\fancyhead[R]{\small\textit{Section 1: Mathematics}}
+\sectionbanner{SECTION 1: MATHEMATICS}
+\sectioninfo{30 minutes}{35 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}. You may write on this paper. No calculators permitted.
+
+\mcq{1}{A laser printer produces 8 pages every 5 seconds at a steady rate. How many pages does it produce in 3 minutes?}{240}{272}{288}{300}{320}
+\mcq{2}{A weather station converts temperatures using the rule $F=1.8C+32$. What is $25^\circ$C expressed in degrees Fahrenheit?}{$72^\circ$}{$75^\circ$}{$77^\circ$}{$79^\circ$}{$81^\circ$}
+\mcq{3}{A pasta recipe for 4 people uses 320 g of flour. Keeping the same proportions, how much flour is needed for 10 people?}{720 g}{760 g}{800 g}{840 g}{900 g}
+\mcq{4}{At a market stall, two pens and three notebooks cost \$13.40, while one pen and one notebook cost \$5.20. What is the cost of one notebook?}{\$2.40}{\$2.80}{\$3.00}{\$3.20}{\$3.60}
+\hqn{5}
+A community centre records how many meals it serves each day over one week.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=0.40cm,width=9cm,height=5.4cm,ymin=0,ymax=120,ytick={0,30,60,90,120},symbolic x coords={Mon,Tue,Wed,Thu,Fri},xtick=data,nodes near coords,axis lines=left,ylabel={Meals}]
+\addplot coordinates {(Mon,60) (Tue,75) (Wed,90) (Thu,45) (Fri,30)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+By what percentage did Wednesday's total exceed Thursday's total?
+\begin{enumerate}
+\item $50\%$\item $80\%$\item $90\%$\item $100\%$\item $200\%$
+\end{enumerate}
+\mcq{6}{After a 20\% pay rise, a casual worker earns \$30 per hour. What was the hourly rate before the rise?}{\$24}{\$25}{\$26}{\$27}{\$28}
+\mcq{7}{At 6 pm the temperature was $3^\circ$C. It then fell by $2^\circ$C each hour for the next four hours. What was the temperature at 10 pm?}{$-3^\circ$C}{$-4^\circ$C}{$-5^\circ$C}{$-6^\circ$C}{$-7^\circ$C}
+\mcq{8}{A prize of \$720 is shared between three clubs in the ratio $2:3:4$. How much does the club with the largest share receive?}{\$240}{\$280}{\$320}{\$360}{\$400}
+\hqn{9}
+The triangle below is isosceles, with the two marked base angles equal.
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+\coordinate (B) at (0,0);
+\coordinate (C) at (5,0);
+\coordinate (A) at (2.5,3.2);
+\draw[thick] (B)--(C)--(A)--cycle;
+\node[below] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[above] at (A) {$A$};
+\pic[draw,thick,"$40^\circ$" {font=\scriptsize},angle radius=0.6cm]{angle=B--A--C};
+\pic[draw,thick,"$x$" {font=\scriptsize},angle radius=0.55cm]{angle=C--B--A};
+\end{tikzpicture}
+\end{center}
+What is the size of each base angle $x$?
+\begin{enumerate}
+\item $60^\circ$\item $65^\circ$\item $70^\circ$\item $75^\circ$\item $80^\circ$
+\end{enumerate}
+\mcq{10}{A box of mixed counters holds 4 red, 6 green and 5 yellow counters. One counter is taken at random. What is the probability that it is \textbf{not} green?}{$\dfrac{2}{5}$}{$\dfrac{3}{5}$}{$\dfrac{2}{3}$}{$\dfrac{9}{11}$}{$\dfrac{6}{15}$}
+\mcq{11}{A savings app starts with a balance of 3 points and doubles the balance every day. What is the balance on the sixth day?}{48}{72}{96}{108}{192}
+\mcq{12}{Maya spends $\dfrac{1}{3}$ of her money on a book and then $\dfrac{1}{4}$ of what is left on a snack. She has \$9 remaining. How much did she start with?}{\$15}{\$16}{\$18}{\$20}{\$24}
+\mcq{13}{A cyclist rides 30 km at 15 km/h and then a further 30 km at 10 km/h. What is her average speed for the whole journey?}{11 km/h}{12 km/h}{12.5 km/h}{13 km/h}{13.5 km/h}
+\hmcq{14}{The table shows the marks six students scored on a quiz.\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|c|c|c|c|}\hline Student & P & Q & R & S & T & U\\\hline Mark & 14 & 9 & 18 & 11 & 16 & 12\\\hline\end{tabular}\end{center}What is the median mark?}{12}{12.5}{13}{13.5}{14}
+\mcq{15}{A rectangular garden bed measures 14 m by 9 m. A square of side 3 m is dug out of one corner for a pond. What area of garden bed remains?}{108 m$^2$}{114 m$^2$}{117 m$^2$}{120 m$^2$}{126 m$^2$}
+\mcq{16}{In a school of 600 students, 55\% are girls. Of the girls, 40\% play a team sport. How many girls play a team sport?}{120}{128}{132}{140}{150}
+\mcq{17}{A fish tank measures 40 cm by 25 cm by 30 cm. How many litres of water does it hold when completely full? (1 litre = 1000 cm$^3$.)}{25}{28}{30}{32}{36}
+\mcq{18}{A straight line passes through the points $(1,2)$ and $(5,14)$. What is the gradient of the line?}{2}{2.5}{3}{3.5}{4}
+\hqn{19}
+A drone flies 9 km due east and then 12 km due north, as shown.
+\begin{center}
+\begin{tikzpicture}[scale=0.5]
+\coordinate (O) at (0,0);
+\coordinate (E) at (9,0);
+\coordinate (N) at (9,12);
+\draw[thick,->] (O)--(E) node[midway,below]{9 km};
+\draw[thick,->] (E)--(N) node[midway,right]{12 km};
+\draw[thick,dashed] (O)--(N);
+\node[left] at (O) {Start};
+\node[right] at (N) {Finish};
+\end{tikzpicture}
+\end{center}
+How far is the drone from its starting point in a straight line?
+\begin{enumerate}
+\item 13 km\item 14 km\item 15 km\item 16 km\item 21 km
+\end{enumerate}
+\mcq{20}{What is the size of each interior angle of a regular octagon?}{$120^\circ$}{$128^\circ$}{$135^\circ$}{$140^\circ$}{$144^\circ$}
+\mcq{21}{Cinema tickets cost \$7 each. Ravi has \$50 but must keep \$8 aside for the bus home. What is the greatest number of tickets he can buy?}{4}{5}{6}{7}{8}
+\mcq{22}{A \$250 coat is reduced by 30\% in a sale. At the till, a member receives a further 10\% off the sale price. What does the member pay?}{\$150.00}{\$157.50}{\$160.00}{\$162.50}{\$175.00}
+\mcq{23}{Two lighthouses flash together at midnight. One flashes every 12 seconds and the other every 18 seconds. After how many seconds do they next flash together?}{30}{36}{48}{54}{72}
+\hqn{24}
+A ladder 13 m long leans against a vertical wall with its base 5 m from the wall.
+\begin{center}
+\begin{tikzpicture}[scale=0.45]
+\coordinate (B) at (0,0);
+\coordinate (W) at (0,12);
+\coordinate (F) at (5,0);
+\draw[thick] (B)--(W);
+\draw[thick] (B)--(F);
+\draw[very thick] (F)--(W) node[midway,above right]{13 m};
+\node[below] at (2.5,0) {5 m};
+\draw (0,0.6)--(0.6,0.6)--(0.6,0);
+\end{tikzpicture}
+\end{center}
+How far up the wall does the ladder reach?
+\begin{enumerate}
+\item 10 m\item 11 m\item 12 m\item 12.5 m\item 13 m
+\end{enumerate}
+\mcq{25}{The mean of six numbers is 14. When the number 9 is removed, what is the mean of the remaining five numbers?}{14}{14.5}{15}{15.5}{16}
+\mcq{26}{On a map drawn to a scale of $1:50\,000$, two towns are 6 cm apart. What is the actual distance between the towns?}{2.5 km}{3 km}{3.5 km}{4 km}{5 km}
+\mcq{27}{A trader buys 20 identical shirts for \$240 in total and sells them all at \$18 each. What is the profit as a percentage of the total cost?}{25\%}{30\%}{40\%}{50\%}{60\%}
+\hqn{28}
+The travel graph shows a delivery van's distance from the depot during one trip.
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\draw[thick,->] (0,0)--(7,0) node[right]{Time (h)};
+\draw[thick,->] (0,0)--(0,5) node[above]{Distance (km)};
+\draw[thick] (0,0)--(2,4)--(4,4)--(6,0);
+\foreach \x in {1,...,6} \draw (\x,0.08)--(\x,-0.08) node[below,font=\scriptsize]{\x};
+\foreach \y in {1,...,4} \draw (0.08,\y*1)--(-0.08,\y*1) node[left,font=\scriptsize]{\the\numexpr\y*10\relax};
+\end{tikzpicture}
+\end{center}
+For how long was the van stationary (not changing its distance from the depot)?
+\begin{enumerate}
+\item 1 hour\item 2 hours\item 3 hours\item 4 hours\item it was never stationary
+\end{enumerate}
+\mcq{29}{Sara is three times as old as her brother. In six years she will be twice as old as he is then. How old is Sara now?}{12}{15}{18}{21}{24}
+\mcq{30}{Light travels about $3\times10^{5}$ km each second. Approximately how far does it travel in 4 seconds?}{$1.2\times10^{5}$ km}{$1.2\times10^{6}$ km}{$3\times10^{6}$ km}{$7\times10^{5}$ km}{$12\times10^{4}$ km}
+\mcq{31}{Which of the following values is the largest?}{$\dfrac{5}{8}$}{$0.6$}{$62\%$}{$\dfrac{3}{5}$}{$0.58$}
+\mcq{32}{A book lies open. The product of the two facing page numbers is 552. What is the sum of those two page numbers?}{45}{47}{49}{51}{53}
+\mcq{33}{An open box (with no lid) is shaped like a cube of side 5 cm. What total area of card is needed to make its five faces?}{100 cm$^2$}{125 cm$^2$}{150 cm$^2$}{175 cm$^2$}{216 cm$^2$}
+\mcq{34}{A spinner numbered 1 to 4 is spun twice and the two numbers are added. What is the probability that the total is 5?}{$\dfrac{1}{8}$}{$\dfrac{3}{16}$}{$\dfrac{1}{4}$}{$\dfrac{5}{16}$}{$\dfrac{1}{2}$}
+\mcq{35}{A square has the same area as a rectangle measuring 16 cm by 4 cm. What is the side length of the square?}{6 cm}{7 cm}{8 cm}{9 cm}{10 cm}
+
+\ariseendsec{MATHEMATICS SECTION}
+
+\fancyhead[R]{\small\textit{Section 2: Numerical Reasoning}}
+\sectionbanner{SECTION 2: NUMERICAL REASONING}
+\sectioninfo{30 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}. Focus on patterns and efficient reasoning. No calculators permitted.
+
+\mcq{1}{Find the next term: $6,\ 11,\ 21,\ 41,\ 81,\ \ldots$}{121}{141}{161}{162}{201}
+\mcq{2}{In each trio, the third number is found from the first two by the same rule. Which trio follows the rule used in $(3,5,4)$, $(4,7,9)$ and $(6,5,31)$?}{$(4,2,12)$}{$(5,6,18)$}{$(6,5,31)$}{$(7,3,40)$}{$(8,1,62)$}
+\hmcq{3}{In each row the right-hand number follows the same rule. Find the missing number.\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|}\hline 2 & 5 & 9\\\hline 3 & 4 & 11\\\hline 5 & 2 & \textbf{?}\\\hline\end{tabular}\end{center}}{7}{8}{9}{10}{11}
+\mcq{4}{A number is multiplied by 4, and then 7 is subtracted, giving 29. What was the original number?}{8}{9}{10}{11}{12}
+\mcq{5}{A code shifts every letter three places forward in the alphabet. What does \textbf{HELP} become?}{KHOS}{KHOT}{IFMQ}{KGOS}{JHOS}
+\mcq{6}{Find the next term: $1,\ 8,\ 27,\ 64,\ \ldots$}{100}{116}{125}{144}{216}
+\mcq{7}{Two beacons flash together at midnight. One flashes every 12 seconds and the other every 18 seconds. After how many seconds do they next flash together?}{24}{30}{36}{48}{54}
+\mcq{8}{Using $A=1$, $B=2$, and so on, what is the total value of the letters in the word \textbf{MATHS}?}{59}{60}{61}{62}{63}
+\mcq{9}{Find the missing term: $2,\ 9,\ 4,\ 16,\ 6,\ 25,\ 8,\ \textbf{?}$}{10}{30}{36}{49}{64}
+\hmcq{10}{Use the table below for Questions 10 and 11.\\[0.15cm]\begin{center}\begin{tabular}{|l|c|c|}\hline Stall & Sales (\$) & Costs (\$)\\\hline Cakes & 120 & 45\\\hline Books & 90 & 20\\\hline Plants & 150 & 70\\\hline Crafts & 80 & 25\\\hline\end{tabular}\end{center}Which stall made the greatest profit (sales minus costs)?}{Cakes}{Books}{Plants}{Crafts}{Cakes and Plants}
+\mcq{11}{Using the same table, what was the total profit made by all four stalls together?}{\$260}{\$270}{\$280}{\$290}{\$300}
+\mcq{12}{Beads are threaded in the repeating pattern red, red, blue, green, then repeat. What colour is the 50th bead?}{red}{blue}{green}{yellow}{cannot be determined}
+\mcq{13}{A labelling machine prints A1, C3, F5, J7, $\ldots$ What is the next label?}{O9}{N9}{O8}{P9}{N8}
+\mcq{14}{A choir has boys and girls in the ratio $3:5$. If there are 32 members altogether, how many are girls?}{12}{16}{18}{20}{24}
+\mcq{15}{A wooden cube is painted on all faces and then cut into 64 equal smaller cubes. How many of the small cubes have no painted faces at all?}{4}{6}{8}{12}{16}
+\mcq{16}{Which number does \textbf{not} belong? $16,\ 25,\ 36,\ 49,\ 50,\ 64$}{25}{36}{49}{50}{64}
+\mcq{17}{Find the next term: $3,\ 7,\ 12,\ 18,\ 25,\ \ldots$}{31}{32}{33}{34}{35}
+\mcq{18}{The mean of five numbers is 20. Four of the numbers are 15, 18, 22 and 25. What is the fifth number?}{18}{19}{20}{22}{24}
+\hmcq{19}{In each row the right-hand number is found from the other two by the same rule. Find the missing number.\\[0.15cm]\begin{center}\begin{tabular}{|c|c|c|}\hline 3 & 4 & 14\\\hline 5 & 2 & 14\\\hline 6 & 3 & \textbf{?}\\\hline\end{tabular}\end{center}}{16}{17}{18}{20}{21}
+\mcq{20}{A shop codes prices so that \$10 is K, \$15 is L and \$20 is M. Following the same pattern, which letter represents \$35?}{N}{O}{P}{Q}{R}
+\mcq{21}{In a made-up language, \textit{vel} means red, \textit{tam} means apple and \textit{ros} means sweet. What is the most likely meaning of \textit{ros tam}?}{apple sweet}{sweet apple}{red apple}{sweet red}{apple red}
+\mcq{22}{Find the next term: $3,\ 4,\ 7,\ 11,\ 18,\ 29,\ \ldots$}{40}{44}{47}{48}{50}
+\mcq{23}{In a class vote, Maya has three times as many votes as Tom, and Lara has 5 more votes than Tom. Altogether they have 65 votes. How many votes does Tom have?}{10}{11}{12}{13}{14}
+\mcq{24}{Which pair has the same relationship as $8:64$?}{$5:25$}{$5:30$}{$5:35$}{$5:40$}{$5:45$}
+\mcq{25}{If \textbf{NORTH} is written in code as \textbf{OPSUI}, how is \textbf{WEST} written?}{XFTU}{XFUT}{VDRS}{XGUU}{XFSU}
+\mcq{26}{A code turns a three-digit number into a single number: $235\to 30$ and $142\to 8$. What is the code for $324$?}{18}{20}{24}{27}{30}
+\mcq{27}{The multiples of 3 are listed in order: $3,\ 6,\ 9,\ 12,\ \ldots$ What is the 15th number in the list?}{42}{45}{48}{51}{54}
+\hmcq{28}{Use the timetable below for Questions 28 and 29.\\[0.15cm]\begin{center}\begin{tabular}{|l|c|c|}\hline Route & Departs & Arrives\\\hline 1 & 8:05 & 8:47\\\hline 2 & 8:20 & 8:55\\\hline 3 & 8:35 & 9:20\\\hline 4 & 8:50 & 9:28\\\hline\end{tabular}\end{center}Which route has the shortest journey time?}{Route 1}{Route 2}{Route 3}{Route 4}{Routes 1 and 3}
+\mcq{29}{Using the same timetable, how many minutes after Route 2 departs does Route 4 arrive?}{60}{64}{68}{72}{76}
+\mcq{30}{Which value is closest to $\dfrac{1}{3}$?}{$0.30$}{$0.34$}{$0.35$}{$0.40$}{$0.25$}
+\mcq{31}{A sequence alternates ``add 6'' and ``double'': $3,\ 9,\ 18,\ 24,\ 48,\ \ldots$ What is the next term?}{52}{54}{56}{96}{100}
+\mcq{32}{How many digits are used altogether to write the whole numbers from 1 to 100?}{189}{190}{192}{195}{200}
+\mcq{33}{The letters in positions 2, 3, 5, 7 and 11 of the alphabet are B, C, E, G and K. Which letter would come next in this pattern?}{L}{M}{N}{O}{P}
+\mcq{34}{Which pair has the same relationship as $7:49$?}{$9:63$}{$9:72$}{$9:81$}{$9:90$}{$9:99$}
+\mcq{35}{Find the next term: $1,\ 3,\ 6,\ 10,\ 15,\ \ldots$}{18}{20}{21}{24}{25}
+\mcq{36}{Four apples cost the same as three pears. If 12 apples cost \$6, how much do 9 pears cost?}{\$5}{\$6}{\$7}{\$8}{\$9}
+\mcq{37}{A machine uses the rule ``multiply by 3, then subtract 2''. Starting with 4, what is the third number produced after 4?}{26}{28}{80}{82}{84}
+\mcq{38}{Find the next term: $1,\ 2,\ 4,\ 7,\ 11,\ 16,\ \ldots$}{20}{21}{22}{23}{24}
+\hmcq{39}{Use this rule for Questions 39 and 40: a plumber charges a fixed call-out fee plus \$30 for each hour of work. A two-hour job costs \$95.\\[0.1cm]What is the call-out fee?}{\$30}{\$32}{\$35}{\$38}{\$40}
+\mcq{40}{Using the same rule, how much would a five-hour job cost?}{\$175}{\$180}{\$185}{\$190}{\$195}
+\mcq{41}{A code divides each number by 4: $28\to 7$, $36\to 9$ and $20\to 5$. What is the code for $48$?}{8}{10}{11}{12}{14}
+\mcq{42}{Find the next term: $200,\ 196,\ 188,\ 176,\ 160,\ \ldots$}{136}{138}{140}{144}{148}
+\mcq{43}{A number machine changes 5 to 13, 8 to 22 and 12 to 34. What does it change 10 into?}{26}{27}{28}{30}{32}
+\mcq{44}{If 25\% of a number is 14, what is 75\% of the same number?}{38}{40}{42}{44}{56}
+\mcq{45}{In a race, Noor finished ahead of Priya, Priya finished ahead of Sam, and Liam finished ahead of Noor. Who finished second?}{Liam}{Noor}{Priya}{Sam}{Cannot be determined}
+\mcq{46}{In a queue, Tom is 9th from the front and 7th from the back. How many people are in the queue?}{14}{15}{16}{17}{18}
+\mcq{47}{A pattern of figures uses 5, 6, 7 and 8 dots in its four rows. How many dots are there altogether?}{24}{26}{28}{30}{32}
+\mcq{48}{A clock gains 3 minutes every hour. It is set correctly at 9:00 am. What time will it show when the real time is 3:00 pm?}{3:15 pm}{3:18 pm}{3:21 pm}{2:42 pm}{3:24 pm}
+\mcq{49}{If $\triangle=3$, $\square=9$ and $\circ=4$, what is the value of $\triangle\times\square-\circ^2$?}{9}{11}{13}{15}{17}
+\mcq{50}{A tile pattern uses 2 tiles in figure 1, 5 tiles in figure 2 and 8 tiles in figure 3, adding 3 each time. How many tiles are in figure 10?}{26}{27}{29}{30}{32}
+
+\ariseendsec{NUMERICAL REASONING SECTION}
+
+\fancyhead[R]{\small\textit{Section 3: Reading Comprehension}}
+\sectionbanner{SECTION 3: READING COMPREHENSION}
+\sectioninfo{35 minutes}{50 questions}{NOT permitted}
+
+\textbf{Instructions:} Read each passage carefully before answering. Choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\noindent\textbf{Read the following passage to answer Questions 1--13.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+The number 9 bus was not the number 19, but Tessa only realised this somewhere between the river and a suburb she had never heard of. She had been rereading the same paragraph of her library book, mouthing the words the way she did when she wanted to disappear into them, and by the time she looked up the familiar shops had been replaced by warehouses, a paint factory, and a long fence covered in faded posters.
+
+For a moment her stomach dropped the way it did on the first hill of a roller-coaster. Then she did the sensible thing and told herself it was only a bus. Buses, after all, came back. She would ride to the end of the line and ride home again, and the only thing she would lose was an afternoon.
+
+It was at the second-to-last stop that the man got on. He was older than her grandfather, with a small wheeled suitcase and a piece of paper folded so many times it had gone soft at the creases. He sat across from Tessa and studied the paper, then the window, then the paper again, as if the two might eventually agree.
+
+``Excuse me,'' he said at last, in careful, deliberate English. ``This bus --- it goes to the hospital? My daughter, she is there. Today.'' He held out the paper. On it, in handwriting that was not his, was the name of a hospital and a bus number. The number was 19.
+
+Tessa felt the small click of two facts fitting together. ``You're on the wrong bus,'' she said. ``But so am I. So we can fix it together.''
+
+She could have simply pointed and gone back to her book. Instead she walked him to the front and asked the driver, who was kind but unhurried, and learned that the 19 left from a stop they had passed ten minutes earlier. They got off at the next stop, crossed beneath a humming overpass, and waited on a bench while Tessa worked out the return route on the timetable bolted to the shelter.
+
+The man told her, in pieces, about his daughter and the new baby, and about the city he had flown from, where the buses were green and never on time. Tessa told him about the paragraph she kept rereading. When the 19 finally sighed up to the kerb, he insisted she take the seat by the window.
+
+They reached the hospital as the afternoon light turned the colour of weak tea. The man shook her hand with both of his, said a word in his own language that she did not understand but somehow did, and wheeled his suitcase through the sliding doors.
+
+Tessa rode home on the correct bus at last. She did not open her book. She watched the warehouses give way to the river, and then to the shops she knew, and thought that getting lost was not always the same as wasting time. Some afternoons, she decided, were not lost at all --- only spent on something she had not planned to find.
+
+\hfill\small\textit{The Wrong Bus}
+\end{tcolorbox}
+
+\mcq{1}{What does Tessa first realise at the start of the passage?}{She has lost her library book}{She has boarded the wrong bus}{The bus has broken down}{She has missed her stop on the way home}{The driver is going the wrong way}
+\mcq{2}{The comparison of her stomach dropping to ``the first hill of a roller-coaster'' mainly conveys:}{excitement about an adventure}{a sudden feeling of alarm}{boredom on a long trip}{physical illness}{anger at the driver}
+\mcq{3}{How does Tessa calm herself after realising her mistake?}{She telephones her parents}{She reminds herself that buses return and she will simply lose an afternoon}{She gets off immediately}{She asks another passenger for help}{She decides to walk home}
+\mcq{4}{Why does the older man keep looking between the paper and the window?}{He is admiring the view}{He is trying to match his written instructions to where he actually is}{He is checking the time}{He is reading a story}{He is looking for Tessa's stop}
+\mcq{5}{The ``small click of two facts fitting together'' refers to Tessa realising that:}{the man is her grandfather}{they are both heading to the same suburb}{the man needs the number 19, the same bus she should have taken}{the bus is about to turn around}{the man cannot speak English}
+\mcq{6}{The sentence ``She could have simply pointed and gone back to her book'' is included to emphasise that Tessa:}{was too shy to help}{chose to help the man rather than ignore him}{disliked reading}{wanted to get rid of the man}{was unsure of the route}
+\mcq{7}{Which detail best shows that the man has come from another country?}{He carries a wheeled suitcase}{He is older than Tessa's grandfather}{He speaks careful English and describes a city with green buses}{He sits across from Tessa}{He is visiting a hospital}
+\mcq{8}{The phrase ``as if the two might eventually agree'' suggests that the man:}{is arguing with another passenger}{hopes the paper and the view will finally match}{has fallen asleep}{knows exactly where he is}{is annoyed with Tessa}
+\mcq{9}{Why does the man insist that Tessa take the window seat?}{He feels unwell}{He wants to show his gratitude}{He cannot see out of it}{He is afraid of the window}{The driver asked him to}
+\mcq{10}{The detail that he says ``a word ... that she did not understand but somehow did'' suggests that:}{Tessa has studied his language}{thanks can be understood even across a language barrier}{the man was speaking English}{Tessa was only pretending to understand}{the word was written on the paper}
+\mcq{11}{The closing idea that ``getting lost was not always the same as wasting time'' expresses the theme that:}{public transport is unreliable}{unplanned experiences can turn out to be valuable}{children should not travel alone}{reading is a waste of time}{mistakes should always be avoided}
+\mcq{12}{The passage is told mainly from the point of view of:}{the bus driver}{the older man}{Tessa}{the man's daughter}{an unnamed passenger}
+\mcq{13}{Which word best describes Tessa's behaviour towards the man?}{indifferent}{considerate}{boastful}{impatient}{fearful}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following poem to answer Questions 14--19.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+\setlength{\parskip}{0pt}
+\textit{The night train stitches town to town\\
+with one long thread of yellow light;\\
+the paddocks turn their shoulders round\\
+and hand their darkness to the night.\\
+\\
+Inside, the windows hold our faces\\
+laid like coins on moving glass,\\
+while sleeping strangers keep their places\\
+and stations rise, and blur, and pass.\\
+\\
+I count the towns I cannot see\\
+by sudden lamps that flare and fade ---\\
+each one a life that is not me,\\
+each one a small, lit promise made.}
+
+\hfill\small\textit{Night Train}
+\end{tcolorbox}
+
+\mcq{14}{The image of the train that ``stitches town to town'' suggests that the train:}{damages the towns}{joins separate places together}{moves very slowly}{is breaking down}{carries cloth}
+\mcq{15}{When the paddocks ``hand their darkness to the night'', the poet is:}{describing a literal exchange of objects}{giving the paddocks human-like actions}{complaining about the weather}{describing sunrise}{listing types of farmland}
+\mcq{16}{The simile ``our faces / laid like coins on moving glass'' refers to:}{money on a table}{passengers' reflections in the window}{the train's headlights}{stars in the sky}{coins dropped on the floor}
+\mcq{17}{The list ``stations rise, and blur, and pass'' mainly conveys:}{the slowness of the journey}{the quick motion of the train past the stations}{the size of the stations}{the noise of the crowd}{the danger of the trip}
+\mcq{18}{The speaker counts towns ``by sudden lamps'' because:}{the lamps are more interesting than the towns}{it is too dark to see the towns themselves}{the train has stopped at each one}{the lamps are inside the carriage}{the towns have no names}
+\mcq{19}{The overall tone of the poem is best described as:}{angry and bitter}{reflective and quietly wondering}{frightened and tense}{comic and silly}{cold and scientific}
+
+\vspace{0.3cm}
+\noindent\textbf{Answer Questions 20--24 about language and expression.}
+
+\mcq{20}{Which sentence is punctuated correctly?}{``Wait for me'' called Sam, ``I'm nearly ready.''}{``Wait for me,'' called Sam, ``I'm nearly ready.''}{``Wait for me, called Sam, I'm nearly ready.''}{``Wait for me,'' called Sam ``I'm nearly ready.''}{``Wait for me'', called Sam, ``I'm nearly ready.''}
+\mcq{21}{Choose the word that best completes the sentence: Although the track looked \underline{\hspace{1.2cm}}, the hikers found it surprisingly easy.}{daunting}{gentle}{flat}{inviting}{ordinary}
+\mcq{22}{Which sentence uses the apostrophe correctly?}{The childrens' coats were left in the hall.}{The children's coats were left in the hall.}{The childrens coat's were left in the hall.}{The childrens coats were left in the hall.}{The children's coat's were left in the hall.}
+\mcq{23}{Which word is closest in meaning to \textbf{reluctant} in the sentence ``He gave a reluctant nod''?}{eager}{unwilling}{cheerful}{sudden}{careless}
+\mcq{24}{Which option is the most concise revision of ``Due to the fact that it was raining, the match was cancelled''?}{Owing to the reason of rain, the match was cancelled.}{Because it was raining, the match was cancelled.}{The match was cancelled due to the fact of rain happening.}{It was raining, which was why the cancellation of the match occurred.}{The rain being the reason, the match was therefore cancelled.}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 25--37.}
+
+\begin{tcolorbox}[breakable,colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+It is easy to think of soil as simply dirt: the brown stuff that clings to boots and needs to be swept off the kitchen floor. Yet a single handful of healthy soil can contain more living organisms than there are people on Earth. Beneath every garden and football field lies a crowded, busy world that most of us never see.
+
+Soil is not one thing but many. It is a mixture of tiny pieces of rock, water, air, and the broken-down remains of plants and animals. Mixed through all of this are living creatures: bacteria, fungi, worms, insects and the threadlike roots of plants. These organisms do not simply live in the soil; they build it, constantly recycling dead material into nutrients that growing plants can use.
+
+Earthworms are perhaps the most famous of soil's workers. As they tunnel, they swallow soil, digest the scraps of food it contains, and leave behind casts that are richer in nutrients than the soil around them. Their tunnels also let air and water move downward, which helps roots breathe and stops rain from simply running off the surface.
+
+Less visible, but just as important, are fungi. Many plants form partnerships with fungi whose fine threads spread far through the soil, reaching water and minerals that roots alone could never touch. In exchange, the plant shares some of the sugar it makes in its leaves. Neither partner could do as well alone; together they thrive.
+
+This hidden activity matters far beyond the garden. Healthy soil stores carbon, filters water, and supports almost all of the food that humans eat. When soil is damaged --- stripped of plants, packed down by heavy machinery, or washed away by rain --- these benefits are lost, sometimes for generations. A few centimetres of fertile topsoil can take hundreds of years to form, yet can be blown or washed away in a single season.
+
+For a long time, farming often treated soil as little more than a surface to grow crops on, to be fed with chemicals whenever it grew tired. More recently, many farmers and scientists have begun to think differently. They protect soil by keeping it covered with plants, disturbing it as little as possible, and growing a wide variety of crops so that different roots and organisms can flourish. The aim is to feed the living community in the soil, not just the crop above it.
+
+None of this is dramatic. Soil does its work slowly and silently, asking for no thanks. But the next time you scrape mud from your shoes, it is worth remembering that you are standing on one of the planet's most crowded and hardworking cities --- a city that helps feed the world without anyone noticing it is there.
+
+\hfill\small\textit{The Hidden Life of Soil}
+\end{tcolorbox}
+
+\mcq{25}{The main purpose of the passage is to:}{teach readers how to grow vegetables}{explain that soil is a living system that is important to life}{argue that gardens should be banned}{describe the history of farming machinery}{compare two types of rock}
+\mcq{26}{The statement that a handful of soil can hold ``more living organisms than there are people on Earth'' is used to emphasise:}{how dirty soil is}{how densely full of life soil is}{how heavy soil is}{how rare healthy soil has become}{how slowly soil forms}
+\mcq{27}{Soil is described as ``not one thing but many'' because it:}{changes colour in different seasons}{is a mixture of materials and living things}{can be found everywhere}{is difficult to define}{belongs to many owners}
+\mcq{28}{According to the passage, earthworm casts are:}{harmful to plant roots}{richer in nutrients than the surrounding soil}{made entirely of rock}{the cause of soil damage}{poisonous to fungi}
+\mcq{29}{Worm tunnels help plants mainly by:}{providing food for birds}{letting air and water reach the roots}{killing harmful insects}{making soil heavier}{producing sugar}
+\mcq{30}{The relationship between many plants and fungi is best described as:}{harmful to both}{competitive}{mutually beneficial}{completely one-sided}{temporary and rare}
+\mcq{31}{The sentence ``Neither partner could do as well alone'' shows that the relationship is:}{dangerous}{cooperative}{accidental}{unequal}{unnecessary}
+\mcq{32}{Why does the author mention that topsoil can take hundreds of years to form?}{to prove that soil is boring}{to show how valuable and hard to replace it is}{to explain how farms make money}{to encourage faster farming}{to describe how rocks are made}
+\mcq{33}{The phrase ``fed with chemicals whenever it grew tired'' suggests that older farming treated soil as:}{a living community to nurture}{a lifeless surface to prop up}{too precious to touch}{a source of pollution}{a place for wildlife}
+\mcq{34}{Newer approaches to farming aim mainly to:}{remove all insects from fields}{support the living community within the soil}{grow only one type of crop}{replace soil with chemicals}{cover fields with concrete}
+\mcq{35}{The word \textbf{flourish} in the passage is closest in meaning to:}{disappear}{thrive}{struggle}{rest}{spread thinly}
+\mcq{36}{The comparison of soil to a ``city'' in the final paragraph emphasises that soil is:}{empty and quiet}{busy and full of life}{dirty and unwanted}{built by humans}{found only in towns}
+\mcq{37}{The overall tone of the passage is best described as:}{informative and appreciative}{angry and accusing}{sad and hopeless}{playful and joking}{uncertain and confused}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following two passages to answer Questions 38--44.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+\textbf{Passage A}\\
+Our school library should start lending board games as well as books. Many students cannot afford to buy good games at home, and borrowing them would let everyone enjoy strategy, teamwork and problem-solving. Board games also bring students together face to face, away from screens, and could make the library a livelier, more welcoming place at lunchtime.
+
+\medskip
+\textbf{Passage B}\\
+Lending board games sounds fun, but it brings practical problems. Games have dozens of small pieces that are easily lost, leaving the next borrower with an incomplete set. The library is also meant to be a quiet place for reading and study, and game-playing can be noisy. Rather than replacing the library's role, a weekly games afternoon in the hall might serve students better.
+
+\hfill\small\textit{Two Views on Lending Board Games}
+\end{tcolorbox}
+
+\mcq{38}{What is the main difference between the two passages?}{Passage A supports lending board games from the library, while Passage B prefers a separate games afternoon}{Passage A is about books, while Passage B is about sport}{Passage A dislikes games, while Passage B supports them}{Passage A wants a quieter library, while Passage B wants a noisier one}{Passage A and Passage B both oppose board games}
+\mcq{39}{According to Passage A, one benefit of lending board games is that it would:}{make the library quieter}{let students who cannot afford games still play them}{reduce the number of books borrowed}{replace lunchtime entirely}{remove all screens from the school}
+\mcq{40}{Passage B's strongest concern is that:}{games are too difficult for students}{small pieces could be lost and games could be noisy}{board games are too expensive to buy}{students dislike playing games}{the hall is too small}
+\mcq{41}{The tone of Passage B is best described as:}{excited and emotional}{cautious and practical}{angry and insulting}{confused and apologetic}{playful and silly}
+\mcq{42}{In Passage A, the phrase ``away from screens'' suggests the writer values:}{spending more time online}{face-to-face activity}{individual study}{saving money}{quiet reading}
+\mcq{43}{Both passages assume that board games:}{have no value at all}{should be banned from school}{have some appeal to students}{are cheaper than books}{must be played in silence}
+\mcq{44}{Which compromise best fits the views in both passages?}{Stop lending books so games can be lent instead}{Hold a regular games afternoon in the hall while keeping the library quiet}{Ban all games from the school grounds}{Make every student buy their own games}{Turn the whole library into a games room}
+
+\vspace{0.3cm}
+\noindent\textbf{Read the following passage to answer Questions 45--50.}
+
+\begin{tcolorbox}[colback=white,colframe=medgray,arc=1mm,boxrule=0.5pt]
+\small
+There had always been four keys on the hook by the door: front, back, shed, and a small brass one that nobody could place. On the morning of her twelfth birthday, In\'es noticed a fifth. It was older than the others, its teeth worn smooth, and a paper tag hung from it on a loop of red thread. One side of the tag was blank. On the other, in ink faded to the colour of weak coffee, someone had written a single word she did not recognise, in handwriting that was almost, but not quite, her mother's.
+
+\hfill\small\textit{The Extra Key}
+\end{tcolorbox}
+
+\mcq{45}{What does In\'es notice on the morning of her birthday?}{The front door is open}{A fifth, unfamiliar key has appeared on the hook}{One of the keys is missing}{The hook has been moved}{Her mother has left a note}
+\mcq{46}{Which detail most suggests that the extra key is old?}{It hangs on red thread}{Its teeth are worn smooth and its ink has faded}{It is made of brass}{It is the fifth key}{It is by the door}
+\mcq{47}{The handwriting that is ``almost, but not quite, her mother's'' mainly creates a feeling of:}{relief}{mystery and unease}{boredom}{anger}{celebration}
+\mcq{48}{The fact that one side of the tag is blank helps to:}{prove the key is useless}{add to the sense of mystery by withholding information}{show the key belongs to the shed}{explain the key's history fully}{suggest the key is a gift}
+\mcq{49}{The passage is mainly intended to:}{describe a family celebration in detail}{set up a mystery that makes the reader curious}{explain how to label keys}{give instructions for a birthday}{compare different types of locks}
+\mcq{50}{Which genre does the passage most strongly suggest?}{realistic sports report}{mystery}{historical biography}{travel guide}{instruction manual}
+
+\ariseendsec{READING COMPREHENSION SECTION}
+
+\fancyhead[R]{\small\textit{Section 4: Verbal Reasoning}}
+\sectionbanner{SECTION 4: VERBAL REASONING}
+\sectioninfo{30 minutes}{60 questions}{NOT permitted}
+
+\textbf{Instructions:} For each question choose the best answer from \textbf{A}, \textbf{B}, \textbf{C}, \textbf{D} or \textbf{E}.
+
+\mcq{1}{\textbf{PETAL} is to \textbf{FLOWER} as \textbf{PAGE} is to:}{book}{cover}{library}{word}{author}
+\mcq{2}{Which word is most similar in meaning to \textbf{luminous}?}{dim}{glowing}{heavy}{distant}{hollow}
+\mcq{3}{Which word is most nearly opposite in meaning to \textbf{genuine}?}{authentic}{real}{fake}{honest}{sincere}
+\mcq{4}{Which word does \textbf{not} belong?}{copper}{silver}{marble}{bronze}{gold}
+\mcq{5}{Which word would come first in a dictionary?\\\textit{garden, gather, gallop, gauge, garment}}{garden}{gather}{gallop}{gauge}{garment}
+\mcq{6}{Which option, when rearranged, does \textbf{not} make the name of an animal?}{LEAGE}{TGEIR}{ESROH}{LBETA}{BARZE}
+\mcq{7}{In the sentence ``She gave a curt reply'', \textbf{curt} most nearly means:}{lengthy}{brief and abrupt}{friendly}{loud}{confused}
+\mcq{8}{\textbf{GLOVE} is to \textbf{HAND} as \textbf{SOCK} is to:}{foot}{shoe}{leg}{toe}{arm}
+\mcq{9}{All wrens are tan. No tan things are soft. Which statement must be true?}{All tan things are wrens}{No wren is soft}{Some wrens are soft}{All soft things are tan}{Some wrens are tan and soft}
+\mcq{10}{Choose the word that best completes the sentence: Despite her \underline{\hspace{1.2cm}} manner, she was deeply kind to everyone she met.}{gentle}{brusque}{generous}{timid}{cheerful}
+\mcq{11}{Which word is closest in meaning to \textbf{abundant}?}{scarce}{plentiful}{empty}{narrow}{brief}
+\mcq{12}{Choose the best bridge word: branch is to tree as \underline{\hspace{1.2cm}} is to river.}{bank}{tributary}{bridge}{current}{fish}
+\mcq{13}{Which letter comes next? $B,\ E,\ H,\ K,\ N,\ \underline{\hspace{0.8cm}}$}{O}{P}{Q}{R}{S}
+\mcq{14}{Which word does \textbf{not} belong?}{violin}{guitar}{flute}{harp}{cello}
+\mcq{15}{\textbf{HUNGRY} is to \textbf{EAT} as \textbf{TIRED} is to:}{run}{sleep}{eat}{drink}{wake}
+\mcq{16}{Which word is most nearly opposite in meaning to \textbf{ascend}?}{climb}{rise}{descend}{soar}{lift}
+\mcq{17}{Which option contains a spelling error?}{rhythm}{definitely}{occured}{necessary}{embarrass}
+\mcq{18}{In a code, \textbf{FROG} is written as \textbf{GSPH}. How is \textbf{BIRD} written?}{CJSE}{CJSF}{AHQC}{CKSE}{CJTE}
+\mcq{19}{Which word best fits with \textit{brave, fearless, bold, daring}?}{timid}{cautious}{courageous}{nervous}{gentle}
+\mcq{20}{Which phrase best matches this word picture?\\[0.1cm]\begin{tcolorbox}[colback=lightgray,colframe=medgray,arc=1mm,boxrule=0.5pt,width=0.30\textwidth]\centering\large\textbf{HEAD}\\[0.1cm]\rule{2.2cm}{0.4pt}\\[0.1cm]\textbf{HEELS}\end{tcolorbox}}{head over heels}{heels first}{upside down}{a head start}{heel to toe}
+\mcq{21}{In a made-up language, \textit{ti mo} means ``big house'' and \textit{mo sel} means ``house red''. Which word means ``house''?}{ti}{mo}{sel}{lo}{pa}
+\mcq{22}{Which word is closest in meaning to \textbf{candid}?}{secretive}{frank}{rude}{shy}{loud}
+\mcq{23}{Choose the word that best completes the sentence: The instructions were so \underline{\hspace{1.2cm}} that no one could follow them.}{clear}{convoluted}{brief}{helpful}{simple}
+\mcq{24}{\textbf{Thermometer} is to \textbf{temperature} as \textbf{odometer} is to:}{pressure}{distance}{speed}{weight}{time}
+\mcq{25}{Which word would come last in a dictionary?}{planet}{plastic}{plain}{plane}{plaster}
+\mcq{26}{Which word is most nearly opposite in meaning to \textbf{temporary}?}{brief}{permanent}{fleeting}{passing}{short}
+\mcq{27}{Which word \textbf{cannot} be made using only the letters of \textbf{GARDEN}?}{danger}{ranged}{grande}{gander}{ganger}
+\mcq{28}{Which statement is a fact rather than an opinion?}{The museum is the best in the city}{The museum opened in 1974}{Everyone should visit the museum}{The exhibits are boring}{The caf\'e is too expensive}
+\mcq{29}{\textbf{DOCTOR} is to \textbf{PATIENT} as \textbf{TEACHER} is to:}{school}{student}{lesson}{desk}{book}
+\mcq{30}{Which word does \textbf{not} belong?}{square}{triangle}{cube}{pentagon}{hexagon}
+\mcq{31}{A deliberate exaggeration used for effect is called:}{simile}{hyperbole}{pun}{irony}{alliteration}
+\mcq{32}{\textbf{Reluctant} is to \textbf{eager} as \textbf{cruel} is to:}{harsh}{kind}{mean}{strict}{cold}
+\mcq{33}{Which word best completes both blanks? The elephant raised its \underline{\hspace{1cm}}; we packed the spare wheel in the \underline{\hspace{1cm}} of the car.}{trunk}{branch}{tail}{box}{leg}
+\mcq{34}{Which word is spelled correctly?}{recieve}{beleive}{achieve}{freind}{peice}
+\mcq{35}{If \textit{mok} means sun, \textit{ven} means rises and \textit{dal} means slowly, what means ``sun rises''?}{mok ven}{ven mok}{dal mok}{mok dal}{ven dal}
+\mcq{36}{Which word is closest in meaning to \textbf{obstinate}?}{flexible}{stubborn}{cheerful}{generous}{timid}
+\mcq{37}{Choose the best group label for \textit{oak, pine, birch, willow}.}{flowers}{trees}{birds}{fish}{metals}
+\mcq{38}{Which word is most nearly opposite in meaning to \textbf{humble}?}{modest}{arrogant}{gentle}{quiet}{kind}
+\mcq{39}{\textbf{Compass} is to \textbf{direction} as \textbf{ruler} is to:}{time}{length}{weight}{speed}{sound}
+\mcq{40}{Which letter comes next? $Z,\ W,\ T,\ Q,\ \underline{\hspace{0.8cm}}$}{O}{N}{M}{P}{R}
+\mcq{41}{Choose the word that best completes the sentence: The witness's account was \underline{\hspace{1.2cm}}; it matched all of the other evidence.}{contradictory}{consistent}{vague}{false}{sudden}
+\mcq{42}{Which word does \textbf{not} belong?}{whisper}{shout}{sprint}{mumble}{mutter}
+\mcq{43}{What is the meaning of \textbf{current} in ``The current of public opinion slowly shifted''?}{electric charge}{flow or prevailing trend}{present time}{a fast river}{a news report}
+\mcq{44}{Which pair has the same relationship as \textbf{painter:brush}?}{writer:book}{sculptor:chisel}{singer:song}{dancer:stage}{baker:bread}
+\mcq{45}{Every kip is a tor. Some tors are wim. Which statement is certain?}{All tors are kips}{Some kips are wim}{Every kip is a tor}{No wim is a tor}{All wim are kips}
+\mcq{46}{Which word is closest in meaning to \textbf{commence}?}{finish}{begin}{pause}{delay}{repeat}
+\mcq{47}{\textbf{Branch} is to \textbf{tree} as \textbf{spoke} is to:}{road}{wheel}{bridge}{axle}{path}
+\mcq{48}{Which word would come second in a dictionary?\\\textit{modern, mode, model, modest, module}}{modern}{mode}{model}{modest}{module}
+\mcq{49}{Giving human qualities to something non-human is called:}{metaphor}{personification}{simile}{pun}{rhyme}
+\mcq{50}{Which two words are closest in meaning?}{brave and timid}{fragile and delicate}{hot and cold}{begin and end}{rise and fall}
+\mcq{51}{In a code, \textbf{PLANT} is written as \textbf{QMBOU}. How is \textbf{SEED} written?}{TFFE}{TFFD}{RDDC}{TGFE}{TFEE}
+\mcq{52}{Choose the word that best completes the sentence: The old map was \underline{\hspace{1.2cm}}, so the explorers could not rely on it.}{accurate}{outdated}{modern}{detailed}{colourful}
+\mcq{53}{Which word is most nearly opposite in meaning to \textbf{conceal}?}{hide}{cover}{reveal}{mask}{store}
+\mcq{54}{The words \textit{bee, sea, tea, you} are alike because each sounds like a single letter. Which word also fits this pattern?}{dog}{are}{run}{top}{sit}
+\mcq{55}{Which option best describes the relationship between \textbf{buy} and \textbf{sell}?}{They are synonyms}{They describe opposite directions of the same exchange}{One is a type of the other}{They are both adjectives}{They are unrelated}
+\mcq{56}{\textbf{Brave} is to \textbf{cowardly} as \textbf{truthful} is to:}{honest}{deceitful}{bold}{loyal}{kind}
+\mcq{57}{Which sentence uses \textbf{their}, \textbf{there} and \textbf{they're} correctly?}{Their going to leave there coats over they're.}{They're going to leave their coats over there.}{There going to leave they're coats over their.}{They're going to leave there coats over their.}{Their going to leave they're coats over there.}
+\mcq{58}{Which word does \textbf{not} belong?}{Mercury}{Venus}{Moon}{Earth}{Mars}
+\mcq{59}{\textbf{Library} is to \textbf{books} as \textbf{gallery} is to:}{water}{paintings}{roads}{tools}{food}
+\mcq{60}{Five objects stand in a row. The badge is at the far left, the flag is left of the cup, the cup is left of the medal, and the ribbon is to the right of the medal. Which object is in the middle of the row?}{badge}{flag}{cup}{medal}{ribbon}
+
+\ariseendsec{VERBAL REASONING SECTION}
+
+\fancyhead[R]{\small\textit{Section 5: Persuasive Writing}}
+\sectionbanner{SECTION 5: PERSUASIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=white,colframe=ariseblack,arc=2mm,boxrule=1pt]
+  \textbf{\large BACKGROUND INFORMATION}\\[0.2cm]
+  \small
+  Many schools are debating whether students should be allowed to use their own devices, such as laptops or tablets, to take notes in class instead of writing by hand.
+
+  Supporters argue that typed notes are faster, easier to organise and search, and help students who find handwriting difficult. They say digital notes prepare students for the way work is done today.
+
+  Others argue that handwriting helps people remember and understand ideas more deeply, and that screens can be distracting. They worry that not every student has the same device, which could be unfair.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+  \centering\textbf{\large WRITING TASK}\\[0.2cm]
+  \large\textit{``Students should be allowed to use their own devices to take notes in class.''}\\[0.2cm]
+  \normalsize Write a persuasive piece \textbf{either for or against} this statement.
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+  \item State your position clearly in your opening paragraph.
+  \item Support your argument with at least \textbf{two distinct reasons}.
+  \item Acknowledge and counter at least one opposing viewpoint.
+  \item Use persuasive language suited to a school community audience.
+  \item Aim for \textbf{200--280 words}.
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\ariseendsec{PERSUASIVE WRITING SECTION}
+
+\fancyhead[R]{\small\textit{Section 6: Creative Writing}}
+\sectionbanner{SECTION 6: CREATIVE WRITING}
+\sectioninfo{20 minutes}{1 extended task}{Pen only --- plan first}
+
+\begin{tcolorbox}[colback=lightgray,colframe=ariseblack,arc=2mm,boxrule=1.2pt]
+  \centering\textbf{\large WRITING TASK}\\[0.2cm]
+  \large\textit{Write a story that begins with the following sentence:}\\[0.2cm]
+  \large ``The lift stopped between floors, and then the lights went out.''
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\textbf{When writing your response:}
+\begin{itemize}[itemsep=1pt]
+  \item Create a clear setting, character and problem.
+  \item Use descriptive language to build atmosphere.
+  \item Develop the story beyond the opening sentence.
+  \item Include a satisfying ending or meaningful moment of change.
+  \item Aim for \textbf{200--280 words}.
+\end{itemize}
+
+\planbox
+\textbf{Your Response:}\\[0.15cm]
+\writinglines[16]
+
+\vspace{0.4cm}
+\begin{center}
+  \begin{tcolorbox}[colback=arisegray,colframe=ariseblack,width=0.88\textwidth,arc=2mm,boxrule=1.5pt]
+    \color{white}\centering\large\textbf{END OF EXAM SET 7}\\[0.15cm]
+    \normalsize\textit{You have completed all six sections. Please review your work.}\\[0.1cm]
+    \small\textit{ARise Tutoring Practice Exam Package\ \ |\ \ \textcopyright\ ARise Tutoring 2026}
+  \end{tcolorbox}
+\end{center}
+
+\end{document}

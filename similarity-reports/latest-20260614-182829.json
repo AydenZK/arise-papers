@@ -1,0 +1,1084 @@
+{
+  "generated_at": "2026-06-14T18:28:29",
+  "sets_compared": [
+    "fs3",
+    "fs4",
+    "fs5",
+    "fs6",
+    "fs7"
+  ],
+  "targets": {
+    "section_max": 40,
+    "overall_max": 35
+  },
+  "overall": {
+    "repetition_score": 18,
+    "band": "healthy",
+    "pass": true
+  },
+  "sections": {
+    "M": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6",
+        "fs7"
+      ],
+      "question_counts": {
+        "fs3": 35,
+        "fs4": 35,
+        "fs5": 35,
+        "fs6": 35,
+        "fs7": 35
+      },
+      "clone_pairs": [
+        {
+          "a": "fs3 M q17",
+          "b": "fs4 M q12",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q34",
+          "b": "fs4 M q34",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q11",
+          "b": "fs4 M q12",
+          "score": 0.999,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q31",
+          "b": "fs4 M q31",
+          "score": 0.999,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs4 M q31",
+          "score": 0.996,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q14",
+          "b": "fs6 M q7",
+          "score": 0.981,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q16",
+          "b": "fs6 M q20",
+          "score": 0.966,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q6",
+          "b": "fs6 M q7",
+          "score": 0.964,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q17",
+          "b": "fs6 M q24",
+          "score": 0.944,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q8",
+          "b": "fs6 M q20",
+          "score": 0.936,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs4 M q5",
+          "score": 0.929,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q5",
+          "b": "fs6 M q33",
+          "score": 0.916,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q20",
+          "b": "fs4 M q14",
+          "score": 0.908,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs6 M q15",
+          "score": 0.901,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q16",
+          "b": "fs4 M q30",
+          "score": 0.89,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q35",
+          "b": "fs7 M q35",
+          "score": 0.889,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q26",
+          "b": "fs4 M q14",
+          "score": 0.881,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q15",
+          "b": "fs6 M q15",
+          "score": 0.875,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q5",
+          "b": "fs5 M q18",
+          "score": 0.875,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q32",
+          "b": "fs4 M q33",
+          "score": 0.873,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q20",
+          "b": "fs6 M q2",
+          "score": 0.871,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q5",
+          "b": "fs6 M q2",
+          "score": 0.869,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs6 M q26",
+          "score": 0.867,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q5",
+          "b": "fs6 M q12",
+          "score": 0.865,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q3",
+          "b": "fs4 M q22",
+          "score": 0.858,
+          "kind": "numbers-masked"
+        }
+      ],
+      "sister_pairs": [
+        {
+          "a": "fs3 M q29",
+          "b": "fs5 M q35",
+          "score": 0.797,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q5",
+          "b": "fs6 M q18",
+          "score": 0.796,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs6 M q32",
+          "score": 0.792,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q26",
+          "b": "fs6 M q17",
+          "score": 0.79,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q13",
+          "b": "fs7 M q30",
+          "score": 0.787,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q34",
+          "b": "fs7 M q27",
+          "score": 0.781,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q24",
+          "b": "fs4 M q1",
+          "score": 0.778,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q22",
+          "b": "fs4 M q6",
+          "score": 0.776,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q9",
+          "b": "fs5 M q32",
+          "score": 0.774,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q27",
+          "score": 0.774,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs5 M q9",
+          "score": 0.773,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 M q22",
+          "b": "fs7 M q13",
+          "score": 0.767,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs4 M q17",
+          "score": 0.764,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 M q27",
+          "b": "fs7 M q31",
+          "score": 0.759,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q35",
+          "b": "fs6 M q35",
+          "score": 0.759,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q17",
+          "b": "fs5 M q26",
+          "score": 0.753,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q20",
+          "b": "fs5 M q14",
+          "score": 0.752,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 M q6",
+          "b": "fs7 M q25",
+          "score": 0.75,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q27",
+          "b": "fs7 M q26",
+          "score": 0.749,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q33",
+          "b": "fs5 M q10",
+          "score": 0.742,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 M q20",
+          "b": "fs6 M q22",
+          "score": 0.741,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q20",
+          "b": "fs5 M q30",
+          "score": 0.739,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q8",
+          "b": "fs5 M q28",
+          "score": 0.734,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 M q35",
+          "b": "fs4 M q2",
+          "score": 0.723,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 M q19",
+          "b": "fs6 M q33",
+          "score": 0.717,
+          "kind": "numbers-masked"
+        }
+      ],
+      "clone_count": 34,
+      "sister_count": 68,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.715,
+        "fs3|fs5": 0.712,
+        "fs3|fs6": 0.68,
+        "fs3|fs7": 0.614,
+        "fs4|fs5": 0.655,
+        "fs4|fs6": 0.601,
+        "fs4|fs7": 0.626,
+        "fs5|fs6": 0.614,
+        "fs5|fs7": 0.566,
+        "fs6|fs7": 0.685
+      },
+      "mean_pair_cosine": 0.647,
+      "clone_rate": 0.269,
+      "sister_rate": 0.463,
+      "repetition_score": 37,
+      "band": "acceptable",
+      "pass": true,
+      "type_coverage": {},
+      "recommendations": []
+    },
+    "NR": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6",
+        "fs7"
+      ],
+      "question_counts": {
+        "fs3": 50,
+        "fs4": 50,
+        "fs5": 50,
+        "fs6": 50,
+        "fs7": 50
+      },
+      "clone_pairs": [
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q1",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q17",
+          "b": "fs7 NR q16",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q19",
+          "b": "fs7 NR q1",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q25",
+          "b": "fs7 NR q24",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q46",
+          "b": "fs7 NR q1",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q17",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q25",
+          "b": "fs7 NR q34",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q35",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q42",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q6",
+          "score": 0.999,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q22",
+          "score": 0.999,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q2",
+          "b": "fs7 NR q38",
+          "score": 0.999,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q13",
+          "b": "fs7 NR q9",
+          "score": 0.998,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q24",
+          "b": "fs7 NR q9",
+          "score": 0.998,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q24",
+          "score": 0.978,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs6 NR q43",
+          "score": 0.977,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q46",
+          "b": "fs5 NR q24",
+          "score": 0.976,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q49",
+          "b": "fs5 NR q3",
+          "score": 0.971,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q32",
+          "b": "fs5 NR q3",
+          "score": 0.966,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q29",
+          "b": "fs7 NR q28",
+          "score": 0.964,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q47",
+          "b": "fs7 NR q43",
+          "score": 0.964,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q10",
+          "b": "fs7 NR q48",
+          "score": 0.962,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q43",
+          "b": "fs5 NR q24",
+          "score": 0.96,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q29",
+          "b": "fs4 NR q18",
+          "score": 0.947,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q38",
+          "b": "fs6 NR q10",
+          "score": 0.946,
+          "kind": "numbers-masked"
+        }
+      ],
+      "sister_pairs": [
+        {
+          "a": "fs3 NR q4",
+          "b": "fs6 NR q43",
+          "score": 0.794,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q23",
+          "b": "fs5 NR q3",
+          "score": 0.793,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q27",
+          "b": "fs7 NR q14",
+          "score": 0.784,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q44",
+          "b": "fs4 NR q7",
+          "score": 0.78,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q48",
+          "b": "fs7 NR q36",
+          "score": 0.78,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q45",
+          "b": "fs5 NR q36",
+          "score": 0.766,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q9",
+          "b": "fs7 NR q2",
+          "score": 0.759,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q42",
+          "b": "fs7 NR q40",
+          "score": 0.758,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q13",
+          "b": "fs6 NR q4",
+          "score": 0.753,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q16",
+          "b": "fs4 NR q21",
+          "score": 0.75,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q34",
+          "b": "fs7 NR q33",
+          "score": 0.747,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q40",
+          "b": "fs5 NR q3",
+          "score": 0.736,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q12",
+          "b": "fs6 NR q13",
+          "score": 0.731,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 NR q1",
+          "b": "fs6 NR q13",
+          "score": 0.731,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q8",
+          "b": "fs5 NR q11",
+          "score": 0.73,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q14",
+          "b": "fs7 NR q49",
+          "score": 0.73,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 NR q41",
+          "b": "fs7 NR q12",
+          "score": 0.726,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q30",
+          "b": "fs4 NR q9",
+          "score": 0.724,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q21",
+          "b": "fs5 NR q24",
+          "score": 0.718,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q13",
+          "b": "fs5 NR q42",
+          "score": 0.715,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q14",
+          "b": "fs7 NR q8",
+          "score": 0.713,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q29",
+          "score": 0.703,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q35",
+          "b": "fs5 NR q19",
+          "score": 0.7,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 NR q44",
+          "b": "fs7 NR q26",
+          "score": 0.7,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 NR q8",
+          "b": "fs5 NR q10",
+          "score": 0.698,
+          "kind": "numbers-masked"
+        }
+      ],
+      "clone_count": 59,
+      "sister_count": 74,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.676,
+        "fs3|fs5": 0.627,
+        "fs3|fs6": 0.535,
+        "fs3|fs7": 0.546,
+        "fs4|fs5": 0.642,
+        "fs4|fs6": 0.603,
+        "fs4|fs7": 0.598,
+        "fs5|fs6": 0.425,
+        "fs5|fs7": 0.423,
+        "fs6|fs7": 0.794
+      },
+      "mean_pair_cosine": 0.587,
+      "clone_rate": 0.32,
+      "sister_rate": 0.372,
+      "repetition_score": 37,
+      "band": "acceptable",
+      "pass": true,
+      "type_coverage": {},
+      "recommendations": []
+    },
+    "RC": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6",
+        "fs7"
+      ],
+      "question_counts": {
+        "fs3": 50,
+        "fs4": 50,
+        "fs5": 50,
+        "fs6": 50,
+        "fs7": 50
+      },
+      "clone_pairs": [],
+      "sister_pairs": [
+        {
+          "a": "fs6 RC q39",
+          "b": "fs7 RC q38",
+          "score": 0.692,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 RC q50",
+          "b": "fs7 RC q50",
+          "score": 0.68,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs6 RC q43",
+          "b": "fs7 RC q41",
+          "score": 0.606,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 RC q18",
+          "b": "fs5 RC q18",
+          "score": 0.601,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs6 RC q19",
+          "b": "fs7 RC q19",
+          "score": 0.588,
+          "kind": "verbatim"
+        }
+      ],
+      "clone_count": 0,
+      "sister_count": 5,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.654,
+        "fs3|fs5": 0.61,
+        "fs3|fs6": 0.624,
+        "fs3|fs7": 0.658,
+        "fs4|fs5": 0.588,
+        "fs4|fs6": 0.559,
+        "fs4|fs7": 0.569,
+        "fs5|fs6": 0.597,
+        "fs5|fs7": 0.535,
+        "fs6|fs7": 0.643
+      },
+      "mean_pair_cosine": 0.604,
+      "clone_rate": 0.0,
+      "sister_rate": 0.04,
+      "repetition_score": 10,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {},
+      "recommendations": []
+    },
+    "VR": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6",
+        "fs7"
+      ],
+      "question_counts": {
+        "fs3": 60,
+        "fs4": 60,
+        "fs5": 60,
+        "fs6": 60,
+        "fs7": 60
+      },
+      "clone_pairs": [
+        {
+          "a": "fs3 VR q53",
+          "b": "fs4 VR q53",
+          "score": 1.0,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs3 VR q59",
+          "b": "fs4 VR q59",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q60",
+          "b": "fs4 VR q60",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q57",
+          "b": "fs5 VR q32",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 VR q40",
+          "b": "fs7 VR q40",
+          "score": 1.0,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs6 VR q40",
+          "b": "fs7 VR q13",
+          "score": 1.0,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q60",
+          "b": "fs5 VR q60",
+          "score": 0.903,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs4 VR q58",
+          "b": "fs5 VR q31",
+          "score": 0.888,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q56",
+          "b": "fs5 VR q35",
+          "score": 0.847,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 VR q55",
+          "b": "fs7 VR q55",
+          "score": 0.835,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs6 VR q24",
+          "b": "fs7 VR q24",
+          "score": 0.803,
+          "kind": "verbatim"
+        }
+      ],
+      "sister_pairs": [
+        {
+          "a": "fs3 VR q11",
+          "b": "fs4 VR q12",
+          "score": 0.756,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q32",
+          "b": "fs5 VR q15",
+          "score": 0.735,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q36",
+          "b": "fs5 VR q45",
+          "score": 0.724,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q2",
+          "b": "fs7 VR q20",
+          "score": 0.72,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q36",
+          "b": "fs5 VR q19",
+          "score": 0.705,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q22",
+          "b": "fs4 VR q53",
+          "score": 0.697,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q54",
+          "b": "fs5 VR q54",
+          "score": 0.697,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs3 VR q55",
+          "b": "fs4 VR q21",
+          "score": 0.692,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 VR q58",
+          "b": "fs7 VR q42",
+          "score": 0.687,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 VR q58",
+          "b": "fs6 VR q4",
+          "score": 0.678,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs5 VR q8",
+          "b": "fs6 VR q15",
+          "score": 0.662,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q34",
+          "b": "fs7 VR q57",
+          "score": 0.645,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 VR q12",
+          "b": "fs7 VR q12",
+          "score": 0.63,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs3 VR q43",
+          "b": "fs4 VR q12",
+          "score": 0.622,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs3 VR q15",
+          "b": "fs4 VR q12",
+          "score": 0.615,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q24",
+          "b": "fs5 VR q9",
+          "score": 0.61,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs4 VR q9",
+          "b": "fs5 VR q21",
+          "score": 0.606,
+          "kind": "numbers-masked"
+        },
+        {
+          "a": "fs6 VR q43",
+          "b": "fs7 VR q43",
+          "score": 0.599,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs6 VR q39",
+          "b": "fs7 VR q39",
+          "score": 0.563,
+          "kind": "verbatim"
+        },
+        {
+          "a": "fs5 VR q12",
+          "b": "fs6 VR q58",
+          "score": 0.561,
+          "kind": "numbers-masked"
+        }
+      ],
+      "clone_count": 11,
+      "sister_count": 20,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.643,
+        "fs3|fs5": 0.54,
+        "fs3|fs6": 0.505,
+        "fs3|fs7": 0.477,
+        "fs4|fs5": 0.609,
+        "fs4|fs6": 0.515,
+        "fs4|fs7": 0.49,
+        "fs5|fs6": 0.365,
+        "fs5|fs7": 0.359,
+        "fs6|fs7": 0.686
+      },
+      "mean_pair_cosine": 0.519,
+      "clone_rate": 0.067,
+      "sister_rate": 0.117,
+      "repetition_score": 15,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {},
+      "recommendations": []
+    },
+    "PW": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6",
+        "fs7"
+      ],
+      "question_counts": {
+        "fs3": 1,
+        "fs4": 1,
+        "fs5": 1,
+        "fs6": 1,
+        "fs7": 1
+      },
+      "clone_pairs": [],
+      "sister_pairs": [],
+      "clone_count": 0,
+      "sister_count": 0,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.364,
+        "fs3|fs5": 0.255,
+        "fs3|fs6": 0.251,
+        "fs3|fs7": 0.271,
+        "fs4|fs5": 0.266,
+        "fs4|fs6": 0.302,
+        "fs4|fs7": 0.251,
+        "fs5|fs6": 0.259,
+        "fs5|fs7": 0.189,
+        "fs6|fs7": 0.279
+      },
+      "mean_pair_cosine": 0.269,
+      "clone_rate": 0.0,
+      "sister_rate": 0.0,
+      "repetition_score": 4,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {},
+      "recommendations": []
+    },
+    "CW": {
+      "papers_present": [
+        "fs3",
+        "fs4",
+        "fs5",
+        "fs6",
+        "fs7"
+      ],
+      "question_counts": {
+        "fs3": 1,
+        "fs4": 1,
+        "fs5": 1,
+        "fs6": 1,
+        "fs7": 1
+      },
+      "clone_pairs": [],
+      "sister_pairs": [],
+      "clone_count": 0,
+      "sister_count": 0,
+      "paper_pair_cosine": {
+        "fs3|fs4": 0.349,
+        "fs3|fs5": 0.232,
+        "fs3|fs6": 0.242,
+        "fs3|fs7": 0.211,
+        "fs4|fs5": 0.401,
+        "fs4|fs6": 0.296,
+        "fs4|fs7": 0.335,
+        "fs5|fs6": 0.304,
+        "fs5|fs7": 0.294,
+        "fs6|fs7": 0.387
+      },
+      "mean_pair_cosine": 0.305,
+      "clone_rate": 0.0,
+      "sister_rate": 0.0,
+      "repetition_score": 5,
+      "band": "healthy",
+      "pass": true,
+      "type_coverage": {},
+      "recommendations": []
+    }
+  }
+}
